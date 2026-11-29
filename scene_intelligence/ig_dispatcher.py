@@ -34,6 +34,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from datetime import date, datetime, timedelta
@@ -79,15 +80,31 @@ REENRICH_BATCH = 40         # registry Part 4: contacts refreshed per quiet day
 REENRICH_STALE_DAYS = 90
 REENRICH_MIN_BATCH = 5       # below this the re-check waits for a roomier day
 FOLLOW_LISTS_MAX_AGE_DAYS = 7   # M-13: weekly, so follow-back verification stays fresh for the sweep (was 30, M-12)
-FOLLOW_FLAGS_CALLS = 85         # = si_follow_flags.FETCH_BUDGET (claim size)
+FOLLOW_FLAGS_CALLS = 50         # = si_follow_flags.FETCH_BUDGET (claim size); old value 85 (fix B 11-28)
+# Fix B (2026-11-28, option 1): the flag write fails every day ("followers list
+# incomplete"), so it is paused until that is fixed. The follower-list fetch
+# still runs: ig_reciprocity_from_lists needs it for routine unfollows.
+# True = the old `--fetch --apply`.
+FOLLOW_FLAGS_WRITE = False
+# Call saver (2026-11-29): while the flag write is paused, the follower list is
+# fetched on session days only (Mon/Wed/Fri/Sat). The follow-back check needs
+# it only before an unfollow, and unfollows happen only in sessions. Saves
+# about 48 calls on each of the 3 other days. False = every day (old).
+FOLLOW_LISTS_SESSION_DAYS_ONLY = True
+# Alarms (2026-11-29): read the dispatch log only, zero calls.
+ALARM_BUILDER_MIN_NEW = 5      # builder adds fewer than this ...
+ALARM_BUILDER_RUNS = 2         # ... on this many runs in a row
+ALARM_SAME_FAIL_RUNS = 3       # same job, same error, this many runs in a row
 BACKUPS_KEEP_DAYS = 60      # registry: backups/ retention window
 
 # IG sweep days (Amir 2026-11-15, gate fix 1, "Dispatcher smaller"): the 16:00
 # sweep run needs ~85 provider calls for a fresh follower list. On these six
 # days only, the audit takes SWEEP_DAY_AUDIT_CUT fewer names and the SI contact
 # re-check is skipped. The 300/day cap is unchanged.
-SWEEP_DAYS = ("2026-11-17", "2026-11-19", "2026-11-22",
-              "2026-11-24", "2026-11-26", "2026-11-29")
+# 2026-11-28 (Amir "Yes, all five", fix A): sweep 1 ended 11-22 and sweep 2
+# needs no dispatcher calls, so no day is cut any more. Old value:
+#   ("2026-11-17", "2026-11-19", "2026-11-22", "2026-11-24", "2026-11-26", "2026-11-29")
+SWEEP_DAYS: tuple = ()
 SWEEP_DAY_AUDIT_CUT = 60
 
 
@@ -224,6 +241,39 @@ def _seed_yield_report(today: date) -> None:
         _log("hygiene: seed-yield FAILED", str(exc))
 
 
+def _active_seeds(default: list) -> list:
+    try:
+        try:
+            from scene_intelligence.ig_seed_pool import active_seeds
+        except ImportError:
+            from ig_seed_pool import active_seeds
+        return active_seeds(default)
+    except Exception:
+        return list(default)
+
+
+def _seed_pool_upkeep(today: date, crawled: list) -> None:
+    """Fix C: after a builder run, retire seeds that added < 3 new names and
+    top the pool up from Scene Intelligence. Zero API. Never propagates."""
+    try:
+        try:
+            from scene_intelligence.ig_seed_pool import after_builder_run
+        except ImportError:
+            from ig_seed_pool import after_builder_run
+        data = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
+        rec = (data.get("_meta") or {}).get("last_builder_new_by_seed") or {}
+        if rec.get("date") != today.isoformat():
+            _log("note", "seed pool: no per-seed counts from today's builder run; nothing retired")
+            return
+        res = after_builder_run(rec.get("seeds") or {}, crawled, today.isoformat(),
+                                fetched_by_seed=rec.get("fetched"))
+        if res["retired"] or res["added"]:
+            _log("hygiene: seed pool", f"retired {','.join(res['retired']) or '-'}; "
+                                       f"added {','.join(res['added']) or '-'}")
+    except Exception as exc:
+        _log("hygiene: seed pool FAILED", str(exc))
+
+
 def _local_hygiene(today: date, dry_run: bool) -> None:
     """Zero-API housekeeping (registry amendments 2026-08-31). Runs after the
     day's decision on quiet days; costs nothing, claims no ledger slot, and
@@ -267,9 +317,15 @@ def _local_hygiene(today: date, dry_run: bool) -> None:
 def _notify(title: str, message: str) -> None:
     """Mac notification, same pattern the loop closer uses. Best-effort."""
     try:
+        # 2026-11-29 (security review): text goes in as arguments, never into
+        # the AppleScript source. Alarm messages quote job output, and a `"`
+        # there could otherwise end the string and run script.
         subprocess.run(
-            ["osascript", "-e",
-             f'display notification "{message}" with title "{title}"'],
+            ["osascript",
+             "-e", "on run argv",
+             "-e", "display notification (item 1 of argv) with title (item 2 of argv)",
+             "-e", "end run",
+             "--", str(message)[:300], str(title)[:80]],
             capture_output=True, timeout=10)
     except Exception:
         pass
@@ -391,7 +447,15 @@ def _provider_day(today: date, dry_run: bool) -> int:
         data = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         data = {"queue": []}
-    plan = provider_plan(pool, unv, seed_yield(data), list(DEFAULT_SEEDS))
+    # Fix C (2026-11-28): seeds come from the seed pool (fresh SI picks; the
+    # builder's DEFAULT_SEEDS only when ig_seed_pool.json is missing).
+    seeds = _active_seeds(list(DEFAULT_SEEDS))
+    plan = provider_plan(pool, unv, seed_yield(data), seeds)
+    if not seeds:
+        msg = (f"IG seed pool is empty (unchecked names {unv}) — the builder has no seeds; "
+               f"new Scene Intelligence contacts or hand-picked seeds needed")
+        _notify("IG dispatcher", msg)
+        _log("notify-amir", msg)
     if is_sweep_day(today) and plan["audit"]:
         cut = sweep_day_audit(today, plan["audit"])
         _log("note", f"IG sweep day: audit {plan['audit']} -> {cut} names "
@@ -427,11 +491,15 @@ def _provider_day(today: date, dry_run: bool) -> int:
         _log("run: queue builder (provider)", why, outcome)
         if not dry_run:
             _seed_yield_report(today)
+            _seed_pool_upkeep(today, plan["builder"])
         ran = True
     if plan["audit"]:
         why = f"vetted pool {pool} < {POOL_MIN}, unchecked {unv} — audit --count {plan['audit']} (provider)"
-        outcome = _run_job([sys.executable, "scene_intelligence/ig_audit_queue_freshness.py",
-                            "--count", str(plan["audit"])], "freshness audit", dry_run)
+        cmd = [sys.executable, "scene_intelligence/ig_audit_queue_freshness.py"]
+        if _audit_fill_budget():
+            cmd.append("--fill-budget")
+            why += f", up to {2 * plan['audit']} calls"
+        outcome = _run_job(cmd + ["--count", str(plan["audit"])], "freshness audit", dry_run)
         _log("run: freshness audit (provider)", why, outcome)
         ran = True
     spent = 2 * plan["audit"] + 10 * len(plan["builder"])
@@ -439,8 +507,77 @@ def _provider_day(today: date, dry_run: bool) -> int:
                               None if remaining is None else max(0, remaining - spent)) or ran
     if not ran:
         _log("skip", f"provider mode — pool {pool} >= {POOL_MIN} and unchecked {unv} above floor; nothing to do")
+    _run_alarms(today)
     _local_hygiene(today, dry_run)
     return 0
+
+
+def _audit_fill_budget() -> bool:
+    try:
+        try:
+            from scene_intelligence import ig_engagement_config as cfg
+        except ImportError:
+            import ig_engagement_config as cfg
+        return bool((getattr(cfg, "PROVIDER", {}) or {}).get("audit_fill_budget", False))
+    except Exception:
+        return False
+
+
+_RUN_LINE = re.compile(r"^- (\d{4}-\d\d-\d\d)T\S+ — \*\*run: ([^*]+)\*\* — (.*)$")
+
+
+def log_alarms(log_text: str, today: date) -> list[str]:
+    """Alarms from the dispatch log (2026-11-29, Amir "build the 3 alarms").
+    On 11-21..11-28 the builder added 0-3 names a day and the flags job failed
+    nine days running; every fact was in this log and nothing raised it.
+      1. the builder added < ALARM_BUILDER_MIN_NEW names on its last
+         ALARM_BUILDER_RUNS runs
+      2. a job ended with the same error on its last ALARM_SAME_FAIL_RUNS runs
+    One run per day counts (the day's last line). Only fires when the newest
+    of those runs is today, so each alarm shows once a day at most."""
+    by_job: dict = {}
+    for line in log_text.splitlines():
+        m = _RUN_LINE.match(line)
+        if not m:
+            continue
+        day, job, rest = m.group(1), m.group(2).strip(), m.group(3)
+        by_job.setdefault(job, {})[day] = rest
+    out = []
+    t = today.isoformat()
+    for job, days in by_job.items():
+        last = sorted(days)[-max(ALARM_BUILDER_RUNS, ALARM_SAME_FAIL_RUNS):]
+        if not last or last[-1] != t:
+            continue
+        if job.startswith("queue builder"):
+            adds = []
+            for d in last[-ALARM_BUILDER_RUNS:]:
+                m = re.search(r"\(added (\d+) new\)", days[d])
+                adds.append(int(m.group(1)) if m else None)
+            if len(adds) == ALARM_BUILDER_RUNS and all(a is not None and a < ALARM_BUILDER_MIN_NEW for a in adds):
+                out.append(f"queue builder added {' and '.join(str(a) for a in adds)} new names on its "
+                           f"last {ALARM_BUILDER_RUNS} runs (alarm below {ALARM_BUILDER_MIN_NEW}) — seeds used up?")
+        sigs = []
+        for d in last[-ALARM_SAME_FAIL_RUNS:]:
+            m = re.search(r"exit (-?\d+); ?(.*)$", days[d])
+            if not m or m.group(1) == "0":
+                sigs.append(None)
+                continue
+            tail = m.group(2).split(" / ")[-1]
+            sigs.append((m.group(1), re.sub(r"\d+", "#", tail).strip()))
+        if len(sigs) == ALARM_SAME_FAIL_RUNS and sigs[0] is not None and all(x == sigs[0] for x in sigs):
+            out.append(f"{job} failed the same way on its last {ALARM_SAME_FAIL_RUNS} runs "
+                       f"(exit {sigs[0][0]}: {sigs[0][1][:120]})")
+    return out
+
+
+def _run_alarms(today: date) -> None:
+    """Zero-API. Failures never propagate."""
+    try:
+        for msg in log_alarms(LOG_PATH.read_text(encoding="utf-8"), today):
+            _notify("IG dispatcher alarm", msg)
+            _log("alarm", msg)
+    except Exception as exc:
+        _log("alarm FAILED", str(exc))
 
 
 def provider_budget_left(today: date) -> int:
@@ -470,10 +607,19 @@ def _provider_si_upkeep(today: date, dry_run: bool, balance: int | None) -> bool
     if balance is not None:
         left = min(left, balance)
     age = follow_lists_age_days(today)
-    if (age is None or age >= FOLLOW_LISTS_MAX_AGE_DAYS) and left >= FOLLOW_FLAGS_CALLS:
-        why = f"own follower lists {age if age is not None else 'missing'}d old — refresh SI follow flags"
-        outcome = _run_job([sys.executable, "scene_intelligence/si_follow_flags.py",
-                            "--fetch", "--apply"], "SI follow flags", dry_run)
+    lists_today = (FOLLOW_FLAGS_WRITE or not FOLLOW_LISTS_SESSION_DAYS_ONLY
+                   or today.strftime("%A") in SESSION_DAYS)
+    if lists_today and (age is None or age >= FOLLOW_LISTS_MAX_AGE_DAYS) and left >= FOLLOW_FLAGS_CALLS:
+        cmd = [sys.executable, "scene_intelligence/si_follow_flags.py", "--fetch"]
+        if not FOLLOW_FLAGS_WRITE:
+            cmd.append("--lists-only")
+        if FOLLOW_FLAGS_WRITE:
+            cmd.append("--apply")
+            why = f"own follower lists {age if age is not None else 'missing'}d old — refresh SI follow flags"
+        else:
+            why = (f"own follower lists {age if age is not None else 'missing'}d old — follower-list "
+                   f"fetch only (flag write paused, fix B)")
+        outcome = _run_job(cmd, "SI follow flags", dry_run)
         _log("run: SI follow flags (provider)", why, outcome)
         rec = _run_job([sys.executable, "scene_intelligence/ig_reciprocity_from_lists.py",
                         "--apply"], "follow-back verification", dry_run)

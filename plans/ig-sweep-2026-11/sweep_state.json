@@ -149,7 +149,31 @@
     "dollkraut": "2026-11-21",
     "sinchicollective": "2026-11-21",
     "juniorfairplay": "2026-11-21",
-    "_ippo_lita": "2026-11-21"
+    "_ippo_lita": "2026-11-21",
+    "aya.loveu": "2026-11-22",
+    "030303records": "2026-11-22",
+    "mosaique_records": "2026-11-22",
+    "hilltown.disco": "2026-11-22",
+    "ruben_keyko": "2026-11-22",
+    "distantgaze_records": "2026-11-22",
+    "end_train": "2026-11-22",
+    "feinstoffberlin": "2026-11-22",
+    "ilbroccolovolante": "2026-11-22",
+    "inn7": "2026-11-22",
+    "kooool__": "2026-11-22",
+    "lcdsoundsystem": "2026-11-22",
+    "marie.randow": "2026-11-22",
+    "mikeyhoresh": "2026-11-22",
+    "orsivan1": "2026-11-22",
+    "riversidestudiosberlin": "2026-11-22",
+    "rso.berlin": "2026-11-22",
+    "shiwabiwa": "2026-11-22",
+    "stanislove.is.now": "2026-11-22",
+    "suess.wargestern": "2026-11-22",
+    "tai_rona": "2026-11-22",
+    "theblocktlv": "2026-11-22",
+    "yehezkelraz": "2026-11-22",
+    "zivezehu": "2026-11-22"
   },
   "aborted": {},
   "skipped": {},
@@ -188,6 +212,13 @@
       "aborted": 0,
       "skips": 0,
       "planned": 30
+    },
+    "2026-11-22": {
+      "score": 10,
+      "unfollows": 24,
+      "aborted": 0,
+      "skips": 0,
+      "planned": 24
     }
   }
 }

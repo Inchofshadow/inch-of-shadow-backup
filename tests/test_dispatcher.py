@@ -174,14 +174,14 @@ def test_run_job_keeps_stderr_on_failure(monkeypatch, tmp_path):
 def test_provider_plan_backlog_audit_and_no_builder():
     import scene_intelligence.ig_dispatcher as d
     plan = d.provider_plan(pool=12, unvetted=749, seeds_ranked=[("a", 50, 5)], all_seeds=["a", "b"])
-    assert plan["audit"] == 100 and plan["builder"] == []
+    assert plan["audit"] == 115 and plan["builder"] == []   # fix B: was 100
 
 
 def test_provider_plan_steady_audit_and_builder_when_low():
     import scene_intelligence.ig_dispatcher as d
     ranked = [("good", 40, 8), ("meh", 40, 1)]
     plan = d.provider_plan(pool=12, unvetted=150, seeds_ranked=ranked, all_seeds=["meh", "good", "new1", "new2"])
-    assert plan["audit"] == 60
+    assert plan["audit"] == 77   # fix B: was 60
     assert plan["builder"][:3] == ["good", "new1", "meh"]  # best yield first, a fresh seed interleaved
 
 
@@ -211,7 +211,7 @@ def test_provider_day_runs_on_a_session_day_despite_ig_cooldown(monkeypatch, tmp
     assert rc == 0
     # 2026-11-15: session days start with the live unfollow precheck.
     assert [j[0] for j in jobs] == ["unfollow precheck", "freshness audit"]
-    assert "--count" in jobs[1][1] and jobs[1][1][-1] == "100"
+    assert "--count" in jobs[1][1] and jobs[1][1][-1] == "115"   # fix B: backlog 100 -> 115
     assert any("provider" in l[0] for l in logged)
 
 
@@ -270,7 +270,24 @@ def test_upkeep_monthly_follow_flags_first_then_smaller_batch(monkeypatch):
     d, logged, jobs = _upkeep(monkeypatch, left=100, stale=533, lists_age=31)
     d._provider_si_upkeep(date(2026, 11, 4), False, None)
     assert [j[0] for j in jobs] == ["SI follow flags", "follow-back verification", "contact re-enrichment"]
-    assert "--apply" in jobs[0][1] and jobs[2][1][-1] == "15"   # 100 - 85
+    # fix B (11-28): fetch only, flag write paused; claim 50 (was 85)
+    assert "--fetch" in jobs[0][1] and "--apply" not in jobs[0][1]
+    assert jobs[2][1][-1] == "40"   # min(40, 100 - 50)
+
+
+def test_upkeep_flag_write_switch_restores_old_command(monkeypatch):
+    from datetime import date
+    d, logged, jobs = _upkeep(monkeypatch, left=100, stale=0, lists_age=31)
+    monkeypatch.setattr(d, "FOLLOW_FLAGS_WRITE", True)
+    d._provider_si_upkeep(date(2026, 11, 4), False, None)
+    assert jobs[0][1][-2:] == ["--fetch", "--apply"]
+
+
+def test_fix_b_claim_sizes():
+    import scene_intelligence.ig_dispatcher as d
+    import scene_intelligence.si_follow_flags as f
+    assert d.FOLLOW_FLAGS_CALLS == f.FETCH_BUDGET == 50
+    assert d.FOLLOW_FLAGS_WRITE is False
 
 
 def test_upkeep_skips_follow_flags_without_room(monkeypatch):

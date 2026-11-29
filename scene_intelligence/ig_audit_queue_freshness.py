@@ -322,6 +322,18 @@ def _score_scene_relevance(user: dict) -> tuple[int, str, list[str]]:
     return score, "unknown", hits
 
 
+def _require_scene_pass() -> bool:
+    """Fix E switch (config REACH_REQUIRE_SCENE_PASS, default off)."""
+    try:
+        try:
+            from scene_intelligence import ig_engagement_config as cfg
+        except ImportError:
+            import ig_engagement_config as cfg  # type: ignore
+        return bool(getattr(cfg, "REACH_REQUIRE_SCENE_PASS", False))
+    except Exception:
+        return False
+
+
 def _walk_for_user(profile_body: dict) -> Optional[dict]:
     """Find the 'user' dict in the response. IG has used multiple wrappers
     over the years: data.user, user, graphql.user, etc."""
@@ -415,7 +427,16 @@ def _extract_last_post_age_days(profile_body: dict, debug: bool = False) -> Opti
     return int((now_ts - newest_ts) / 86400)
 
 
-def audit(count: int, dry_run: bool, max_age: int, debug: bool = False) -> int:
+CALLS_MADE = 0   # profile + feed reads made by the last audit() run
+
+
+def audit(count: int, dry_run: bool, max_age: int, debug: bool = False,
+          max_calls: int | None = None) -> int:
+    """`max_calls` (2026-11-29, call saver): a call budget. The run then takes
+    names until the budget is used (a name that fails on size or scene costs
+    1 call, a full check 2), not a fixed number of names."""
+    global CALLS_MADE
+    CALLS_MADE = 0
     if not QUEUE_FILE.exists():
         print(f"[AUDIT] Queue file not found: {QUEUE_FILE}", file=sys.stderr)
         return 1
@@ -437,7 +458,7 @@ def audit(count: int, dry_run: bool, max_age: int, debug: bool = False) -> int:
     targets = sorted(
         pending,
         key=lambda e: (-int(e.get("seed_count") or 1), -order[id(e)]),
-    )[:count]
+    )[:(max_calls if max_calls else count)]
     print(f"=== Queue Freshness Audit  [{date.today()}] ===")
     print(f"Pending entries to audit: {len(targets)} (of {len(pending)} total pending)")
     print(f"Reach freshness threshold: ≤{max_age} days since last post")
@@ -486,7 +507,11 @@ def audit(count: int, dry_run: bool, max_age: int, debug: bool = False) -> int:
             errors.append((h, "empty_username"))
             continue
 
+        if max_calls and CALLS_MADE + 2 > max_calls:
+            print(f"  [BUDGET] {CALLS_MADE} of {max_calls} calls used after {i - 1} names; stopping.")
+            break
         print(f"  [{i:2d}/{len(targets)}] checking @{h}...", end=" ", flush=True)
+        CALLS_MADE += 1
         body = _fetch_profile(session, h)
         if not body:
             errors.append((h, "fetch_failed"))
@@ -602,6 +627,17 @@ def audit(count: int, dry_run: bool, max_age: int, debug: bool = False) -> int:
                 entry["ig_scene_relevance_verdict"] = rel_verdict
                 if rel_hits:
                     entry["ig_scene_relevance_signals"] = rel_hits[:8]
+            # Fix E (2026-11-28): "unknown" (score 0, no music signal) is a
+            # skip too when REACH_REQUIRE_SCENE_PASS is on. Saves the feed call.
+            if rel_verdict == "unknown" and _require_scene_pass():
+                stale.append((h, f"scene_unknown({rel_score})"))
+                print("stale (scene unknown: no music signal in bio)")
+                if not dry_run:
+                    entry["status"] = "skipped_stale"
+                    entry["skipped_reason"] = f"scene_unknown:{rel_score}"
+                    entry["skipped_date"] = today
+                time.sleep(0.2 if _PROVIDER is not None else random.uniform(3, 7))
+                continue
             if rel_verdict == "fail":
                 stale.append((h, f"not_scene_relevant({rel_score})"))
                 print(f"stale (not_scene_relevant: {', '.join(rel_hits[:3])})")
@@ -618,6 +654,7 @@ def audit(count: int, dry_run: bool, max_age: int, debug: bool = False) -> int:
             if user_id:
                 # Brief pause before the second call to look human
                 time.sleep(0.2 if _PROVIDER is not None else random.uniform(2, 4))
+                CALLS_MADE += 1
                 items = _fetch_user_feed(session, str(user_id), count=3)
                 if items:
                     taken_ats = [it.get("taken_at") for it in items if isinstance(it, dict) and isinstance(it.get("taken_at"), (int, float))]
@@ -713,6 +750,9 @@ def main() -> int:
         from scene_intelligence.ig_daily_ledger import add_ledger_argument, check_and_claim
     except ImportError:
         from ig_daily_ledger import add_ledger_argument, check_and_claim
+    p.add_argument("--fill-budget", action="store_true",
+                   help="treat --count as a call budget of 2 x count: audit names until it "
+                        "is used, then hand unused calls back to the ledger (provider mode)")
     add_ledger_argument(p)
     args = p.parse_args()
     # 2.0 law (T-003): hard gates first; claim carries the run's call budget
@@ -746,7 +786,22 @@ def main() -> int:
         check_and_claim("ig_audit_queue_freshness", override=args.override_ledger,
                         reason=getattr(args, 'override_reason', None),
                         est_calls=int(args.count), endpoint="profile_reads")
-    return audit(args.count, args.dry_run, args.max_age, debug=args.debug)
+    budget = 2 * int(args.count) if (args.fill_budget and _PROVIDER is not None) else None
+    rc = audit(args.count, args.dry_run, args.max_age, debug=args.debug, max_calls=budget)
+    if _PROVIDER is not None:
+        # Call saver (2026-11-29): the claim was 2 per name; give back what
+        # the run did not use so later jobs see the real budget.
+        try:
+            try:
+                from scene_intelligence.ig_daily_ledger import settle_provider_claim
+            except ImportError:
+                from ig_daily_ledger import settle_provider_claim
+            freed = settle_provider_claim("ig_audit_queue_freshness", date.today().isoformat(),
+                                          CALLS_MADE)
+            print(f"[AUDIT] calls used {CALLS_MADE}; {freed} unused calls returned to the ledger")
+        except Exception as exc:  # bookkeeping must never fail the audit
+            print(f"[AUDIT] ledger settle skipped: {exc}")
+    return rc
 
 
 if __name__ == "__main__":

@@ -42,7 +42,9 @@ LIST_GLOBS = [str(LISTS_DIR / "own-lists-*.json"),
               str(ROOT / "plans" / "outreach-page" / "dj07-own-lists-*.json")]
 BACKUP = SI_DIR / "backups" / "enriched_contacts.pre-follow-flags.json"
 MIN_COVERAGE = 0.97
-FETCH_BUDGET = 85
+# Fix B (2026-11-28, Amir via the Instagram chat "go with option 1"): claim and
+# page cap 85 -> 50. A fetch used 47-48 calls every day 11-20..11-28.
+FETCH_BUDGET = 50  # old value 85
 OWN = "inch_of_shadow"
 
 
@@ -174,6 +176,9 @@ def main() -> int:
     ap.add_argument("--fetch", action="store_true", help="pull fresh lists first (provider calls)")
     ap.add_argument("--apply", action="store_true", help="write the flags (default: dry run)")
     ap.add_argument("--undo", action="store_true", help="restore the pre-apply backup")
+    ap.add_argument("--lists-only", action="store_true",
+                    help="with --fetch: save the lists and stop (no flag check). The dispatcher "
+                         "uses this while the flag write is paused (fix B, 2026-11-28)")
     a = ap.parse_args()
     if a.undo:
         if not BACKUP.exists():
@@ -187,6 +192,12 @@ def main() -> int:
     if not src:
         raise SystemExit("[FLAGS] no own-lists file found")
     d = json.loads(src.read_text(encoding="utf-8"))
+    if a.fetch and a.lists_only:
+        # The follow-back check (ig_reciprocity_from_lists) reads this file and
+        # combines partial lists itself; exit 0 as long as followers came back.
+        got = len(d.get("followers") or [])
+        print(f"[FLAGS] lists only: {got} followers saved in {src.name}; flag write paused.")
+        return 0 if got else 2
     ok, why = usable(d)
     if not ok:
         print(f"[FLAGS] {src.name} not used: {why}. Nothing written.")

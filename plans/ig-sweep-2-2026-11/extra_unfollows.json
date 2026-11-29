@@ -1,0 +1,15 @@
+{
+ "about": "Accounts Amir told Claude in chat to unfollow that are not on the picks page. Same go rule as the picks: nothing runs before his final go.",
+ "accounts": [
+  {
+   "username": "magic__dori",
+   "why": "Amir 11-23 in sweep 2 chat: 'U can unfollow magic dori murda'. Was in ig_personal_network.json (si_personal_category, auto-tagged); entry removed 11-23 on that yes.",
+   "marked": "2026-11-23"
+  },
+  {
+   "username": "mruda.ka",
+   "why": "Amir 11-23 in sweep 2 chat: 'U can unfollow magic dori murda'. Was in ig_personal_network.json (si_personal_category, auto-tagged); entry removed 11-23 on that yes.",
+   "marked": "2026-11-23"
+  }
+ ]
+}

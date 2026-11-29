@@ -59,6 +59,8 @@ APPSTORE_TOP = 12          # top-grossing apps per category
 REDDIT_PAUSE = 8           # unauthenticated RSS is rate-limited (429 at 2.5s)
 REDDIT_WAITS = (60, 180)   # back-off on 429 (GR-10): wait 60s, then 180s, then skip the sub
 REDDIT_MAX_BLOCKED = 2     # this many subs in a row still 429 = stop Reddit for this run, with a reason
+REDDIT_OFF = ("Reddit closed its public RSS feeds on 2026-11-13; every sub answered 404 on 2026-11-21 "
+              "(Income 6)")   # set to "" to turn the Reddit source back on
 APPSTORE_PAGES = 2         # review pages per app (50 reviews each)
 
 HIKER_DAY_CAP = 300        # provider calls/day for everything; the IG agent comes first
@@ -348,7 +350,10 @@ def collect(profile: dict | None = None) -> Path:
     jobs = []
     r = s.get("reddit") or {}
     if r.get("subs") and r.get("phrases"):
-        jobs.append(("Reddit", lambda: reddit(r["subs"], r["phrases"])))
+        if REDDIT_OFF:
+            print(f"  reddit: off, {REDDIT_OFF}")
+        else:
+            jobs.append(("Reddit", lambda: reddit(r["subs"], r["phrases"])))
     if s.get("hn_queries"):
         jobs.append(("Hacker News", lambda: hn(s["hn_queries"])))
     a = s.get("appstore") or {}
@@ -583,17 +588,17 @@ def main(argv: list | None = None) -> None:
         sys.path.insert(0, str(HERE))
     import profile_check as pc  # GR-10: one-line quality proof per run
     if a.cmd == "lint":
-        print(pc.pre_check(p))
+        print(pc.pre_check(p, reddit=not REDDIT_OFF))
         print(pc.review(p))
     elif a.cmd == "collect":
-        print(pc.pre_check(p))
+        print(pc.pre_check(p, reddit=not REDDIT_OFF))
         collect(p)
     elif a.cmd == "analyze":
         analyze(profile=p)
     elif a.cmd == "check":
         check_report(p, Path(a.report) if a.report else None)
     else:
-        print(pc.pre_check(p))
+        print(pc.pre_check(p, reddit=not REDDIT_OFF))
         raw = collect(p)
         md = analyze(raw, profile=p)
         print(pc.yield_line(p, md.with_suffix(".json"), raw))

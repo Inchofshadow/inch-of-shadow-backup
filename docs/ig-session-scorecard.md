@@ -107,3 +107,7 @@ and a one-line verdict citing the rubric items that moved the score. Update the 
 | 2026-11-18 | Wed | **7** (auto) | 9 | 13 | 2 | -3 severe shortfall: ig_like 4/12 |
 | 2026-11-20 | Fri | **9** (auto) | 11 | 20 | 0 | -1 shortfall: ig_like 9/12 |
 | 2026-11-21 | Sat | **9** (auto) | 11 | 19 | 4 | -1 shortfall: ig_like 8/11 |
+| 2026-11-23 | Mon | **9** (auto) | 9 | 16 | 2 | -1 shortfall: ig_like 7/12 |
+| 2026-11-25 | Wed | **7** (auto) | 11 | 16 | 7 | -3 severe shortfall: ig_like 5/11 |
+| 2026-11-27 | Fri | **7** (auto) | 11 | 14 | 7 | -3 severe shortfall: ig_like 3/12 |
+| 2026-11-28 | Sat | **9** (auto) | 10 | 17 | 6 | -1 shortfall: ig_like 7/12 |

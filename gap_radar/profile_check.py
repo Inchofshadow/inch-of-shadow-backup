@@ -99,11 +99,11 @@ def _se_exists(site: str) -> str:
     return "missing" if "No site found" in msg else "unknown"
 
 
-def source_problems(p: dict, check=None) -> dict:
+def source_problems(p: dict, check=None, reddit: bool = True) -> dict:
     """{'missing': [...], 'unknown': [...]} for subreddits and Stack Exchange sites."""
     s = p.get("sources") or {}
     cache, out = _cache(), {"missing": [], "unknown": []}
-    targets = [("r/" + x, _reddit_exists, x) for x in (s.get("reddit") or {}).get("subs") or []]
+    targets = [("r/" + x, _reddit_exists, x) for x in (s.get("reddit") or {}).get("subs") or []] if reddit else []
     targets += [("se/" + x, _se_exists, x) for x in (s.get("stackexchange") or {}).get("sites") or []]
     for key, fn, arg in targets:
         state = cache.get(key)
@@ -122,9 +122,9 @@ def source_problems(p: dict, check=None) -> dict:
     return out
 
 
-def pre_check(p: dict, check=None) -> str:
+def pre_check(p: dict, check=None, reddit: bool = True) -> str:
     gen = generic_keywords(p)
-    src = source_problems(p, check)
+    src = source_problems(p, check, reddit)
     n = len(keywords(p))
     parts = [f"Keywords: {n - len(gen)} of {n} specific"
              + (f", generic: {', '.join(gen)}" if gen else "")]

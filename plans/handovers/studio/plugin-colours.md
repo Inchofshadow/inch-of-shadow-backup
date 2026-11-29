@@ -80,3 +80,11 @@ Job colour only if 10+ sets saved in 2026 or in a User Library rack. New tags al
   - `label`: Plugin colours · cleaner Live browser tags from usage evidence
   - `next_step`: done 11-21; Amir approves → close (scratch DB copies moved to Trash; backup-before/ kept as undo)
   - `chrome`: false
+
+## 11-22 + 11-24: Synths folder additions (side chat from 🎸 Studio)
+
+- 11-22 02:44: Superior Drummer 3 → `Superior Drummer 3.vstpreset` (same method). Then paused by Amir; the other 24 of the 25-list are NOT done yet.
+- ⚠️ 11-22: my temp track "21 Superior Drummer 3" was still in his open set when he saved at 03:07/03:12, so it is in `A Dorian 11bpm Composotion [before gtr sync].als`. Amir: "dont delete anything", so it stays.
+- 11-24 00:11: Mx1K (Canunda, VST3 only, no AU; scanned in Live) → `Mx1K.vstpreset` (1 KB). Temp MIDI track in "A Dorian 11bpm Composotion 1" deleted via right-click → Delete. Set not saved. No tags changed (Mx1K colors = 1).
+- ⚠️ Lesson: after dropping on the Synths place, the browser keeps focus. The Delete key then asks to move the new preset to the Trash (cancelled, file safe). Delete temp tracks via right-click → Delete, never the key.
+- Synths folder: 21 files.

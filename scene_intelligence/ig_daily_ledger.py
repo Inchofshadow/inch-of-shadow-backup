@@ -341,6 +341,34 @@ def _claim_provider(script: str, *, path: Path, day: str, est_calls, endpoint: s
             fcntl.flock(lock, fcntl.LOCK_UN)
 
 
+def settle_provider_claim(script: str, day: str, actual_calls: int,
+                          path: Path = LEDGER_PATH) -> int:
+    """Lower today's provider claim for `script` to the calls it really made
+    (2026-11-29, Amir "build ... the 2 call savers"). The claim is taken up
+    front at the worst case; what was not used goes back to the day's budget.
+    Never raises a claim. -> calls freed."""
+    lock_path = path.with_suffix(".lock")
+    with open(lock_path, "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            data = _load(path)
+            freed = 0
+            for r in data["runs"]:
+                if (r.get("date") == day and r.get("script") == script
+                        and r.get("kind") == "provider"):
+                    claimed = int(r.get("est_calls") or 0)
+                    actual = max(0, int(actual_calls))
+                    if actual < claimed:
+                        r["claimed_calls"] = claimed
+                        r["est_calls"] = actual
+                        freed += claimed - actual
+            if freed:
+                _atomic_write(path, {"runs": data["runs"]})
+            return freed
+        finally:
+            fcntl.flock(lock, fcntl.LOCK_UN)
+
+
 def add_ledger_argument(parser) -> None:
     """Attach the uniform --override-ledger / --override-reason flags."""
     parser.add_argument(

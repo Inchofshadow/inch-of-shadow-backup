@@ -1,0 +1,53 @@
+Title: Spotify for Artists
+URL: https://artists.spotify.com/c/artist/5k4SyH7JRPMJe1RHYMI2CT/audience/stats?fromDate=2026-11-15&toDate=2026-11-21&metric=listeners
+Source element: <main>
+---
+You have 91 monthly active listeners
+
+This is 47% of your 195 monthly listeners.
+
+Learn more
+57% of your streams came from your monthly active listeners in the last 28 days.
+You got 2.2 streams / listener from your monthly active listeners in the last 28 days.
+2.2
+United Kingdom, Netherlands, and Albania have the highest share of monthly active listeners in the past 28 days.
+
+Stats this period
+
+Nov 15, 2026 - Nov 21, 2026 · Worldwide
+
+7 days
+Worldwide
+Listeners
+50
+-19.4%
+Monthly active listeners
+91
+-3.2%
+Streams
+89
+Streams / Listener
+1.8
+24.0%
+Saves
+4
+100.0%
+Playlist adds
+24
+4.3%
+Followers
+71
+Filter by source of streams
+Nov 15
+Nov 16
+Nov 17
+Nov 18
+Nov 19
+Nov 20
+Nov 21
+0
+10
+20
+Listeners · Nov 15, 2026 - Nov 21, 2026 Previous Period This Period Change
+Worldwide 62 50
+19.4%

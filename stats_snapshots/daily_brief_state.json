@@ -1,42 +1,43 @@
 {
   "reds": {
-    "2026-11-14": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1794KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-15": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1815KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-16": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1823KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-17": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1847KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-18": [
-      "IG session scored 7/10 · docs/reports/loop-close-ig-2026-11-18.md",
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1859KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-19": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1881KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-20": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 1895KB > 1500KB · schedule the archival job"
-    ],
     "2026-11-21": [
       "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
       "engagement_log.json at 1911KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-22": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 1932KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-23": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 1944KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-24": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 1959KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-25": [
+      "IG session scored 7/10 · docs/reports/loop-close-ig-2026-11-25.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 1972KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-26": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 1995KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-27": [
+      "IG session scored 7/10 · docs/reports/loop-close-ig-2026-11-27.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2007KB > 1500KB · schedule the archival job"
+    ],
+    "2026-11-28": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2030KB > 1500KB · schedule the archival job"
     ]
   },
   "proposed": {
     "🎬 Socials # · YouTube login renewal · Login expired ~#-#-#": "2026-11-06",
     "engagement_log.json at #KB > #KB · schedule the archival job": "2026-11-06"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-11-28"
 }

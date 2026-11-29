@@ -10,6 +10,19 @@ Amir 11-20: run on **Sat 11-21** instead, Sun 11-22 stays the last run. Decided 
 `plans/ig-sweep-2026-11/BUILD-BRIEF.md`. Each run is one one-time scheduled
 task `ig-sweep-run-N-MMDD` that reads THIS file and runs the BODY.
 
+**SWEEP 2 (Amir 11-22 option B; 11-23 picks = 15, run day "Tue 24 Nov").**
+One run, Tue 2026-11-24, 16:05 or later (after the 15:00 IG session), end
+22:00. No scheduled task: Amir starts it himself in the sweep 2 chat (single
+trigger). `ig_sweep.py` switches to sweep 2 files on its run dates
+(`SWEEP2_DATES`): page `plans/ig-sweep-2-page/index.html`, state/runs/picks under
+`plans/ig-sweep-2-2026-11/`; sweep 1 results stay excluded. For sweep 2, read
+this BODY with: command 6 = ArtifactData `list` on
+https://claude.ai/artifact/Wo64V4cka7EyJLWZ2GGLx6, collection `picks`, out_dir
+`plans/ig-sweep-2-2026-11/picks_live/<today>`; plan file
+`plans/ig-sweep-2-2026-11/runs/run-<today>.json`; step 1d shows the names as ONE
+PLAIN NUMBERED LIST (no table; 11-22 lesson: tables get cut off). Dry run
+shown to Amir 11-23 (15 names, 0 held).
+
 The regular session playbook (`docs/cowork-task-ig.md`) is NOT used for a
 sweep run: no likes, no follows, no vets, no plan-only engine call, no
 close_loops. Its Chrome, scope, popup and click rules apply here unchanged.
@@ -53,7 +66,7 @@ c. Command 1 (gates). Exit 3 = STOP and tell Amir the reasons. The gates check:
    a sweep run date, 16:00-22:00 Berlin, pauses.ig, the session detection
    cooldown, today not already closed, a plan file with names.
 d. SHOW THE BATCH, THEN WAIT (Amir 11-16: "before a sweep I wanna see the
-   batch names"). Post the run's names as a table (#, handle, group,
+   batch names"). Post the run's names as one plain numbered list (handle, group,
    followers, tap/suggestion) plus the held list, and END THE TURN. No
    Chrome, no clicks until Amir answers "go" (or similar) in this chat.
    If he names handles that stay: he taps Keep on the picks page (or says

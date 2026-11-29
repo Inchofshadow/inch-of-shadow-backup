@@ -85,6 +85,30 @@ def ig_line(d: date, needs: list[str]) -> str:
     return "Instagram   " + " · ".join(parts)
 
 
+IG_POOL_ALARM = 15        # follow pool below this = one line in "Needs you"
+IG_UNCHECKED_ALARM = 50   # unchecked names below this = same line
+
+
+def ig_supply_need(needs: list[str], pool=None, unchecked=None) -> None:
+    """Alarm 3 (2026-11-29, Amir "build the 3 alarms"): the pool fell 23 -> 11
+    in a week and no report said so. Reads the queue file only, zero calls."""
+    try:
+        if pool is None or unchecked is None:
+            if str(SI) not in sys.path:
+                sys.path.insert(0, str(SI))
+            from scene_intelligence.ig_dispatcher import unvetted_pending, vetted_pool_depth
+            pool = vetted_pool_depth() if pool is None else pool
+            unchecked = unvetted_pending() if unchecked is None else unchecked
+    except Exception:
+        return
+    if pool is None:
+        return
+    if pool < IG_POOL_ALARM or unchecked < IG_UNCHECKED_ALARM:
+        needs[:] = [n for n in needs if not n.startswith("IG follow pool low")]  # one line, not two
+        needs.append(f"IG follow supply low: pool {pool} (alarm below {IG_POOL_ALARM}), "
+                     f"unchecked names {unchecked} (alarm below {IG_UNCHECKED_ALARM})")
+
+
 def sc_line(d: date, needs: list[str]) -> str:
     text = _read(REPORTS / f"loop-close-sc-{d.isoformat()}.md")
     report = _read(SI / f"sc_session_report_{d.strftime('%Y%m%d')}.md") or ""
@@ -206,6 +230,8 @@ def now_line() -> str | None:
 def build(d: date) -> str:
     needs: list[str] = []
     lines = [f"🎬 Socials · {d.strftime('%a %m-%d')}", ig_line(d, needs), sc_line(d, needs)]
+    if d == date.today():   # the queue file holds only today's state
+        ig_supply_need(needs)
     for extra in (yt_line(d), bc_line(d)):
         if extra:
             lines.append(extra)

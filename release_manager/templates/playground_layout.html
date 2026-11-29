@@ -247,6 +247,9 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
                 <button type="button" class="btn btn-primary" data-px="3000">Export 3000 px</button>
                 <button type="button" class="btn btn-secondary" data-px="4000">Export 4000 px</button>
                 <label class="check"><input type="checkbox" id="exsizes" checked> + every platform size (artwork_resizer --cover)</label>
+                {% if photocraft_ok %}<button type="button" class="btn btn-primary" id="psdsave" title="Every piece as its own named layer, title and name as live text (PhotoCraft)">⬇️ Save as PSD</button>
+                <label class="check"><input type="checkbox" id="psd4k"> 4000 px</label>
+                {% else %}<span class="btn btn-secondary" id="psdoff" aria-disabled="true" style="opacity:.45;cursor:not-allowed" title="PhotoCraft not installed">⬇️ Save as PSD · PhotoCraft not installed</span>{% endif %}
                 <span class="sub" id="exinfo"></span>
             </div>
             <div class="lay-kept" id="kept"></div>
@@ -546,9 +549,9 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
         x.drawImage(im, -w * 0.5, -h, w, h);
         return x.getImageData(0, 0, N, N).data;
     }
-    function artCanvas(st) {   // the picture without text, cached per save + element state
+    function artCanvas(st, grab) {   // the picture without text, cached per save + element state; grab (System 91): also keep each piece apart, never cached
         var sv = SAVES[st.save], pk = pickFor(st), key = [st.save, pk, st.mdx, st.mdy, st.ms, st.os, st.owl, st.stars, st.starset, st.starplus, st.lw, st.nt, st.ntf, st.ntx, st.nty, st.nts, st.ntr, st.cols].join('|');
-        if (ARTC[key]) { ARTCACHE = {key: key, c: ARTC[key]}; return Promise.resolve(ARTC[key]); }
+        if (ARTC[key] && !grab) { ARTCACHE = {key: key, c: ARTC[key]}; return Promise.resolve(ARTC[key]); }
         return Promise.all([load(pk), NTP]).then(function (r0) { var d = r0[0], ntimg = r0[1];
             if (d.plain) { var pc = document.createElement('canvas'); pc.width = pc.height = d.N; var px2 = pc.getContext('2d'); px2.imageSmoothingQuality = 'high';
                 px2.drawImage(d.im, d.sx, d.sy, d.s, d.s, 0, 0, d.N, d.N); pc._masks = {}; pc._mc = null; pc._key = key;
@@ -614,6 +617,7 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
                 var ti = L.findIndex(function (x) { return x.k === 'trees'; });
                 L.splice(ti, 0, {k: 'newtree', m: newTreeMask(N, st, ntimg), c: hex(C[cv.trees] || C.cream), s: 1});
             }
+            var G = grab ? {bg: new Uint8ClampedArray(o.length), lay: L.map(function () { return new Uint8ClampedArray(o.length); })} : null;   // PSD pieces: the sky, then each element's colour + cover
             for (var p = 0; p < o.length; p += 4) {
                 var r = b[p], g = b[p + 1], bl = b[p + 2], s = sh[p] / 180;
                 // clear the moon's old place (and the stars when off) to the night sky
@@ -625,12 +629,14 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
                     else if (false) { var qq = p >> 2, X1 = qq % N + d.skyOff[0], Y1 = ((qq / N) | 0) + d.skyOff[1];
                         if (X1 >= 0 && Y1 >= 0 && X1 < N && Y1 < N) { var t1 = (Y1 * N + X1) * 4; if (!((d.m.trees && d.m.trees[t1] > 20) || (sk && sk[t1] > 20) || (d.m.hill && d.m.hill[t1] > 20))) { var hc2 = function (v) { return Math.max(-3, Math.min(5, v)); }; sk0 = d.low ? [sk0[0] + hc2(d.base[t1] - d.low[t1]), sk0[1] + hc2(d.base[t1 + 1] - d.low[t1 + 1]), sk0[2] + hc2(d.base[t1 + 2] - d.low[t1 + 2])] : sk0; } } }
                     r = r * (1 - e0) + sk0[0] * e0; g = g * (1 - e0) + sk0[1] * e0; bl = bl * (1 - e0) + sk0[2] * e0; }
+                if (G) { G.bg[p] = r; G.bg[p + 1] = g; G.bg[p + 2] = bl; G.bg[p + 3] = 255; }
                 for (var j = 0; j < L.length; j++) {
                     var a = L[j].m[p] / 255; if (!a) continue;
                     if (L[j].k === 'hill') a *= (1 - (mvd && d.omd[p] === 255 ? 255 : om[p]) / 255);   // the hill mask also caught the old moon (moved: its wider place, or a light rim shows)
                     if (L[j].k === 'line' && mvd) { a *= (1 - d.omd[p] / 255); if (!a) continue; }
                     if (L[j].k === 'line' && st.lw !== undefined && st.lw < 1) { a *= st.lw; if (!a) continue; }   // cut-line strength slider (11-09)
                     var f = L[j].s ? ((msh && (L[j].k === 'moon' || L[j].k === 'owl')) ? msh[p] / 180 : s) : 1, c = L[j].c;
+                    if (G) { var gq = G.lay[j]; gq[p] = c[0] * f; gq[p + 1] = c[1] * f; gq[p + 2] = c[2] * f; gq[p + 3] = a * 255; }
                     r = r * (1 - a) + c[0] * f * a; g = g * (1 - a) + c[1] * f * a; bl = bl * (1 - a) + c[2] * f * a;
                 }
                 o[p] = r; o[p + 1] = g; o[p + 2] = bl; o[p + 3] = 255;
@@ -647,6 +653,7 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
                 mc.getContext('2d').putImageData(id, 0, 0); return mc; }
             c._masks = {trees: maskCanvas(mt), moon: maskCanvas(mmo), hill: maskCanvas(mh), notmoon: maskCanvas(mmo, true)};
             c._mc = [d.mc[0] + (st.mdx || 0), d.mc[1] + (st.mdy || 0)];   // moon centre, for the red moonlight
+            if (G) { c._key = key; c._grab = {bg: G.bg, lay: L.map(function (ly, j) { return {k: ly.k, px: G.lay[j]}; })}; return c; }
             c._key = key; ARTCACHE = {key: key, c: c}; ARTC[key] = c; ARTK.push(key);
             if (ARTK.length > 12) delete ARTC[ARTK.shift()];
             return c;
@@ -865,6 +872,69 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
             clearTimeout(fxTimer);
             fxTimer = setTimeout(function () { all().then(function (ims) { fxBusy(false); if (ims.every(Boolean)) draw(); }); }, 300);
             return box;
+        });
+    }
+    // System 91 Plan A (Save as PSD): the cover as separate see-through pieces, painted with the same maths as render(),
+    // so the pieces stacked in a PSD give the picture the page shows. Nothing here changes what render() draws.
+    // Pieces (bottom to top): bg, hill, moon, owl, newtree, trees, stars, line (as present), fx0..fx4, moonlight, rim,
+    // tshadow, tgrain, tpix (the whole text as pixels), corners, cornersgrain, grain. Text also comes as numbers for live type.
+    function psdText(S, st) {   // where drawText() puts the title and the name, as numbers (px at S): baseline anchors, size, leading
+        var k = document.createElement('canvas').getContext('2d'), px = st.size * S, fam = FONTOK[st.font] === false ? 'sans-serif' : '"lf-' + st.font + '"';
+        k.textBaseline = 'alphabetic'; k.font = px + 'px ' + fam; k.letterSpacing = (st.track * px) + 'px';
+        var cap = k.measureText('H').actualBoundingBoxAscent || px * 0.72, tr = st.track * px, x = st.x * S, y = st.y * S, box3 = -1e9, lines = linesOf(st.lines);
+        lines.forEach(function (ln) { box3 = Math.max(box3, y + cap); y += cap * (1 + st.lead); });
+        // PhotoCraft counts the spacing after the last letter in a line's width, the page does not: shift the anchor by it
+        var ax = st.align === 'left' ? x : st.align === 'center' ? x + tr / 2 : x + tr;
+        var out = {title: {lines: lines, x: ax, y: st.y * S + cap, size: px, leading: cap * (1 + st.lead)}, name: null};
+        if (st.name) {
+            var npx = st.nsize * S, nt = st.ntrack === undefined ? 0.12 : st.ntrack; k.font = npx + 'px "ln-' + (st.nfont || 'marcellus') + '", serif'; k.letterSpacing = (nt * npx) + 'px';
+            var nw = k.measureText('Inch of Shadow').width - nt * npx, ny, nx = st.align === 'left' ? x : st.align === 'center' ? x - nw / 2 : x - nw;
+            if (st.npos === 'under') ny = box3 + 0.03 * S; else if (st.npos === 'top') { ny = 0.045 * S; nx = (S - nw) / 2; } else { ny = 0.93 * S; nx = (S - nw) / 2; }
+            k.textBaseline = 'top'; var a1 = k.measureText('H').actualBoundingBoxAscent; k.textBaseline = 'alphabetic'; var a2 = k.measureText('H').actualBoundingBoxAscent;
+            out.name = {x: nx, y: ny + a2 - a1, size: npx};   // drawText sets the name from its top edge; live type wants the baseline
+        }
+        return out;
+    }
+    function psdPieces(S, st) {
+        return artCanvas(st, true).then(function (c) {
+            var out = [], mix = mixOf(st).filter(function (e) { return e.k && e.w > 0; });
+            function cv(hq) { var x = document.createElement('canvas'); x.width = x.height = S; if (hq) x.getContext('2d').imageSmoothingQuality = 'high'; return x; }
+            function enlarge(src) { var x = cv(true); x.getContext('2d').drawImage(src, 0, 0, S, S); return x; }   // as render() enlarges the picture (tmp is 'high')
+            function fromPx(px) { var N = c.width, k = document.createElement('canvas'); k.width = k.height = N; k.getContext('2d').putImageData(new ImageData(px, N, N), 0, 0); return k; }
+            var G = c._grab;
+            if (G) { out.push({key: 'bg', canvas: enlarge(fromPx(G.bg))}); G.lay.forEach(function (ly) { out.push({key: ly.k, canvas: enlarge(fromPx(ly.px))}); }); }
+            else out.push({key: 'bg', canvas: enlarge(c)});   // a release on its own base picture: one picture layer
+            return Promise.all(mix.map(function (e) { return fxImage(c, e.k); })).then(function (imgs) {
+                if (imgs.some(function (x) { return !x; })) throw new Error('an effect could not be made');
+                var masked = mix.some(function (e) { return e.t && e.t !== 'all'; });
+                mix.forEach(function (e, i) {
+                    if (masked) { var lay = cv(false), lx = lay.getContext('2d'); lx.drawImage(imgs[i], 0, 0, S, S);   // render(): its own canvas, default smoothing
+                        if (e.t && e.t !== 'all' && c._masks && c._masks[e.t]) { lx.globalCompositeOperation = 'destination-in'; lx.drawImage(c._masks[e.t], 0, 0, S, S); }
+                        out.push({key: 'fx' + i, canvas: lay}); }
+                    else out.push({key: 'fx' + i, canvas: enlarge(imgs[i])});   // the whole-picture mix: the server turns the shares into layer opacities
+                });
+                if (st.hglow > 0 && c._masks && c._masks.hill) { var gl = moonLight(c, st.hglow); if (gl) out.push({key: 'moonlight', canvas: enlarge(gl)}); }
+                if (st.rim > 0) { var rl = rimLayer(c, st, true); if (rl) out.push({key: 'rim', canvas: enlarge(rl)}); }
+                if (st.flip) out.forEach(function (q) { var m = cv(false), mx = m.getContext('2d'); mx.translate(S, 0); mx.scale(-1, 1); mx.drawImage(q.canvas, 0, 0); q.canvas = m; });
+                // text: the soft shadow, the letters with their grain (textLayer without its shadow), and the whole text as one pixel copy
+                var u = S / 1080, T = cv(false); drawText(T.getContext('2d'), S, st);
+                if (st.tshadow) { var sh = cv(false), sx = sh.getContext('2d'); sx.drawImage(T, 0, 0); sx.globalCompositeOperation = 'source-in'; sx.fillStyle = '#000'; sx.fillRect(0, 0, S, S);
+                    var sl = cv(false), sx2 = sl.getContext('2d'); sx2.filter = 'blur(' + (7 * u) + 'px)'; sx2.globalAlpha = 0.9; sx2.drawImage(sh, -7 * u, 9 * u); out.push({key: 'tshadow', canvas: sl}); }
+                var tg = cv(false), tp = cv(false);
+                return Promise.resolve(st.tgrain ? textLayer(tg.getContext('2d'), S, Object.assign({}, st, {tshadow: false}), true) : null)
+                    .then(function () { if (st.tgrain) out.push({key: 'tgrain', canvas: tg}); return textLayer(tp.getContext('2d'), S, st, true); })
+                    .then(function () { out.push({key: 'tpix', canvas: tp});
+                        if (st.fcorner > 0) {   // finish(): the corners' dark gradient, then their rough grain (overlay)
+                            var k1 = cv(false), x1 = k1.getContext('2d'), gr = x1.createRadialGradient(S / 2, S / 2, S * 0.32, S / 2, S / 2, S * 0.75);
+                            gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,' + (0.9 * st.fcorner) + ')'); x1.fillStyle = gr; x1.fillRect(0, 0, S, S); out.push({key: 'corners', canvas: k1});
+                            var rough = document.createElement('canvas'); rough.width = rough.height = 1080; var rx = rough.getContext('2d');
+                            rx.drawImage(grainTile(), 0, 0); rx.globalCompositeOperation = 'destination-in';
+                            var g2 = rx.createRadialGradient(540, 540, 1080 * 0.38, 540, 540, 1080 * 0.75); g2.addColorStop(0, 'rgba(0,0,0,0)'); g2.addColorStop(1, 'rgba(0,0,0,1)');
+                            rx.fillStyle = g2; rx.fillRect(0, 0, 1080, 1080);
+                            var k2 = cv(false); k2.getContext('2d').drawImage(rough, 0, 0, S, S); out.push({key: 'cornersgrain', canvas: k2}); }
+                        if (st.fgrain > 0) { var k3 = cv(false); k3.getContext('2d').drawImage(grainTile(), 0, 0, S, S); out.push({key: 'grain', canvas: k3}); }
+                        return {pieces: out, text: psdText(S, st)}; });
+            });
         });
     }
     // guides
@@ -1119,7 +1189,7 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
         });
     }
     window.layoutSnap = {ml: ML, textOnly: function (ctx, S, st) { return drawText(ctx, S, st); }, masks: function (st) { return artCanvas(st).then(function (c) { return c._masks; }); }, kept: function () { return KEPT; }, now: function () { return D; }, item: item, colsFx: function (cols) { snapH(); D.cols = cols; setMix([]); persist(); sync(); buildStars(); buildCols(); buildFx(); draw(); }, starsUnderText: function (st) { return load(pickFor(st)).then(function (d) { var arr = starsParse(st, d.comps.length);   // stars hidden behind the title or the name (Amir 11-06: the star behind the F)
-        d.comps.forEach(function (c, i) { var cx = c.cx + arr[i][0], cy = c.cy + arr[i][1]; if (cx > st.x - 0.04 && cx < st.x + 2.75 * st.size + 0.04 && cy > st.y - 0.06 && cy < st.y + 3.4 * st.size + 0.03) arr[i][2] = 0; }); return starsStr(arr); }); }, start: function (i) { snapH(); D = fromKept(KEPT[i]); setMix([]); persist(); sync(); buildStars(); buildCols(); buildFx(); draw(); }, render: render, fromKept: fromKept, label: keptLabel};   // used to save keeps as pictures for a side page
+        d.comps.forEach(function (c, i) { var cx = c.cx + arr[i][0], cy = c.cy + arr[i][1]; if (cx > st.x - 0.04 && cx < st.x + 2.75 * st.size + 0.04 && cy > st.y - 0.06 && cy < st.y + 3.4 * st.size + 0.03) arr[i][2] = 0; }); return starsStr(arr); }); }, start: function (i) { snapH(); D = fromKept(KEPT[i]); setMix([]); persist(); sync(); buildStars(); buildCols(); buildFx(); draw(); }, render: render, fromKept: fromKept, label: keptLabel, psdPieces: psdPieces};   // used to save keeps as pictures for a side page
     function loadKept() { return fetch('/api/playground/' + encodeURIComponent(SLUG) + '/layouts-kept').then(function (r) { return r.json(); }).then(function (d) { KEPT = d.kept || []; return libFontsFor(KEPT.map(fromKept)).then(function () { renderKept(); markKept(); abFromUrl(); snapsButton(); }); }); }
     $('keep').onclick = function () {
         fetch('/api/playground/' + encodeURIComponent(SLUG) + '/layouts-kept', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(item(D))})
@@ -1158,6 +1228,25 @@ details.more summary { cursor: pointer; color: var(--text-secondary); font-size:
                 .then(function () { Array.prototype.forEach.call($('exportrow').querySelectorAll('button'), function (x) { x.disabled = false; }); });
         };
     });
+    // System 91 Plan A: Save as PSD. The pieces as PNGs + the settings go to the server, PhotoCraft builds the layered file.
+    if ($('psdsave')) $('psdsave').onclick = function () {
+        var px = $('psd4k').checked ? 4000 : 3000, info = $('exinfo'), st = Object.assign({}, D), kk = KEPT.find(function (x) { return same(x, item(st)); });
+        var btns = $('exportrow').querySelectorAll('button'); Array.prototype.forEach.call(btns, function (x) { x.disabled = true; });
+        info.textContent = '⏳ painting the layers at ' + px + ' px…';
+        psdPieces(px, st).then(function (r) {
+            var fd = new FormData(), i = 0;
+            fd.append('settings', JSON.stringify({px: px, keep: kk ? kk.id : null, layout: item(st), text: r.text}));
+            return (function next() {   // one PNG at a time: a few big pictures in memory, not all of them
+                if (i >= r.pieces.length) return fd; var q = r.pieces[i++]; info.textContent = '⏳ layer ' + i + ' / ' + r.pieces.length + '…';
+                return new Promise(function (res) { q.canvas.toBlob(res, 'image/png'); }).then(function (b) { fd.append(q.key, b, q.key + '.png'); q.canvas.width = 1; return next(); });
+            })();
+        }).then(function (fd) { info.textContent = '⏳ PhotoCraft is building the PSD…';
+            return fetch('/playground/' + encodeURIComponent(SLUG) + '/layout/psd', {method: 'POST', body: fd}); })
+            .then(function (r) { return r.json().catch(function () { throw new Error('the server answered ' + r.status); }); })
+            .then(function (d) { info.textContent = d.error ? '❌ ' + d.error : '✅ ' + d.file + ' · ' + d.layers + ' layers'; })
+            .catch(function (e) { info.textContent = '❌ PSD failed' + (e && e.message ? ': ' + e.message : ''); })
+            .then(function () { Array.prototype.forEach.call(btns, function (x) { x.disabled = false; }); });
+    };
     // colour saves: a column beside the picture, as tall as the picture
     function sizeSaves() { if (!$('stage') || !$('saves')) return; sizeSaves2(); }
     function sizeSaves2() {   // the saves fill the free space beside the picture: the column count that gives the biggest thumbnails

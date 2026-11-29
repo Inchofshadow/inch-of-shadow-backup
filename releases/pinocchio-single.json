@@ -2,7 +2,7 @@
   "schema_version": 1,
   "slug": "pinocchio-single",
   "created_at": "2026-09-13T21:59:03",
-  "updated_at": "2026-11-17T20:24:48",
+  "updated_at": "2026-11-23T20:55:21",
   "metadata": {
     "title": "Half the Night",
     "artist": "Inch of Shadow",
@@ -259,17 +259,17 @@
       "id": "credits_confirmed",
       "label": "All credits confirmed",
       "category": "metadata",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-11",
       "due_date": "2026-10-12",
-      "notes": ""
+      "notes": "All roles = Amir Miller on both tracks (set at the Symphonic submit)."
     },
     {
       "id": "isrc_codes",
       "label": "ISRC codes (from distributor)",
       "category": "metadata",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-11",
       "due_date": "",
       "notes": ""
     },
@@ -277,8 +277,8 @@
       "id": "upc_code",
       "label": "UPC (from distributor)",
       "category": "metadata",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-11",
       "due_date": "",
       "notes": ""
     },
@@ -286,17 +286,17 @@
       "id": "account_opened",
       "label": "Distributor account opened",
       "category": "distribution",
-      "done": false,
+      "done": true,
       "done_date": "",
       "due_date": "",
-      "notes": ""
+      "notes": "Symphonic account 150405 (Starter), in use since the earlier releases."
     },
     {
       "id": "release_submitted",
       "label": "Release submitted to Symphonic",
       "category": "distribution",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-11",
       "due_date": "2026-10-26",
       "notes": ""
     },
@@ -304,8 +304,8 @@
       "id": "distributor_approved",
       "label": "Distributor approved",
       "category": "distribution",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-12",
       "due_date": "2026-11-02",
       "notes": ""
     },
@@ -313,10 +313,10 @@
       "id": "bandcamp_setup",
       "label": "Bandcamp upload + pre-order live",
       "category": "distribution",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-13",
       "due_date": "2026-11-16",
-      "notes": ""
+      "notes": "Pre-order live 2026-11-13, EUR 4, instant track Half the Night."
     },
     {
       "id": "spotify_pitch",
@@ -333,7 +333,7 @@
       "category": "promotion",
       "done": false,
       "done_date": "",
-      "due_date": "2026-11-23",
+      "due_date": "2026-11-30",
       "notes": "CTA = FOLLOW on Spotify + pre-save. Hypeddit via SymphonicMS > Marketing, same as The Deceiver."
     },
     {
@@ -439,10 +439,10 @@
       "id": "fmt_cover",
       "label": "Cover 4000x4000, final before first submission",
       "category": "formats",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-09",
       "due_date": "",
-      "notes": ""
+      "notes": "Final cover 3000 px JPG (not 4000) + platform sizes exported."
     },
     {
       "id": "fmt_canvas",
@@ -565,8 +565,8 @@
       "id": "bandcamp_campaign_links",
       "label": "Bandcamp linked with campaign links (SC buy link, YouTube, smart link, Linktree)",
       "category": "post_release",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-11-13",
       "due_date": "",
       "notes": ""
     }
@@ -580,7 +580,7 @@
       "weeks_before": 7,
       "date": "2026-10-19",
       "category": "metadata",
-      "done": false
+      "done": true
     },
     {
       "id": "distributor_submit",
@@ -590,7 +590,7 @@
       "weeks_before": 5,
       "date": "2026-11-02",
       "category": "distribution",
-      "done": false
+      "done": true
     },
     {
       "id": "distributor_approved",
@@ -600,7 +600,7 @@
       "weeks_before": 4,
       "date": "2026-11-09",
       "category": "distribution",
-      "done": false
+      "done": true
     },
     {
       "id": "spotify_pitch",
@@ -610,7 +610,7 @@
       "weeks_before": 4,
       "date": "2026-11-13",
       "category": "promotion",
-      "done": false
+      "done": true
     },
     {
       "id": "blog_premiere_pitch",
@@ -630,7 +630,7 @@
       "weeks_before": 2,
       "date": "2026-11-23",
       "category": "distribution",
-      "done": false
+      "done": true
     },
     {
       "id": "presave_promo",

@@ -20,6 +20,9 @@ def _item(name, audit_date=None, seed_count=1):
         "status": "pending",
         "seed_count": seed_count,
         "audit_date": audit_date,
+        # fix E (2026-11-28): reach follows need a scene "pass"; these tests
+        # are about ordering, so every item carries the audit's pass verdict.
+        "ig_scene_relevance_verdict": "pass",
     }
 
 

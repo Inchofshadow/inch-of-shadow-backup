@@ -522,6 +522,13 @@ SWEEP_EXPORT_WINDOW_DAYS = 21
 # plan plus the existing POOL LOW warning -- never blind candidates.
 REACH_VETTED_ONLY = True
 
+# Fix E (2026-11-28, Amir "Yes, all five"; about non-music follows: "not good"):
+# a reach follow needs a scene "pass" from the bio keyword check. "unknown"
+# (score 0, no music signal) is skipped like a fail. Applied in the audit and
+# in build_reach_pool / stale_only_candidates. 61 of 198 November follows were
+# "unknown". Old behaviour: unknown passed (no such key).
+REACH_REQUIRE_SCENE_PASS = True
+
 # When a Scene contact was skipped as all_recent_sponsored_or_already_liked
 # (= no new content since our last visit), do not re-serve them for this many
 # days. The old skip-cooldown needed 2+ skips in 7 days and only held 5 days;
@@ -589,11 +596,24 @@ IN_SESSION_VET = {
 PROVIDER = {
     "name": "hikerapi",
     "daily_call_cap": 300,          # cost guard (~$0.30/day at Standard $0.001/call). Above 300: ask Amir with a reason each time (rule 2026-11-03)
-    "audit_per_day": 60,            # steady state (2 calls per candidate)
-    "audit_per_day_backlog": 100,   # while unchecked names > backlog_threshold
+    # Fix B (2026-11-28): the 35 calls freed from si_follow_flags (85 -> 50) go
+    # to the audit, +17 names. Old values: 60 / 100. Worst day: precheck 14 +
+    # builder 72 + audit 154 + list fetch 50 = 290; backlog day (no builder):
+    # 14 + 230 + 50 = 294. The ledger refuses anything above the 300 cap.
+    "audit_per_day": 77,            # steady state (2 calls per candidate)
+    "audit_per_day_backlog": 115,   # while unchecked names > backlog_threshold
     "backlog_threshold": 300,       # unvetted pending above this = backlog mode
     "builder_unvetted_floor": 200,  # builder runs when unvetted pending < this
     "builder_seeds_per_run": 8,     # best-yielding seeds first
+    # Fix C (2026-11-28, Amir "Yes, all five"): keep single-seed names that pass
+    # the static filters (old rule: 2+ seeds only). Seeds now come from
+    # ig_seed_pool.json (fresh SI picks; exhausted seeds retire themselves).
+    "builder_keep_single_seed": True,
+    # Call saver (2026-11-29, Amir "build ... the 2 call savers"): the audit
+    # treats its claim (2 x audit_per_day) as a call budget and takes names
+    # until it is used; a failed name costs 1 call, so more names per day for
+    # the same calls. False = the old fixed number of names.
+    "audit_fill_budget": True,
 }
 IG_DIRECT_API_ENABLED = False   # the old logged-in reads are OFF (2026-09-14)
 

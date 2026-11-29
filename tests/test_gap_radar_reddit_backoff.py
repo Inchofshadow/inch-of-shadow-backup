@@ -74,3 +74,22 @@ def test_other_http_error_skips_sub_short_line(fake_http, capsys):
     assert "r/djs: skipped, HTTP 500" in out
     assert "https://" not in out
     assert calls == ["djs", "synth"]
+
+
+def test_reddit_off_skips_the_source(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(g, "REDDIT_OFF", "closed")
+    monkeypatch.setattr(g, "raw_dir", lambda p: tmp_path)
+    monkeypatch.setattr(g, "reddit", lambda *a, **k: pytest.fail("Reddit was called"))
+    p = {"name": "t", "sources": {"reddit": {"subs": ["x"], "phrases": ['"y"']}}}
+    g.collect(p)
+    out = capsys.readouterr().out
+    assert "reddit: off, closed" in out and "no sources" in out
+
+
+def test_pre_check_skips_reddit_when_off(monkeypatch, tmp_path):
+    import profile_check as pc
+    monkeypatch.setattr(pc, "CACHE", tmp_path / "cache.json")
+    seen = []
+    p = {"name": "t", "sources": {"reddit": {"subs": ["x"], "phrases": []}}}
+    assert pc.source_problems(p, check=lambda a: seen.append(a) or "ok", reddit=False) == {"missing": [], "unknown": []}
+    assert seen == []

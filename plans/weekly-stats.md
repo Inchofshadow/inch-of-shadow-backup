@@ -2,6 +2,34 @@
 
 One section per week, newest first, written on Mondays by stats/weekly_summary.py from the daily snapshots. Numbers come from the snapshots only. SoundCloud and YouTube; Instagram is not collected (direct reads retired).
 
+## Week to 2026-11-23 (vs 2026-11-16)
+
+| Platform | Metric | Last week | This week | Change |
+|---|---|---|---|---|
+| SoundCloud | Followers | 507 | 531 | +24 |
+| SoundCloud | Following | 405 | 412 | +7 |
+| SoundCloud | Plays | 3509 | 3614 | +105 |
+| SoundCloud | Likes | 294 | 304 | +10 |
+| SoundCloud | Reposts | 61 | 61 | +0 |
+| SoundCloud | Comments | 74 | 75 | +1 |
+| YouTube | Subscribers | 6 | 6 | +0 |
+| YouTube | Views | 701 | 712 | +11 |
+| YouTube | Likes | 12 | 12 | +0 |
+| YouTube | Videos | 13 | 13 | +0 |
+| Spotify | Listeners (7 days) | – | 50 | – |
+| Spotify | Streams (7 days) | – | 89 | – |
+| Spotify | Saves (7 days) | – | 4 | – |
+| Spotify | Playlist adds (7 days) | – | 24 | – |
+| Spotify | Followers | – | 71 | – |
+
+| SoundCloud ratio | Last week | This week | Floor | Target |
+|---|---|---|---|---|
+| followers : following | 1.25:1 | 1.29:1 | 1:1 | 1.4-1.6:1 |
+
+- **The Deceiver +32 SoundCloud plays, top track.** Pin The Deceiver to the top of your SoundCloud profile this week.
+- **Insomnia DJ Set +23 plays, top set.** Add the Insomnia DJ Set to a SoundCloud playlist holding all your DJ sets.
+- **YouTube nearly flat, The Cure +5 views.** Link The Cure video in your SoundCloud and Spotify bios.
+
 ## Week to 2026-11-16 (vs 2026-11-09)
 
 Missing: no Spotify for Artists read for this week.

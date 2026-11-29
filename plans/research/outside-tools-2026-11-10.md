@@ -50,3 +50,31 @@ Telemetry: none of the four mature tools states telemetry on its download page; 
 - Inkscape 1.4.4 release notes (6 May 2026) via a reader mirror; inkscape.org returned 403 to the text reader
 - Graphite repo, github.com/GraphiteEditor/Graphite (alpha, MIT/Apache-2.0, 27.9k stars)
 - PhotoCraft: plans/research/photocraft-2026-11-09.md
+
+## 2026-11-23 re-check + install: PhotoCraft and LightCraft (Amir: "if everything is cool, you can install it")
+
+Read as text via the GitHub API (repo, releases, security advisories, issues). Then downloaded only the two official macOS DMGs and checked them before installing.
+
+| | PhotoCraft | LightCraft |
+|---|---|---|
+| What it is | Photoshop-like editor: layers, masks, type, real PSD files | Lightroom-like: photo library + raw development, non-destructive |
+| Repo | github.com/storytold/photocraft, 81.2k stars, Apache-2.0, created 2026-09-30 | github.com/storytold/lightcraft, 16.3k stars, Apache-2.0, created 2026-09-30 |
+| Installed | 0.23.1 (released 2026-11-12) in /Applications | 0.21.1 (released 2026-11-12) in /Applications |
+| Status | early alpha ("not yet a Photoshop replacement for daily professional work") | alpha |
+| Privacy (README) | "Open source, offline, and yours"; smart selection "no cloud and no account" | "No account, no cloud, no telemetry, no subscription" |
+| Security advisories | none published | none published |
+
+Checks done before install:
+- Release files built by GitHub Actions (uploader github-actions[bot]), with SHA256SUMS + a signed .asc.
+- SHA-256 of both downloads = the digest GitHub publishes for the asset (exact match).
+- `spctl`: DMG and app both "accepted, source=Notarized Developer ID", Developer ID Application: Learning Machines LLC (DJ6XS33FX8), chain to Apple Root CA, hardened runtime. Same result after the copy into /Applications.
+- Installer DMGs moved to the Trash (`~/.Trash/craft-dl-2026-11-23`).
+
+Open issues worth knowing (none is malware):
+- #12980: on macOS, PhotoCraft runs `osascript` with a base64 string at launch to read the monitor colour profile. Legitimate, but company antivirus (EDR) on managed Macs flags it. Amir's Mac has no EDR.
+- #12635: Windows Defender flags the main-branch source ZIP (generic ML detection `Wacatac.B!ml`); the same commit by hash is not flagged. Source ZIP only, not the Mac app.
+- #2939, #8557: release-pipeline hardening gaps (third-party build actions on movable tags, unsigned git commits). A maintainer confirms; the Mac app signature and Apple notarization are separate and pass.
+- Very young and very fast (5,847 open PhotoCraft issues, new release every 1-3 days), AI-written codebase, press questions about a "clean-room" Adobe clone. Use for drafts and internal work; keep our own export as the release master check.
+- Optional AI features (local models, an image-service API) exist as drafts or opt-in settings; nothing on by default per the READMEs. Not tested.
+
+Not done yet: no first launch, no trial on real files.

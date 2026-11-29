@@ -255,3 +255,11 @@ Best monthly lane = Claude Code skills; none reaches 500/month alone on the 11-0
 ### Ticket updates (Track 3, 11-17)
 - New 💶 Income ticket: "Track 3 build & sell research" · status done · who claude · note "plans/income-track3-build-sell-2026-11.md".
 - Proposed 💶 Income ticket: "KSK builder: learn week" · bucket next · who amir · next_step "Amir picks A (KSK), B (skills + exporter) or C (pitches)".
+
+## AI YouTube channel / AI digital products on IG: reality check (⚙️ System chat, 2026-11-28, $0, web search only)
+- Amir asked if the "Claude runs a YouTube channel / sells a digital product on IG" posts are real and how long to money.
+- YouTube: AI and faceless are allowed; mass-produced, templated channels lose monetization ("inauthentic content", renamed 07-2025, split into 3 types 07-2026, judged per channel). Creators report a demonetization wave 2026-11-16..23 hitting AI/faceless channels (self-reports, YouTube silent as of 11-24). A June 2026 report says recommendations favour a real face.
+- Time: monetized at about month 6-12; first months $50-500; long-form RPM ~$2-15, Shorts ~$0.02-0.10 per 1,000 views. All blog/vendor numbers, no audited case found; the loudest "results" come from course sellers.
+- IG digital products: Stan says only 14% of creators earn from digital products; median Stan creator under $300/month (third-party estimate).
+- Verdict given: real but slow, not passive; our best form = Offer 7 (media machine with Amir as the human) + one own product. Waiting on Amir's pick.
+- 11-28, Amir: "you got it completely wrong". Any product, not only his own skills ("even just like shoes"); income as soon as possible. Fast paths checked ($0, web): TikTok Shop affiliate DE (500 followers in Germany, 18+, age check; first order weeks; commission set by the seller, ~10-25% quoted, unverified); YouTube Shopping affiliate DE (live 2026-09-03, 10 retailers, needs YPP = slow); Amazon PartnerNet (no follower minimum for links, 3 sales in 180 days, 1-8%). Pick given: TikTok Shop affiliate on a new niche account. Waiting on Amir.

@@ -1553,6 +1553,40 @@
           "streams": 13
         }
       ]
+    },
+    "2026-11-21": {
+      "start": "2026-11-15",
+      "end": "2026-11-21",
+      "listeners": 50,
+      "monthly_active": 91,
+      "streams": 89,
+      "streams_per_listener": 1.8,
+      "saves": 4,
+      "playlist_adds": 24,
+      "followers": 71,
+      "changes_pct": {
+        "listeners": -19.4,
+        "monthly_active": -3.2,
+        "streams_per_listener": 24.0,
+        "saves": 100.0,
+        "playlist_adds": 4.3
+      },
+      "read_at": "2026-11-23T08:12:07",
+      "source": "Spotify for Artists, Audience, 7 days",
+      "top_songs": [
+        {
+          "title": "Farewell",
+          "streams": 27
+        },
+        {
+          "title": "Taka Juno",
+          "streams": 21
+        },
+        {
+          "title": "The Deceiver",
+          "streams": 20
+        }
+      ]
     }
   },
   "months": {

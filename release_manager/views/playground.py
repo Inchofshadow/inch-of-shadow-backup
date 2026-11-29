@@ -25,6 +25,8 @@ from release_manager.views.studio import _fonts, _font_file_url
 # artwork, with Spotify / record / Instagram previews. Composes in the browser.
 # ---------------------------------------------------------------------------
 from release_manager import playground as _pg
+from release_manager import psd_export as _psd
+from release_manager.tools import photocraft as _photocraft
 
 
 @app.route("/playground")
@@ -193,7 +195,8 @@ def playground_layout(slug):
                            hidden=_pg.wall_hidden(PROJECT_ROOT, slug),
                            pver={p: _pg.file_version(_pg.colour_path(PROJECT_ROOT, slug, p, "meta.json")) for p in picks},
                            igfeed=_pg.iggrid_feed(PROJECT_ROOT, slug), plain=plain, bver=_pg.file_version(base),
-                           cover_title=_pg.cover_title(rel), has_keeps=bool(_pg.layouts_kept(PROJECT_ROOT, slug)))
+                           cover_title=_pg.cover_title(rel), has_keeps=bool(_pg.layouts_kept(PROJECT_ROOT, slug)),
+                           photocraft_ok=_photocraft.available())
 
 
 @app.route("/playground/<slug>/layout/font")
@@ -436,6 +439,37 @@ def playground_layout_export(slug):
         except Exception as exc:   # the cover file is saved either way
             res["resized"] = {"ok": False, "files": [], "tail": str(exc)[:300]}
     return jsonify(res)
+
+
+@app.route("/playground/<slug>/layout/psd", methods=["POST"])
+def playground_layout_psd(slug):
+    """System 91 Plan A: Save as PSD. The page sends each piece of the cover as a PNG + a settings JSON;
+    PhotoCraft builds artwork/edits/<release>/photocraft/<slug>-keep<id>-<date>.psd with a JSON note beside it."""
+    if not _pg.SLUG.fullmatch(slug or ""):
+        abort(404)
+    rel = load_release(slug)
+    if rel is None:
+        abort(404)
+    if not _photocraft.available():
+        return jsonify({"error": "PhotoCraft not installed"}), 400
+    try:
+        files, total = {}, 0
+        for key, fs in request.files.items(multi=False):
+            if key not in _psd.KEYS:   # refused before a byte of it is read
+                raise ValueError("unknown layer " + key[:20])
+            data = fs.read(_psd.MAX_FILE + 1)
+            total += len(data)
+            if len(data) > _psd.MAX_FILE or total > _psd.MAX_TOTAL:
+                raise ValueError("layer %s is too big" % key)
+            files[key] = data
+        res = _psd.save_psd(PROJECT_ROOT, slug, rel, request.form.get("settings") or "", files)
+    except _photocraft.PhotoCraftError as exc:
+        return jsonify({"error": str(exc)[:300]}), 500
+    except ValueError as exc:
+        return jsonify({"error": str(exc)[:300]}), 400
+    except OSError as exc:   # disk full, Trash not writable: say so on the page
+        return jsonify({"error": "could not write the files: %s" % str(exc)[:200]}), 500
+    return jsonify(dict(res, ok=True))
 
 
 # System 94 (2026-11-11, Amir's picks A + T1): the studio drawer on the Layout page. One list of everything in the
