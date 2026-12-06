@@ -353,15 +353,20 @@ def settle_provider_claim(script: str, day: str, actual_calls: int,
         try:
             data = _load(path)
             freed = 0
-            for r in data["runs"]:
-                if (r.get("date") == day and r.get("script") == script
-                        and r.get("kind") == "provider"):
-                    claimed = int(r.get("est_calls") or 0)
-                    actual = max(0, int(actual_calls))
-                    if actual < claimed:
-                        r["claimed_calls"] = claimed
-                        r["est_calls"] = actual
-                        freed += claimed - actual
+            # Fable gate 2026-11-30: only the newest row is this run's claim.
+            # Settling every row of the day shrank an earlier run's count on
+            # a second run, so the ledger showed fewer calls than were made.
+            mine = [r for r in data["runs"]
+                    if r.get("date") == day and r.get("script") == script
+                    and r.get("kind") == "provider"]
+            if mine:
+                r = mine[-1]
+                claimed = int(r.get("est_calls") or 0)
+                actual = max(0, int(actual_calls))
+                if actual < claimed:
+                    r["claimed_calls"] = claimed
+                    r["est_calls"] = actual
+                    freed = claimed - actual
             if freed:
                 _atomic_write(path, {"runs": data["runs"]})
             return freed

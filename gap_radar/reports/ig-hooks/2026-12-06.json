@@ -1,0 +1,310 @@
+[
+ {
+  "name": "Track ID asked by timestamp",
+  "insight": "The most common question is what a track is, and people almost always anchor it to a minute mark. Others drop a bare timestamp just to flag a favourite moment, and sometimes another listener answers with the ID. There were no gear or how-it-was-made questions in this sample. The pull is the track and the moment.",
+  "examples": [
+   "track in the 1:50 ???",
+   "cancion del minuto 27:00??",
+   "rola del minuto 17:45",
+   "@42:10 MONSTER tune",
+   "the track I.d guy",
+   "09:26 ein Meisterwerk"
+  ],
+  "evidence_ids": [
+   11,
+   281,
+   282,
+   284,
+   270,
+   178,
+   119,
+   228,
+   230,
+   239,
+   241,
+   216,
+   188
+  ],
+  "use": "There is a moment at 2:14 where the bass drops out. Tell me if you hear it too.",
+  "strength": 5
+ },
+ {
+  "name": "Setlist and release requests",
+  "insight": "Fans ask for the tracklist, then for the music itself on stores or as alternate versions such as an instrumental or orchestral take. Unreleased material in a set creates a clear 'please release this' demand.",
+  "examples": [
+   "Setlist please!",
+   "could this be the tracklist?",
+   "puedes poner el track list",
+   "waiting on beatport or bandcamp",
+   "PLEASEEEE release these",
+   "instrumental version",
+   "orchestral version"
+  ],
+  "evidence_ids": [
+   58,
+   128,
+   283,
+   179,
+   120,
+   186,
+   289,
+   13,
+   21,
+   144,
+   218
+  ],
+  "use": "This one is not out yet. If you want it on Bandcamp, say so below and I will know.",
+  "strength": 5
+ },
+ {
+  "name": "Come to my city",
+  "insight": "Many commenters name their city or country and ask the artist to play there. Others say they would travel, or that they flew in for a show. Place is a strong reason to comment, and one person names Berlin directly.",
+  "examples": [
+   "please come to Germany",
+   "come back to sf asap",
+   "perform in Toulouse",
+   "come to Scandinavian",
+   "wish she was coming to Toronto",
+   "We'd love this stuff in Berlin",
+   "worth it flying in from Dallas"
+  ],
+  "evidence_ids": [
+   14,
+   36,
+   67,
+   95,
+   100,
+   103,
+   149,
+   170,
+   205,
+   64,
+   91,
+   75,
+   88,
+   63
+  ],
+  "use": "Berlin first. Where should this set travel next?",
+  "strength": 5
+ },
+ {
+  "name": "Where and when I listen",
+  "insight": "People describe the setting where the music lives for them: work, the gym, cleaning, painting, journaling, D&D sessions, the metro, driving, early mornings and sleep. Some commenters also give their local time and city.",
+  "examples": [
+   "listen while I work",
+   "my gym sessions",
+   "clean my house at the weekend",
+   "music I plan to paint to",
+   "journaling while listening",
+   "perfect sleeping music",
+   "8am here in Pensacola",
+   "last working hours"
+  ],
+  "evidence_ids": [
+   5,
+   55,
+   92,
+   94,
+   96,
+   105,
+   142,
+   159,
+   162,
+   199,
+   212,
+   237,
+   137,
+   315,
+   150,
+   152,
+   43
+  ],
+  "use": "Made for the walk home at 4am. Tell me where you play it.",
+  "strength": 5
+ },
+ {
+  "name": "Nostalgia and age as credentials",
+  "insight": "Older listeners state their age and the era or club they danced in, especially around new beat, darkwave and new wave. 'Brings me back' is the shared feeling. In the Spanish-language new beat comments it is the dominant voice.",
+  "examples": [
+   "55 old dj of the Golden Era of Darkwave",
+   "bring me 45 years back",
+   "63 yr young lady",
+   "nostalgia pura",
+   "a mis 52 años",
+   "brings me back",
+   "recordar es volver a vivir"
+  ],
+  "evidence_ids": [
+   51,
+   53,
+   85,
+   96,
+   194,
+   215,
+   255,
+   258,
+   259,
+   262,
+   265,
+   269,
+   260,
+   264,
+   279,
+   272
+  ],
+  "use": "Built on machines from 1987 and a room in 2026. Where were you the first time you heard EBM?",
+  "strength": 4
+ },
+ {
+  "name": "The shared praise vocabulary",
+  "insight": "The same small set of words repeats across scenes. Tracks are a 'banger', a set is 'fire', the mood is 'vibes', and the whole is 'magic' or a 'masterpiece'. A good set is often called a 'journey'.",
+  "examples": [
+   "another banger",
+   "parade of bangers",
+   "this mix is fire",
+   "pure vibes",
+   "purely magic",
+   "masterpiece",
+   "another great journey"
+  ],
+  "evidence_ids": [
+   5,
+   26,
+   117,
+   174,
+   220,
+   238,
+   134,
+   136,
+   148,
+   164,
+   89,
+   235,
+   243,
+   56,
+   171,
+   205,
+   214,
+   15,
+   16,
+   43,
+   287,
+   54,
+   92
+  ],
+  "use": "Not a banger. A slow burn that ends up in the same place.",
+  "strength": 4
+ },
+ {
+  "name": "Body takes over",
+  "insight": "Listeners describe involuntary movement: losing the body to the beat, dancing around the kitchen, a body that wants to move on the metro. Even pets and babies are pulled in. The feeling is physical and hard to resist.",
+  "examples": [
+   "lost my body to the beat",
+   "dancing around my kitchen",
+   "spine TINGLE and body WIGGLE",
+   "10 seconds to boogy",
+   "body wants to move",
+   "her ears danced",
+   "bobbing his head"
+  ],
+  "evidence_ids": [
+   12,
+   43,
+   223,
+   225,
+   246,
+   249,
+   83,
+   145,
+   222,
+   217
+  ],
+  "use": "The kick comes in at bar nine. Try standing still.",
+  "strength": 4
+ },
+ {
+  "name": "Dark music as late-night comfort",
+  "insight": "In the darker EBM and darkwave threads, people treat the music as a place to put heavy feelings. They mention nights fighting their own thoughts, depression and comfort, and they leave caring notes for whoever reads late at night. Darkness here is framed as consolation.",
+  "examples": [
+   "soundtrack of nights",
+   "somewhere to put the anger",
+   "listening to this late at night",
+   "helping me come out of my depression",
+   "so comforting",
+   "comforting like a second home"
+  ],
+  "evidence_ids": [
+   131,
+   133,
+   221,
+   70,
+   19,
+   50,
+   315
+  ],
+  "use": "For the hour when the thoughts get loud. Turn it up and let the bass hold some of it.",
+  "strength": 3
+ },
+ {
+  "name": "Discovery and recommend-me threads",
+  "insight": "Comments thank selectors for new names and 'digging'. An open question asking for favourite albums drew many replies listing records and missing gems. Asking for recommendations reliably pulls comments in the minimal wave and synth corner.",
+  "examples": [
+   "many discoveries for me",
+   "introduction to so many new artists",
+   "amazing Digger",
+   "Nice discovery",
+   "a couple of missing gems",
+   "What's your favorite Minimal Wave album?"
+  ],
+  "evidence_ids": [
+   81,
+   99,
+   103,
+   106,
+   224,
+   305,
+   306,
+   300,
+   301,
+   308,
+   309,
+   311,
+   313,
+   307
+  ],
+  "use": "One coldwave record that shaped this track. Which one shaped yours?",
+  "strength": 4
+ },
+ {
+  "name": "Spooky, Halloween and the dark-party look",
+  "insight": "Dark dance sets are framed through vampires, Halloween and horror. Commenters praise the eerie mood, outfits and crowd styling, and ask for themed mixes. The visual and seasonal darkness is part of what people comment on.",
+  "examples": [
+   "diabolically good",
+   "spooky",
+   "Halloween staple",
+   "perfect for Halloween",
+   "halloween themed mix?",
+   "vampire QUEEN",
+   "drip is exceptional",
+   "dubbed to Nosferatu"
+  ],
+  "evidence_ids": [
+   50,
+   52,
+   59,
+   61,
+   68,
+   111,
+   112,
+   124,
+   130,
+   60,
+   80,
+   108,
+   231,
+   56
+  ],
+  "use": "Black clothes, low light, 124 bpm. Dressing for it is half the night.",
+  "strength": 3
+ }
+]

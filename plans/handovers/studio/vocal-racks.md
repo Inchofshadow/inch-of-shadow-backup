@@ -158,3 +158,28 @@ Live was restarted by Amir (crash report 19:49 shown); built in a fresh Untitled
   - The AU version is not available: Live has "Use Audio Units v2" OFF (AU v3 + VST3 ON), and Auto-Tune Artist is AU v2 only. Not changed (global Live setting, needs Amir's go).
 - Working routine for now: in the rack he keeps, untick and re-tick "Use Low Latency" once per session (gear icon in the Auto-Tune window).
 - Amir 11-18: "Keep the re-tick". AU v2 stays OFF; no further Auto-Tune fix work.
+
+## Final summary + mistakes (12-01, before this chat is deleted; method now in music-tools/VOCAL-GUIDE.md)
+Built / changed:
+- Vocal FX racks in the User Library (batch 1 + batch 2 per the research README); racks on the Vocal group = a menu, Amir keeps ONE when recording.
+- "Vocal Template - Apollo (In 1).als" re-saved 11-18 11:42: soothe2 (4 sub-groups) and Abbey Road TG (MBSI rack) removed; Vocal group latency ~445 ms -> ~34 ms with all racks, ~1-7 ms with one. Old version in the Trash "(old 11-15)".
+- Read-only tools: music-tools/melodyne/pitch_measure.py (per file) + take_measure.py (per take lane via warp markers, whole set in ~18 s).
+Still unproven:
+- Not tested at the studio on the Apollo with a real singing pass.
+- RME template still has soothe2 + Abbey Road (not changed).
+- Auto-Tune Artist (VST3) reports ~58-63 ms on every load even with Low Latency ticked; routine = untick/re-tick once per session. AU v2 test not done (Live setting off, Amir: keep the re-tick).
+- Returns E/F/G latency not measured; Little AlterBoy (C) and Quadravox (D) still sit off in the returns (wet-only delay).
+- pitch_measure numbers are a home-made YIN; good for direction, not Melodyne-exact.
+- The 11-18 Night Melodyne work was a test, closed unsaved (11-30).
+Mistakes / slips -> lesson:
+1. Read Amir's mastering side question as a recording question -> ask which context before answering.
+2. Assumed the template's ticked Low Latency was active (it read 58 ms) -> always hover-measure in Live, a ticked box proves nothing.
+3. Double-click on the template in Live's browser started a rename; the NEW file landed in the Trash (put back at once) -> open templates via File > Open only, never double-click in the browser.
+4. First Melodyne settings reused D minor numbers -> measure each song first (Amir: every song is different).
+5. First measurement read only 7 of 20 files -> read ALL takes (Amir: "It's should read all takes!").
+6. Took "F minor" without checking the folder name "F Dorian" hard enough; ran the macro in F minor -> confirm the key against the project name/data before any snap; fixed by Restore Original + re-run.
+7. Melodyne opened on G Minor and three tracks were detected Percussive / Polyphonic Decay -> check scale AND algorithm on every track before any macro.
+8. One menu click off target closed the Melodyne window -> zoom on menus and click from a fresh full screenshot.
+9. Correct Pitch without "Snap to chord scale" snaps chromatic -> always tick it, or flat Bb's go to A.
+10. Melodyne Transfer edits do not follow comped/moved clips -> print (Freeze + Flatten) before consolidating; check gain devices (Utility +3 dB on Lead 8) first.
+11. Hand fixes over a 16-min take are not doable by screen -> hand-fix only the takes Amir picks.

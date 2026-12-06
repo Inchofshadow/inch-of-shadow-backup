@@ -40,7 +40,7 @@ def test_manual_follow_window_matches_config():
     src = open(m.__file__).read()
     assert "timedelta(days=UNFOLLOW_AFTER_DAYS)" in src
     assert "timedelta(days=7)" not in src
-    assert UNFOLLOW_AFTER_DAYS == 10   # 14 -> 10 on 2026-09-29 (Amir)
+    assert UNFOLLOW_AFTER_DAYS == 6    # 14 -> 10 (09-29), 10 -> 6 (12-01, Amir)
 
 
 def test_unresolved_manual_follow_reaches_tracker(tmp_path, monkeypatch):

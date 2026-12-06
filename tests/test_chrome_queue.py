@@ -25,6 +25,7 @@ CLICK = "mcp__claude-in-chrome__computer"
 def _no_real_root(monkeypatch, tmp_path):
     """Belt and braces: even a default-root call lands in tmp."""
     monkeypatch.setenv("CHROME_QUEUE_ROOT", str(tmp_path / "env-root"))
+    monkeypatch.setenv("CHROME_QUEUE_CCD_DIR", str(tmp_path / "ccd"))  # never the real app records
 
 
 @pytest.fixture
@@ -273,3 +274,30 @@ def test_hook_script_runs_as_subprocess(tmp_path):
                             capture_output=True, text=True, env=env)
     assert second.returncode == 0
     assert json.loads(second.stdout)["hookSpecificOutput"]["permissionDecision"] == "deny"
+
+
+# ---------- desktop-app ids (local_...) ----------
+
+def _ccd_record(tmp_path, local_id, **fields):
+    rec = tmp_path / "ccd" / "acct" / "org" / ("%s.json" % local_id)
+    rec.parent.mkdir(parents=True, exist_ok=True)
+    rec.write_text(json.dumps(dict(sessionId=local_id, **fields)))
+
+
+def test_local_id_claim_matches_the_hook_session(root, tmp_path):
+    """A chat claims with its app id; the hook sees the CLI id: same holder, no self-block."""
+    _ccd_record(tmp_path, "local_aaa", cliSessionId="cli-old", lastAssistantCliSessionId="cli-1")
+    assert cli(root, "claim", "--session", "local_aaa", "--title", "Release", "--profile", "p")[0] == 0
+    assert lock(root)["session"] == "cli-1"
+    code, out = run_hook(root, chrome_call("cli-1"), now=T0 + 1)
+    assert code == 0 and out == ""          # its own tools pass
+    assert cli(root, "release", "--session", "local_aaa", now=T0 + 2)[0] == 0
+    assert lock(root) == {}
+
+
+def test_local_id_falls_back(root, tmp_path):
+    _ccd_record(tmp_path, "local_bbb", cliSessionId="cli-b")
+    assert cq.canonical_session("local_bbb", tmp_path / "ccd") == "cli-b"
+    assert cq.canonical_session("local_unknown", tmp_path / "ccd") == "local_unknown"
+    assert cq.canonical_session("plain-id", tmp_path / "ccd") == "plain-id"
+    assert cq.canonical_session("local_../x", tmp_path / "ccd") == "local_../x"

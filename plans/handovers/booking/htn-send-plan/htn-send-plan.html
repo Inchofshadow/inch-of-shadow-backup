@@ -1,0 +1,584 @@
+<title>Half the Night Send Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: one narrow column for the phone; a day-by-day ledger, then the drafts to copy. */
+:root{
+  --bg:#D6D1C8; --surface:#E4E0D8; --fg:#0F0D0C; --muted:#5E5650; --line:#B9B2A7;
+  --accent:#4E2E63; --ig:#7A3B5C; --sc:#A4521F; --mail:#2F5566; --warn:#8A5A00; --warnbg:#EFE3C6;
+  --display:"Marcellus","Cormorant Garamond",Georgia,serif;
+  --body:"Jost","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F0D0C; --surface:#1B1816; --fg:#D6D1C8; --muted:#9C948B; --line:#3A3430;
+  --accent:#BFA3D4; --ig:#E29AB9; --sc:#F0A26B; --mail:#8CC3D6; --warn:#E8C26A; --warnbg:#2B2416; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F0D0C; --surface:#1B1816; --fg:#D6D1C8; --muted:#9C948B; --line:#3A3430;
+  --accent:#BFA3D4; --ig:#E29AB9; --sc:#F0A26B; --mail:#8CC3D6; --warn:#E8C26A; --warnbg:#2B2416; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;font-weight:400}
+.wrap{max-width:720px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:2.1rem;line-height:1.15}
+h2{font-size:1.45rem;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0;font-weight:500}
+p{margin:0}
+.kicker{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500}
+.lead{color:var(--muted);max-width:60ch}
+section{display:flex;flex-direction:column;gap:16px}
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.status div{background:var(--surface);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.status b{font-weight:500}
+.status span{color:var(--muted);font-size:.9rem}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;border-left:2px solid var(--accent)}
+.steps li{padding:10px 0 10px 16px;display:flex;flex-direction:column;gap:2px}
+.steps .who{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--accent)}
+.steps .who.claude{color:var(--muted)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:520px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--surface)}
+tbody th{font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.chan{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;padding:2px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.chan.ig{color:var(--ig)} .chan.sc{color:var(--sc)} .chan.email,.chan.form{color:var(--mail)}
+.drafts{display:flex;flex-direction:column;gap:8px}
+details.draft{background:var(--surface);border-radius:6px;padding:0 14px}
+details.draft summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0}
+details.draft summary::-webkit-details-marker{display:none}
+details.draft summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details.draft .who{font-weight:500;min-width:0}
+details.draft[open] summary{border-bottom:1px solid var(--line)}
+.where{color:var(--muted);font-size:.88rem;padding-top:10px;overflow-wrap:anywhere}
+.flag{background:var(--warnbg);color:var(--warn);font-size:.88rem;padding:8px 10px;border-radius:4px;margin-top:8px}
+pre{font-family:var(--body);white-space:pre-wrap;font-size:.95rem;line-height:1.5;margin:10px 0;padding:12px;border:1px dashed var(--line);border-radius:4px}
+ins{background:color-mix(in srgb,var(--accent) 22%,transparent);text-decoration:none;border-radius:2px}
+del{color:var(--warn);text-decoration:line-through}
+pre.oldpre{opacity:.75}
+.lbl{font-size:.8rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;margin:12px 0 0}
+.lbl .key{text-transform:none;font-weight:400;margin-left:6px}
+.chg{font-size:.72rem;margin-left:auto;padding:1px 6px;border:1px solid var(--accent);color:var(--accent);border-radius:3px}
+button.copy{font:inherit;font-size:.85rem;font-weight:500;background:var(--fg);color:var(--bg);border:0;border-radius:4px;padding:7px 14px;margin-bottom:14px;cursor:pointer}
+.note{font-size:.9rem;color:var(--muted)}
+.rules{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.stage{display:flex;flex-direction:column;gap:14px;padding-left:16px;border-left:2px solid var(--line)}
+.stage.now{border-left-color:var(--accent)}
+.stagehead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.stagehead .n{font-family:var(--display);font-size:1.6rem;color:var(--accent);line-height:1}
+.stagehead .when{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.mini{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.mini li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.mini .d{font-weight:500;min-width:7.5em;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+details.day{border-bottom:1px solid var(--line)}
+details.day>summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:6.5em 1fr;gap:2px 12px;padding:14px 0}
+details.day>summary::-webkit-details-marker{display:none}
+details.day .date{font-weight:500;font-variant-numeric:tabular-nums}
+details.day .what{min-width:0}
+details.day .meta{grid-column:2;font-size:.8rem;color:var(--muted)}
+details.day.done .date,details.day.done .what{color:var(--muted)}
+details.day.next>summary .date{color:var(--accent)}
+details.day.info>summary{cursor:default}
+.daybody{display:flex;flex-direction:column;gap:10px;padding-bottom:18px}
+.sentline{font-size:.92rem}
+.nextbox{background:var(--surface);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.nextbox b{font-family:var(--display);font-weight:400;font-size:1.3rem}
+</style>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:8px">
+  <p class="kicker">Half the Night EP · out Fri 11 Dec 2026</p>
+  <h1>Who gets it, when</h1>
+  <p class="lead">One line per send day. Tap a day to see its messages, each with a Copy button. Nothing goes out unless you send it.</p>
+</header>
+<div class="nextbox"><span class="kicker">Next up</span><b>Tue 1 Dec · Show hosts, private link, day 1</b><span class="note">ready · send after your OK, any day · 3 IG · 2 SC. Instagram max 5 a day.</span></div>
+<section>
+<details class="day done"><summary><span class="date">Fri 13 Nov</span><span class="what">Labels, first wave</span><span class="meta">✅ sent</span></summary><div class="daybody"><p class="sentline">✅ Fabrizio (email), Ori (email), Phantasy (email), Marsman (email), Pilatus (IG), Daribone (SoundCloud), 19 label emails (batch 4 + batch 2 part 1), Kendal, Aztronouth, Disco Pastors, Lumière Noire (email), 8 Bandcamp forms incl. Who Is Paula, Libertine (IG), 14 Nov: 20 more by email (batch 2, 5, 3). Then the last 26 incl. Anna for Correspondant + Dischi Autunno. Bounced: Roam (twice), Creme Organization, Junior Boy&#x27;s Own, Ladomat, Black Butter, BITE. Life And Death: Bandcamp form only., 16 Nov: last forms (Exploited, Skylax, CVNT, Life And Death) + Get Physical on LabelRadar, 17 Nov: Roam on IG (@jasonjppeters)</p><p class="note">About 85 labels reached, 13 to 17 Nov. All label work is done.</p><div class="drafts"></div></div></details><details class="day ok next" open><summary><span class="date">Tue 1 Dec</span><span class="what">Show hosts, private link, day 1</span><span class="meta">ready · send after your OK, any day · 3 IG · 2 SC</span></summary><div class="daybody"><p class="note">All 5 approved. IG 3 + SC 2.</p><div class="drafts"><details class="draft"><summary><span class="who">Sharlese Metcalf · Seattle, USA</span><span class="chan ig">IG</span></summary><p class="where">IG DM @sharlese_m</p><pre dir="auto">Hi Sharlese, how are you? :)
+
+I have a new EP, Half the Night, with some acid and dark disco electro vibe.
+It comes out Dec 11 and I wanted you to have it first.
+
+Download is on.
+Thank you so much 🖤
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Shia LaBiff (Michèl) · Frankfurt, Germany</span><span class="chan ig">IG</span></summary><p class="where">IG DM @shialabiff</p><pre dir="auto">Hi Michèl, how are you? :)
+
+Still so happy about the blank wave mix, thank you again 🖤
+I have a new EP, Half the Night.
+It comes out Dec 11 and I wanted you to have it first.
+
+Download is on.
+Thank you so much 🫶
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Christophe · mutant radio · Berlin / Buenos Aires</span><span class="chan ig">IG</span></summary><p class="where">IG DM @cristo.gxc</p><pre dir="auto">Hey, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I saw you have a show on mutant radio, so I wanted to send you something new.
+A new EP, Half the Night, with some acid and dark disco electro vibe.
+It comes out Dec 11, you can have it first.
+
+Download is on.
+Thank you so much 🖤
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Dynamic D (Dennis) · Netherlands</span><span class="chan sc">SC</span></summary><p class="where">SoundCloud message, soundcloud.com/dennis-vd-berg</p><pre dir="auto">Hi Dennis, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Thanks for the follow back!
+I have a new EP, Half the Night, some acid and dark disco vibe.
+It comes out Dec 11 and I wanted you to have it before that.
+
+Download is on.
+Thank you so much 🙏
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">DJ Gerhardt (Pierre) · Berlin</span><span class="chan sc">SC</span></summary><p class="where">SoundCloud message, soundcloud.com/bengerhardt</p><pre dir="auto">Hi Pierre, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I have a couple of your tracks in my sets!
+I made a new EP, Half the Night, some acid and dark disco electro vibe.
+It comes out Dec 11 and I wanted you to have it first.
+
+Download is on.
+Thank you so much 🙏
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day ok"><summary><span class="date">Wed 2 Dec</span><span class="what">Show hosts, private link, day 2</span><span class="meta">ready · send after your OK, any day · 5 IG · 2 SC</span></summary><div class="daybody"><p class="note">All need your OK. IG 5 + SC 2.</p><div class="drafts"><details class="draft"><summary><span class="who">Kat Richmond · Venn Radio · UK</span><span class="chan ig">IG</span></summary><p class="where">IG DM @kat_richmonduk</p><pre dir="auto">Hi Kat, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I have a new EP, Half the Night, with some acid and dark disco vibe.
+It comes out Dec 11 and I wanted you to have it before.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">yeshe gao · Furka Radio</span><span class="chan ig">IG</span></summary><p class="where">IG DM @sellyourmania</p><pre dir="auto">Hey Yeshe :)
+How are you?
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+A new EP from me, Half the Night, some acid and disco electro vibe.
+It comes out Dec 11 and I wanted you to have it first.
+
+Download is on.
+Thank you 🫶
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Curses · Rinse France · Berlin</span><span class="chan ig">IG</span></summary><p class="where">IG DM @cursesforever</p><pre dir="auto">Hi Curses, how are you? :)
+
+I&#x27;m Amir, I make EBM and acid as Inch of Shadow in Berlin, and this time it got more disco.
+I have a new EP, Half the Night.
+It comes out Dec 11 and I wanted you to have it before.
+
+Download is on.
+Thank you so much 🙏
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Heinrich Dressel · Minimal Rome · Rome, Italy</span><span class="chan ig">IG</span></summary><p class="where">IG DM @heinrichdressel</p><pre dir="auto">Hi Heinrich, how are you? :)
+
+I have a new unreleased acid EP, Half the Night, with some dark disco electro vibe.
+It comes out Dec 11 and I wanted you to have it first.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Belaria · Rinse France · Paris, France</span><span class="chan ig">IG</span></summary><p class="where">IG DM @belaria___</p><pre dir="auto">Hi Belaria, how are you? :)
+
+I&#x27;m Amir, I play as Inch of Shadow in Berlin.
+I just finished Half the Night, with some acid and dark disco vibe.
+It comes out Dec 11 and I wanted to send it to you first.
+
+Download is on.
+Thank you so much 🖤
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">GANGHAUS · guest mix series</span><span class="chan sc">SC</span></summary><p class="where">SoundCloud message, soundcloud.com/ganghaus1</p><pre dir="auto">Hey Ganghaus :)
+How are you?
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Thanks for the follow back!
+I have a new EP coming, Half the Night, some acid and dark disco electro vibe.
+It comes out Dec 11, wanted you to have it before that.
+
+Download is on.
+Thank you so much 🖤
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Hypnotic Groove · Inverness, Scotland, UK</span><span class="chan sc">SC</span></summary><p class="where">SoundCloud message, soundcloud.com/hypno_groove</p><pre dir="auto">Hi Hypnotic Groove, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I have a new EP, Half the Night, some acid and dark disco electro vibe.
+It comes out Dec 11 and I wanted you to have it first.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day info"><summary><span class="date">~Fri 4 Dec</span><span class="what">Decide on any label offer</span><span class="meta"></span></summary><div class="daybody"><p class="note">After this the release stays as it is. A Symphonic takedown takes 1 week to 1 month, whole release only, fees may apply.</p><div class="drafts"></div></div></details><details class="day info"><summary><span class="date">Fri 11 Dec</span><span class="what">Release</span><span class="meta"></span></summary><div class="daybody"><p class="note">SoundCloud goes public. Claude puts the public link into the December texts.</p><div class="drafts"></div></div></details><details class="day later"><summary><span class="date">Mon 14 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG · 1 SC</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Prinze · Epicure Records · Paris, France</span><span class="chan ig">IG</span></summary><p class="where">IG DM @prinzemusic</p><p class="flag">Public link goes in on 11 Dec.</p><pre dir="auto">Hey Prinze, how are you? :)
+Hope all is good man!
+
+Just released a new EP, Half the Night, some acid and dark disco electro vibe.
+Hope you will like it!
+
+Download is on.
+Thank you and have a lovely week 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Nightcrawler Music</span><span class="chan ig">IG</span></summary><p class="where">Nightcrawler Music · IG DM</p><pre dir="auto">Hey, how are you? :)
+
+So happy you liked The Deceiver 🖤
+I have a new EP, Half the Night.
+It just came out, and you were one of the first I wanted to send it to.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Ilayda</span><span class="chan ig">IG</span></summary><p class="where">Ilayda · IG DM</p><pre dir="auto">Hi Ilayda, how are you? :)
+
+Hope all is good with you!
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much! 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Carmilla Sioux</span><span class="chan ig">IG</span></summary><p class="where">Carmilla Sioux · IG DM</p><pre dir="auto">Hi Carmilla, how are you? :)
+
+I sent you Farewell back in May, and now I have a new EP, Half the Night.
+It just came out, and I thought of you.
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">George Kasradze (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @iamgeorgekasradze (your existing chat)</p><pre dir="auto">Hi George, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Jouan Reid</span><span class="chan sc">SC</span></summary><p class="where">Jouan Reid · SC DM</p><pre dir="auto">Hi Jouan, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Thanks for the follow back!
+I just released Half the Night, some acid and disco electro vibe.
+
+Download is on.
+Thank you 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Tue 15 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG · 1 SC</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">MOUSKY</span><span class="chan ig">IG</span></summary><p class="where">MOUSKY · IG DM</p><pre dir="auto">Hi Mousky, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night, some acid and dark disco electro vibe.
+Thought of you, would love to send it your way.
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">D3LMAT</span><span class="chan ig">IG</span></summary><p class="where">D3LMAT · IG DM</p><pre dir="auto">Hey D3LMAT :)
+How are you?
+
+I played your track in my blank wave mix, thank you for the music!
+My new EP just came out, Half the Night.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Extase Urbaine</span><span class="chan ig">IG</span></summary><p class="where">Extase Urbaine · IG DM</p><pre dir="auto">Hi Extase Urbaine, how are you? :)
+
+Your track was in my blank wave mix 🖤
+I just released a new EP, Half the Night.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Sassafras Tree</span><span class="chan ig">IG</span></summary><p class="where">Sassafras Tree · IG DM</p><pre dir="auto">Hi Sassafras Tree, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I just released a new EP, Half the Night, with some acid and dark disco vibe.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">RV820</span><span class="chan ig">IG</span></summary><p class="where">RV820 · IG DM</p><pre dir="auto">Hi RV820, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Thanks for following!
+My EP just came out, Half the Night, some acid and disco electro vibe.
+Hope you will like it!
+
+Download is on.
+Thank you 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Vox Sinistra</span><span class="chan sc">SC</span></summary><p class="where">Vox Sinistra · SC DM</p><pre dir="auto">Hi Vox Sinistra, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night, with some acid and dark disco vibe.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Wed 16 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Robotic Dub</span><span class="chan ig">IG</span></summary><p class="where">Robotic Dub · IG DM</p><pre dir="auto">Hi Robotic Dub, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Thank you for the follow!
+I have a new EP out, Half the Night, some acid and dark disco electro vibe.
+
+Download is on.
+Thank you 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Intergalactic Noize Commander</span><span class="chan ig">IG</span></summary><p class="where">Intergalactic Noize Commander · IG DM</p><pre dir="auto">Hi Intergalactic Noize Commander, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">MANGOLD</span><span class="chan ig">IG</span></summary><p class="where">MANGOLD · IG DM</p><pre dir="auto">Hi Mangold, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night, a bit of italo and acid in a dark disco groove.
+
+Download is on.
+Thank you so much ✨
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Melanie Havens</span><span class="chan ig">IG</span></summary><p class="where">Melanie Havens · IG DM</p><pre dir="auto">Hi Melanie, how are you? :)
+
+My new EP just came out, Half the Night.
+Thought of you, would love you to have it.
+
+Download is on.
+Thank you 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Paty Vapor</span><span class="chan ig">IG</span></summary><p class="where">Paty Vapor · IG DM</p><pre dir="auto">Hi Paty, how are you? :)
+
+I have a new EP out now, Half the Night, some acid and dark disco vibe.
+Thought of you, would love to send it your way.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Thu 17 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Lady Starlight</span><span class="chan ig">IG</span></summary><p class="where">Lady Starlight · IG DM</p><pre dir="auto">Hi Lady Starlight, how are you? :)
+
+I&#x27;m Amir, I make EBM and acid as Inch of Shadow in Berlin, and this time it got more disco.
+a new EP, Half the Night, just came out and I wanted you to have it.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Ubre Blanca</span><span class="chan ig">IG</span></summary><p class="where">Ubre Blanca · IG DM</p><pre dir="auto">Hey Ubre Blanca :)
+How are you?
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP, Half the Night, some acid and disco electro vibe.
+It just came out, I&#x27;d love you to have it.
+
+Download is on.
+Thank you 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Lucca Leeloo</span><span class="chan ig">IG</span></summary><p class="where">Lucca Leeloo · IG DM</p><pre dir="auto">Hey Lucca :)
+How are you?
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night, with some acid and disco electro vibe.
+I&#x27;d love you to have it.
+
+Download is on.
+Thank you 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Transgression</span><span class="chan ig">IG</span></summary><p class="where">Transgression · IG DM</p><pre dir="auto">Hi, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I just put out an EP, Half the Night, some acid and dark disco electro vibe.
+I wanted you to have it.
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Local Suicide</span><span class="chan ig">IG</span></summary><p class="where">Local Suicide (Brax and Vamparela) · IG DM</p><pre dir="auto">Hi Local Suicide, how are you? :)
+
+I&#x27;m Amir, I make music as Inch of Shadow in Berlin.
+I have a new EP, Half the Night, with some acid and dark disco electro vibe.
+It just came out, and I&#x27;d love you to have it.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Fri 18 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Franz Scala</span><span class="chan ig">IG</span></summary><p class="where">Franz Scala · IG DM</p><pre dir="auto">Hi Franz, how are you? :)
+
+I&#x27;m Amir, I make dark disco and acid as Inch of Shadow, from Berlin.
+I have a new EP, Half the Night.
+It just came out and I&#x27;d love you to have it.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Dollkraut</span><span class="chan ig">IG</span></summary><p class="where">Dollkraut · IG DM</p><pre dir="auto">Hi Dollkraut, how are you? :)
+
+I&#x27;m Amir, I play as Inch of Shadow in Berlin.
+I have a new EP out, Half the Night, some acid and dark disco electro vibe.
+Wanted to send it to you.
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Timothy J. Fairplay</span><span class="chan ig">IG</span></summary><p class="where">Timothy J. Fairplay · IG DM</p><pre dir="auto">Hi Timothy, how are you? :)
+
+I&#x27;m Amir, I play as Inch of Shadow in Berlin.
+My new EP just came out, Half the Night, with some acid and disco electro vibe.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Freudenthal</span><span class="chan ig">IG</span></summary><p class="where">Freudenthal · IG DM</p><pre dir="auto">Hey Freudenthal :)
+How are you?
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night.
+I&#x27;d love you to have it.
+
+Download is on.
+Thank you 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Bonnie Spacey</span><span class="chan ig">IG</span></summary><p class="where">Bonnie Spacey · IG DM</p><pre dir="auto">Hi Bonnie, how are you? :)
+
+Hope you&#x27;re doing well 🙂
+Just released a new EP, Half the Night, with some acid and dark disco electro vibe.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Sat 19 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Giulia Gutterer</span><span class="chan ig">IG</span></summary><p class="where">Giulia Gutterer · IG DM</p><pre dir="auto">Hi Giulia, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+My new EP just came out, Half the Night, with some acid and dark disco vibe.
+I&#x27;d love you to have it.
+
+Download is on.
+Thank you so much 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Tunik</span><span class="chan ig">IG</span></summary><p class="where">Tunik · IG DM</p><pre dir="auto">Hi Tunik, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I have a new EP out, Half the Night, some acid and dark disco vibe.
+Wanted you to have it.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Vladimir Ivkovic</span><span class="chan ig">IG</span></summary><p class="where">Vladimir Ivkovic · IG DM</p><pre dir="auto">Hi Vladimir, how are you? :)
+
+I&#x27;m Amir, I play as Inch of Shadow in Berlin.
+My new EP just came out, Half the Night.
+I wanted to send it to you.
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Hugo Tasis Herrero (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @hugot_habitacion615_radio (your existing chat)</p><pre dir="auto">Hi Hugo, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Moran (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @moran_musicc (your existing chat)</p><pre dir="auto">Hi Moran, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Sun 20 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 5 IG · 3 SC</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Legowelt</span><span class="chan ig">IG</span></summary><p class="where">Legowelt · IG DM</p><pre dir="auto">Hi, how are you? :)
+
+I&#x27;m Amir, I make EBM and acid as Inch of Shadow in Berlin, and this time it got more disco.
+a new EP, Half the Night, just came out.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Alberto Melloni</span><span class="chan ig">IG</span></summary><p class="where">Alberto Melloni · IG DM</p><p class="flag">Handle still needs a check before this send.</p><pre dir="auto">Hi Alberto, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+Your tracks are in my sets, I love them!
+My new EP just came out, Half the Night, a bit of italo in a dark disco groove.
+
+Download is on.
+Thank you so much 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Neksi (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @nekshu (your existing chat)</p><pre dir="auto">Hi Neksi, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Stellarcompanion · Belgrade, Serbia (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @stellarcompanion (your existing chat)</p><pre dir="auto">Hey, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Alen Skanner · Spain (DJ friend)</span><span class="chan ig">IG</span></summary><p class="where">IG DM @alenskanner (your existing chat)</p><pre dir="auto">Hey Alen, how are you? :)
+
+I have a new EP out, Half the Night, and I wanted to send it to you.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🫶
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Innershades</span><span class="chan sc">SC</span></summary><p class="where">Innershades · SC DM (per source note)</p><pre dir="auto">Hi Innershades, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I play your tracks a lot in my sets!
+I just released two of my own, Half the Night.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Quadratschulz</span><span class="chan sc">SC</span></summary><p class="where">Quadratschulz · SC DM</p><pre dir="auto">Hi Quadratschulz, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin. Your tracks are in my sets!
+My new EP just came out, Half the Night, some acid and dark disco electro vibe.
+
+Download is on.
+Thank you 🖤
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details><details class="draft"><summary><span class="who">Tassilo Vanhöfen</span><span class="chan sc">SC</span></summary><p class="where">Tassilo Vanhöfen · SC DM</p><pre dir="auto">Hi Tassilo, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+Big fan of your tracks, they are in my sets!
+I just released a new EP, Half the Night.
+Hope you will like it!
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details><details class="day later"><summary><span class="date">Mon 21 Dec</span><span class="what">DJ wave, public link</span><span class="meta">needs your OK · December · 1 SC</span></summary><div class="daybody"><div class="drafts"><details class="draft"><summary><span class="who">Massimiliano Pagliara</span><span class="chan sc">SC</span></summary><p class="where">Massimiliano Pagliara · SC DM</p><pre dir="auto">Hi Massimiliano, how are you? :)
+
+I&#x27;m Amir, Inch of Shadow, from Berlin.
+I play your music a lot in my sets!
+I just released a new EP, Half the Night, some acid and dark disco vibe.
+
+Download is on.
+Thank you so much 🙏
+
+[SC LINK]</pre><button type="button" class="copy">Copy text</button></details></div></div></details>
+</section>
+<p class="note">Link in every message before release: the private SoundCloud EP link (downloads on). Emails sign off "All the best, / Amir". Full drafts and history: plans/handovers/booking/htn-dj-promo.md.</p>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var pre=b.parentElement.querySelector('pre'); var t=pre.innerText;
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy text'},1600)}
+    function fallback(){var r=document.createRange();r.selectNodeContents(pre);var s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, copy it'}
+    try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+  });
+});
+</script>

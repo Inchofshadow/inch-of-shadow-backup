@@ -33,7 +33,7 @@ def test_one_point_per_day_the_last_reading_wins():
 
 def test_targets_are_written_ones_only():
     sc, ig = ratio_graph.TARGETS["soundcloud"], ratio_graph.TARGETS["instagram"]
-    assert sc["dec31"] == 1.2 and sc["long"] == (1.4, 1.6) and sc["long_when"] == "Aug 2027"
+    assert sc["dec31"] == 1.25 and sc["long"] == (1.4, 1.6) and sc["long_when"] == "Mar 2027"
     assert ig["dec31"] == 1.2 and ig["long_when"] is None        # Amir 2026-11-11: 1.2 by Dec 31; long run has no date
 
 
@@ -76,7 +76,7 @@ def test_stats_page_shows_both_ratio_graphs():
     html = app.test_client().get("/stats").get_data(as_text=True)
     sec = html.split('id="ratio"', 1)[1].split("</section>", 1)[0]
     assert 'id="ratio-soundcloud"' in sec and 'id="ratio-instagram"' in sec
-    assert "by Dec 31" in sec and "by Aug 2027" in sec and "Long run 1.4-1.6:1, no date" in sec
+    assert "by Dec 31" in sec and "by Mar 2027" in sec and "Long run 1.4-1.6:1, no date" in sec
     # Amir 2026-11-12: the Now card in the LADDER look (side column with the big number, graph beside)
     assert sec.count('class="sb-ladder-box rg-box') == 2 and sec.count('class="sb-ladder-now"') == 2
     # Amir 2026-11-12: the section comes right under the OFF PACE line; the score cards stay in their

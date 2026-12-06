@@ -76,3 +76,5 @@ Settings, final for this song (F minor scale):
 - Not done: hand fixes (> +-25 ct -> +-10 ct). Too many notes over 16 min to do by screen; better on the takes Amir picks after consolidating.
 - Slip: one menu click landed off target while switching Lead 10 and closed the window; nothing changed by it.
 - Amir 11-18: hand fixes "Only picked takes" -> Claude waits until he has consolidated and named the takes.
+
+## 11-30 CLOSED: Amir "i closed those projects// all of this was a test" (relayed by the parent chat). Night set closed WITHOUT saving: the Melodyne work above is gone, Save As / Freeze + Flatten question void. Do not touch Live for it. Kept: the settings + method + scripts (music-tools/melodyne/pitch_measure.py, take_measure.py) for the next real session.

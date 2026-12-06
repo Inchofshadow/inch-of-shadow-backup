@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Dancing through the sadness",
+  "insight": "Across bands, the strongest recurring feeling is a contradiction listeners name themselves: the music is sad and gloomy, yet it makes them move. Sorrow is something to dance with, not fix. Euphoria and despair sit side by side, and a dark room becomes a place where pain is held off.",
+  "examples": [
+   "surprised that you can be sad and dance at the same time",
+   "wants to dance inside sadness and dark memories",
+   "calls the mood euphoric despair",
+   "the club as a room where the world's pain can't enter"
+  ],
+  "evidence_ids": [
+   232,
+   244,
+   250,
+   96,
+   100,
+   108,
+   245,
+   255
+  ],
+  "use": "Write a verse that never resolves the grief: the narrator keeps dancing because stopping would mean feeling it fully.",
+  "strength": 5
+ },
+ {
+  "name": "Alone in the room, hiding from light",
+  "insight": "Many listeners picture themselves as introverts dancing or listening alone in a bedroom, cave or dark corner. They link the music to solitude and to choosing shadow over being seen. Some tie it to modern loneliness; others joke or worry about why they avoid the light.",
+  "examples": [
+   "goth nerds dancing alone in their rooms",
+   "introverts grateful someone made this for them",
+   "wonders why they've always been afraid of the light",
+   "reads a song as wanting to arrive unseen, a block away"
+  ],
+  "evidence_ids": [
+   98,
+   0,
+   197,
+   328,
+   329,
+   339,
+   331,
+   106,
+   99
+  ],
+  "use": "A night alone in the apartment, switching lights off one by one as an act of self-protection that also feels like freedom.",
+  "strength": 5
+ },
+ {
+  "name": "Night driving and cruising",
+  "insight": "The car at night comes up again and again as the place where these songs land. People mention loud volume, driving for work and aimless cruising. The empty dark road works as a private stage.",
+  "examples": [
+   "the perfect song for a night drive",
+   "blasting it loud alone in the car in Lima",
+   "a rideshare driver playing it all shift long",
+   "something to cruise the night with, like a redemption"
+  ],
+  "evidence_ids": [
+   56,
+   143,
+   295,
+   332,
+   236,
+   35
+  ],
+  "use": "A late-shift driver crossing an empty Berlin at 3am, with the city lights as the only audience for a private confession.",
+  "strength": 4
+ },
+ {
+  "name": "Midnight in the dark club",
+  "insight": "Listeners keep placing the music in a specific nightlife scene. It is the alternative club between midnight and 2am, or the feeling of being lost inside an 80s club. A festival stage can turn into a goth club, and people want to dance the whole night.",
+  "examples": [
+   "what a dark alternative club feels like from midnight to two",
+   "like being lost inside an 80s club",
+   "a festival stage turned into a goth club",
+   "wants to dance the entire night"
+  ],
+  "evidence_ids": [
+   116,
+   259,
+   260,
+   77,
+   53,
+   100,
+   61,
+   135
+  ],
+  "use": "Set the song inside the exact hour the club peaks, when strangers become a single body and nobody asks how you are.",
+  "strength": 4
+ },
+ {
+  "name": "Beauty in ruins, borrowed nostalgia",
+  "insight": "Brutalist and post-Soviet imagery makes listeners feel that sad, ugly places are also beautiful. Some feel nostalgia for childhoods in the late Cold War or Yugoslavia. Others feel homesick for an era they never lived in, as if it were stolen from them, and sense that they now live in its ruins.",
+  "examples": [
+   "a place both ugly and deeply atmospheric",
+   "grew up in Yugoslavia, sees only nostalgia",
+   "homesick for the 70s-80s they never lived",
+   "we live in the ruins of what was built"
+  ],
+  "evidence_ids": [
+   5,
+   18,
+   28,
+   22,
+   3,
+   16,
+   4,
+   15,
+   25
+  ],
+  "use": "Walk through a crumbling housing block and mourn a future that was promised there but never arrived.",
+  "strength": 4
+ },
+ {
+  "name": "The music as a lifeline",
+  "insight": "Several people describe these bands as what carried them through hard times. They mention loneliness, illness and the weight of winter, and even a reason to keep living at 57. Calm and comfort come from dark sounds.",
+  "examples": [
+   "got them through tough times alone",
+   "an older fan says it makes them want to keep living",
+   "makes winter a little more bearable",
+   "a live set that feels oddly calming and reassuring"
+  ],
+  "evidence_ids": [
+   97,
+   193,
+   245,
+   115,
+   162,
+   118,
+   133,
+   340
+  ],
+  "use": "A thank-you song to a stranger's voice that kept the narrator alive through one long winter.",
+  "strength": 4
+ },
+ {
+  "name": "Escape versus daily routine",
+  "insight": "Listeners feel the pull between the grind and getting out. Retail jobs, the dark walk to work, computer workdays and a Monday after the weekend set the scene. The music is the crack in the routine where freedom is imagined.",
+  "examples": [
+   "the tension between wanting to flee and accepting routine",
+   "a song for being stuck working retail",
+   "walking to work in the dark, thinking about being alone",
+   "like Monday morning after a hard weekend"
+  ],
+  "evidence_ids": [
+   73,
+   76,
+   89,
+   99,
+   287,
+   347,
+   25,
+   41
+  ],
+  "use": "A commuter at dawn rehearsing an escape that never happens, while the beat insists it could.",
+  "strength": 4
+ },
+ {
+  "name": "Cold sound against the season",
+  "insight": "Listeners keep tying the music to weather and season, often as a tension. Cold music against summer heat, a dark release in gloomy winter, and rain with a warm bed all appear. Early autumn mornings and summertime goth come up too.",
+  "examples": [
+   "heat outside, but the music stays cold",
+   "releasing darkwave in deep winter feels right",
+   "rain, cozy bed and a new song, life is good",
+   "fits an early autumn morning"
+  ],
+  "evidence_ids": [
+   33,
+   189,
+   192,
+   245,
+   338,
+   71,
+   57
+  ],
+  "use": "A summer song that stays cold: someone carrying winter inside them through a heatwave.",
+  "strength": 3
+ },
+ {
+  "name": "Cinematic sleaze and desire",
+  "insight": "Fans read the songs as scenes from Lynch or Cronenberg films and describe an erotic, sleazy, liminal mood. They mention dim late-80s rooms, latex and the urge to hide the screen. Desire mixes with menace.",
+  "examples": [
+   "a mix of Crash, Lost Highway and Possession",
+   "a dimly lit corner where someone dances, very sensual",
+   "haunting and frankly erotic",
+   "has to check nobody is looking at their screen"
+  ],
+  "evidence_ids": [
+   34,
+   40,
+   49,
+   60,
+   96,
+   301,
+   304,
+   106,
+   348,
+   66,
+   35
+  ],
+  "use": "A car-crash romance in neon and chrome where danger and attraction are the same impulse.",
+  "strength": 3
+ },
+ {
+  "name": "Youth replayed, not a phase",
+  "insight": "Listeners measure their own aging against the music. Older fans hear their 80s teenage years again, and others got into it in their teens and are now in their 30s. Some note pretending to be in 1983, or recall all-nighters at university.",
+  "examples": [
+   "brings back being 15 to 20 in the 80s",
+   "got into it as a teen, now past 30, wasn't a phase",
+   "2011 pretending to be 1983",
+   "recalls studying at night to songs like this"
+  ],
+  "evidence_ids": [
+   175,
+   167,
+   257,
+   75,
+   289,
+   4,
+   129,
+   59
+  ],
+  "use": "Someone in their thirties returning to the club of their youth, asking if they're too old to still be here.",
+  "strength": 3
+ }
+]

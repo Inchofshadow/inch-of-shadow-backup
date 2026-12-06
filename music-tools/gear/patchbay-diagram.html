@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patchbay + MIDI: Ambertone studio</title>
+<style>
+  :root { --bg:#0F0D0C; --ink:#D6D1C8; --dim:#8a847b; --line:#2a2623; --q:#6b6660; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.4 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width:1400px; margin:0 auto; padding:24px; }
+  h1 { font-weight:500; font-size:22px; margin:0 0 4px; letter-spacing:.02em; }
+  h2 { font-weight:500; font-size:16px; margin:32px 0 8px; color:var(--ink); }
+  .sub { color:var(--dim); margin:0 0 16px; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; margin:8px 0 12px; color:var(--dim); font-size:12px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .sw { width:12px; height:12px; border-radius:3px; display:inline-block; }
+  .scroll { overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:8px; }
+  svg text { font-family:-apple-system, "Helvetica Neue", Arial, sans-serif; }
+  .note { color:var(--dim); font-size:12px; margin-top:8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Patchbay + MIDI</h1>
+  <p class="sub">Ambertone studio. Source: Amir, 2026-12-03. Dashed + ❓ = not confirmed yet. Data file: patchbay.md</p>
+
+  <h2>Patchbay (Neutrik, 24 × 2) · A top row = OUT (sources) · B bottom row = IN (destinations)</h2>
+  <div class="legend" id="legend"></div>
+  <div class="scroll"><svg id="bay"></svg></div>
+  <p class="note">Coloured curves = front patch cables in the 12-03 photos (PCM70 out → RME In 11/12; red end ❓). Bottom 1-8 = RME UFX II back inputs, 9/11/12 = RME front inputs. RME In 10 = direct XLR, not in the bay. Dot between rows lit = normalled (top feeds bottom with no front cable, Amir 12-03). Red × = flipped, not normalled (Sherman 21-22, PCM70 23-24).</p>
+
+  <h2>MIDI · read left to right</h2>
+  <div class="legend"><span><i class="sw" style="background:#D6D1C8"></i>MIDI</span><span><i class="sw" style="background:#A784B5"></i>CV</span><span><i class="sw" style="background:#6F9BB0"></i>Back into RME (recording)</span><span>━ solid = Amir confirmed</span><span>┅ dashed = 21 Jan GPT plan ❓</span></div>
+  <div class="scroll"><svg id="midi"></svg></div>
+  <p class="note">Note: the 11-13 Polysix notes say Ableton drives the Polysix "straight from the RME". On this map that path runs RME Out A → Thru → Analog Four → Polysix (hypothesis ❓).</p>
+</main>
+<script>
+// ---------- DATA (edit here; keep in sync with patchbay.md) ----------
+const COLORS = {
+  synth:'#C9A46A', drum:'#B9735B', mpc:'#D6D1C8', rme:'#6F9BB0',
+  guitar:'#8DAA7A', outboard:'#A784B5', free:'#5c5853', unknown:'#3a3633', empty:'#3a3633'
+};
+const LABELS = { mpc:'MPC (brain)', synth:'Synths', drum:'Drum / bass machines', rme:'RME UFX II',
+  guitar:'Guitar / pedals', outboard:'Outboard FX', free:'Free patch point', unknown:'Empty' };
+// each point: n, top {t, kind, q}, bottom {t, kind, q}, normal: null|'N'|'HN'|'T'|'I'
+const BAY_RAW = [
+  {n:1,  top:{t:'MPC L',kind:'mpc'},       bot:{t:'RME In 1',kind:'rme'}},
+  {n:2,  top:{t:'MPC R',kind:'mpc'},       bot:{t:'RME In 2',kind:'rme'}},
+  {n:3,  top:{t:'JV-1010 L',kind:'synth'}, bot:{t:'RME In 3',kind:'rme'}},
+  {n:4,  top:{t:'JV-1010 R',kind:'synth'}, bot:{t:'RME In 4',kind:'rme'}},
+  {n:5,  top:{t:'Digitakt',kind:'drum',q:1},       bot:{t:'RME In 5',kind:'rme'}},
+  {n:6,  top:{t:'Polysix',kind:'synth'},       bot:{t:'RME In 6',kind:'rme'}},
+  {n:7,  top:{t:'TR-707',kind:'drum'},         bot:{t:'RME In 7',kind:'rme'}},
+  {n:8,  top:{t:'RE-303',kind:'drum'},         bot:{t:'RME In 8',kind:'rme'}},
+  {n:9,  top:{t:'Guitar',kind:'guitar'},       bot:{t:'RME In 9 F',kind:'rme'}},
+  {n:10, top:{t:'empty',kind:'unknown'}, bot:{t:'empty',kind:'unknown'}},
+  {n:11, top:{t:'free',kind:'free'},           bot:{t:'RME In 11 F',kind:'rme'}},
+  {n:12, top:{t:'free',kind:'free'},           bot:{t:'RME In 12 F',kind:'rme'}},
+  {n:13, top:{t:'RME Out 3',kind:'rme'},       bot:{t:'empty',kind:'unknown'}},
+  {n:14, top:{t:'RME Out 4',kind:'rme'},       bot:{t:'empty',kind:'unknown'}},
+  {n:15, top:{t:'RME Out 5',kind:'rme'},       bot:{t:'empty',kind:'unknown'}},
+  {n:16, top:{t:'RME Out 6',kind:'rme'},       bot:{t:'empty',kind:'unknown'}},
+  {n:17, top:{t:'empty',kind:'unknown'}, bot:{t:'empty',kind:'unknown'}},
+  {n:18, top:{t:'empty',kind:'unknown'}, bot:{t:'empty',kind:'unknown'}},
+  {n:19, top:{t:'empty',kind:'unknown'}, bot:{t:'empty',kind:'unknown'}},
+  {n:20, top:{t:'empty',kind:'unknown'}, bot:{t:'empty',kind:'unknown'}},
+  {n:21, top:{t:'Sherman out',kind:'outboard'}, bot:{t:'Sherman in',kind:'outboard'}},
+  {n:22, top:{t:'Sherman out',kind:'outboard'}, bot:{t:'Sherman in',kind:'outboard'}},
+  {n:23, top:{t:'PCM70 out L',kind:'outboard',q:1}, bot:{t:'PCM70 in',kind:'outboard'}},
+  {n:24, top:{t:'PCM70 out R',kind:'outboard',q:1}, bot:{t:'empty',kind:'unknown'}},
+];
+const BAY = BAY_RAW.map(p=>({...p, normal: (p.top.t==='empty'&&p.bot.t==='empty')?null:([21,22,23,24].includes(p.n)?'I':'N')}));
+// Front patch cables seen in Amir's photos 12-03. Ends matched by cable colour = hypothesis.
+const PATCHES = [
+  {from:['top',23], to:['bot',11], color:'#8a5a44', t:'brown'},
+  {from:['top',24], to:['bot',12], color:'#8e6bbf', t:'purple'},
+  {from:['top',6],  to:['bot',23], color:'#c8453b', t:'red ❓'},
+];
+// MIDI: columns left to right = computer -> RME ports -> hub -> instruments -> chained instruments.
+// ok:1 = Amir confirmed. kind: 'midi' | 'cv' | 'rec' (back into the RME for recording)
+const MIDI_NODES = {
+  ableton:{x:70,  y:235, w:100, t:'Ableton', ok:1},
+  outA:{x:270, y:90,  w:110, t:'MIDI 1 Out · rear', port:1}, outB:{x:270, y:290, w:110, t:'MIDI 2 Out · front', port:1},
+  inA:{x:270,  y:360, w:110, t:'MIDI 1 In · rear', port:1},  inB:{x:270, y:420, w:110, t:'MIDI 2 In · front', port:1},
+  thru:{x:480, y:90,  w:120, t:'4-way Thru', ok:1},  mpc:{x:480, y:290, w:120, t:'MPC Live II', ok:1},
+  ody:{x:700,  y:30,  w:120, t:'ARP Odyssey', ok:1}, dt:{x:700, y:90, w:120, t:'Digitakt', ok:1},
+  t707:{x:700, y:150, w:120, t:'TR-707', ok:1},      a4:{x:700, y:210, w:120, t:'Analog Four', ok:1},
+  jv:{x:700,   y:290, w:120, t:'JV-1010', ok:1},
+  re303:{x:910,y:90,  w:110, t:'RE-303', ok:1},      poly:{x:910, y:210, w:110, t:'Polysix', ok:1},
+  dark:{x:910, y:30,  w:110, t:'Dark Time?', off:1}
+};
+const MIDI_EDGES = [
+  {a:'outA', b:'thru', ok:1},
+  {a:'thru', b:'ody', ok:1}, {a:'thru', b:'dt', ok:1}, {a:'thru', b:'t707', ok:1}, {a:'thru', b:'a4', ok:1},
+  {a:'dt',   b:'re303', t:'Thru', lx:830, ok:1},
+  {a:'outB', b:'mpc',  t:'→ In A', ok:1},
+  {a:'mpc',  b:'jv',   t:'Out B', ok:1},
+  {a:'a4',   b:'poly', t:'A4 Thru', ok:1},
+  {a:'a4',   b:'ody',  t:'CV · rarely', ok:1, kind:'cv', pts:[[760,210],[800,210],[800,30],[760,30]]},
+  {a:'mpc',  b:'inA',  t:'Out A', kind:'rec', ok:1, pts:[[480,305],[480,360],[325,360]]},
+  {a:'poly', b:'inB',  t:'MIDI Out', kind:'rec', ok:1, pts:[[910,225],[910,420],[325,420]]},
+];
+// ---------- DRAW ----------
+const NS='http://www.w3.org/2000/svg';
+function el(tag, attrs, parent, text){ const e=document.createElementNS(NS,tag);
+  for(const k in attrs) e.setAttribute(k,attrs[k]); if(text!==undefined) e.textContent=text; parent.appendChild(e); return e; }
+
+const lg=document.getElementById('legend');
+for(const k in LABELS){ const s=document.createElement('span');
+  s.innerHTML=`<i class="sw" style="background:${COLORS[k]}"></i>${LABELS[k]}`; lg.appendChild(s); }
+
+(function drawBay(){
+  const svg=document.getElementById('bay'), cw=54, pad=40, W=pad*2+cw*BAY.length, H=300;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('width',W); svg.setAttribute('height',H);
+  el('rect',{x:pad-10,y:70,width:cw*BAY.length+20,height:160,rx:8,fill:'#1a1715',stroke:'#2a2623'},svg);
+  el('text',{x:pad-24,y:118,fill:'#8a847b','font-size':11,'text-anchor':'end',transform:`rotate(-90 ${pad-24} 118)`},svg,'OUT');
+  el('text',{x:pad-24,y:190,fill:'#8a847b','font-size':11,'text-anchor':'end',transform:`rotate(-90 ${pad-24} 200)`},svg,'IN');
+  BAY.forEach((p,i)=>{
+    const cx=pad+cw*i+cw/2;
+    el('text',{x:cx,y:150,fill:'#8a847b','font-size':11,'text-anchor':'middle'},svg,(p.nq?p.n+'?':p.n));
+    [['top',110,60],['bot',190,250]].forEach(([row,y,ly])=>{
+      const s=p[row], c=COLORS[s.kind];
+      el('circle',{cx,cy:y,r:14,fill:'#0F0D0C',stroke:c,'stroke-width':s.q?2:3,'stroke-dasharray':s.q?'3 3':''},svg);
+      el('circle',{cx,cy:y,r:5,fill:c,opacity:s.q?.5:1},svg);
+      const t=el('text',{x:cx,y:ly,fill:s.q?'#8a847b':'#D6D1C8','font-size':10,'text-anchor':'middle',
+        transform:`rotate(-35 ${cx} ${ly})`},svg,s.t+(s.q&&s.t!=='?'?' ❓':''));
+    });
+    // normal-mode dot
+    if(p.normal==='I'){ el('line',{x1:cx-4,y1:161,x2:cx+4,y2:169,stroke:'#c8453b','stroke-width':2},svg); el('line',{x1:cx+4,y1:161,x2:cx-4,y2:169,stroke:'#c8453b','stroke-width':2},svg); }
+    else el('circle',{cx,cy:165,r:3,fill:p.normal?'#D6D1C8':'#3a3633'},svg);
+  });
+  // patch cables
+  const px=n=>pad+cw*(n-1)+cw/2, py=r=>r==='top'?110:190;
+  PATCHES.forEach(c=>{ const x1=px(c.from[1]),y1=py(c.from[0]),x2=px(c.to[1]),y2=py(c.to[0]);
+    el('path',{d:`M${x1} ${y1} C ${x1} ${y1+120}, ${x2} ${y2+120}, ${x2} ${y2}`,fill:'none',stroke:c.color,'stroke-width':4,opacity:.8,'stroke-linecap':'round'},svg); });
+  // group brackets
+  const groups=[[1,8,'RME In 1-8 (back)'],[9,12,'RME In 9, 11, 12 (front)'],[13,16,'RME Out 3-6'],[17,20,'empty'],[21,22,'Sherman FB'],[23,24,'PCM70']];
+  groups.forEach(([a,b,t])=>{ const x1=pad+cw*(a-1)+6, x2=pad+cw*b-6;
+    el('line',{x1,y1:272,x2,y2:272,stroke:'#5c5853'},svg);
+    el('text',{x:(x1+x2)/2,y:288,fill:'#8a847b','font-size':11,'text-anchor':'middle'},svg,t); });
+})();
+
+(function drawMidi(){
+  const svg=document.getElementById('midi'), W=1000, H=460, bh=30;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('width',W); svg.setAttribute('height',H);
+  const COL={midi:'#D6D1C8', cv:'#A784B5', rec:'#6F9BB0'};
+  const defs=el('defs',{},svg);
+  for(const k in COL){ const m=el('marker',{id:'ar-'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto'},defs);
+    el('path',{d:'M0 0 L10 5 L0 10 z',fill:COL[k]},m); }
+  // column headers
+  [[70,'Computer'],[270,'RME UFX II MIDI'],[480,'Hub'],[700,'Instruments'],[910,'Chained']].forEach(([x,t])=>
+    el('text',{x,y:H-6,fill:'#5c5853','font-size':11,'text-anchor':'middle'},svg,t));
+  // RME frame
+  el('rect',{x:200,y:60,width:140,height:385,rx:10,fill:'none',stroke:'#6F9BB0','stroke-opacity':.5},svg);
+  // USB link Ableton -> RME
+  el('line',{x1:120,y1:235,x2:200,y2:235,stroke:'#6F9BB0','stroke-width':3},svg);
+  el('text',{x:160,y:228,fill:'#8a847b','font-size':10,'text-anchor':'middle'},svg,'USB');
+  [['outA',90],['outB',290],['inA',360],['inB',420]].forEach(([k,y])=>{
+    el('line',{x1:200,y1:235,x2:215,y2:y,stroke:'#6F9BB0','stroke-opacity':.5},svg); });
+  const R=n=>MIDI_NODES[n];
+  MIDI_EDGES.forEach(e=>{
+    const A=R(e.a), B=R(e.b), kind=e.kind||'midi', c=COL[kind];
+    let pts=e.pts;
+    if(!pts){ const x1=A.x+A.w/2, x2=B.x-B.w/2, mx=(x1+x2)/2;
+      pts = A.y===B.y ? [[x1,A.y],[x2,B.y]] : [[x1,A.y],[mx,A.y],[mx,B.y],[x2,B.y]]; }
+    el('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:c,'stroke-width':e.ok?2.5:1.6,
+      'stroke-dasharray':e.ok?'':'6 4','stroke-linejoin':'round','marker-end':`url(#ar-${kind})`},svg);
+    if(e.t){ const p=pts[pts.length-2], q=pts[pts.length-1];
+      const lx = kind==='rec' ? (p[0]+q[0])/2 : (pts.length>2 ? (pts[1][0]+pts[pts.length-1][0])/2 : (p[0]+q[0])/2);
+      const ly = kind==='rec' ? q[1]-6 : (pts.length>2 ? pts[pts.length-1][1]-6 : q[1]-6);
+      el('text',{x:e.lx||(e.kind==='cv'?808:lx),y:e.kind==='cv'?125:ly,fill:c,'font-size':10,'text-anchor':e.kind==='cv'?'start':'middle'},svg,e.t); }
+  });
+  for(const k in MIDI_NODES){ const n=MIDI_NODES[k];
+    const fill=n.port?'#13202a':'#1a1715', stroke=n.port?'#6F9BB0':(n.off?'#3a3633':'#8a847b');
+    el('rect',{x:n.x-n.w/2,y:n.y-bh/2,width:n.w,height:bh,rx:6,fill,stroke,'stroke-dasharray':(n.ok||n.port)?'':'3 3'},svg);
+    const label = n.off ? n.t+' · off' : n.t;
+    el('text',{x:n.x,y:n.y+4,fill:n.off?'#5c5853':'#D6D1C8','font-size':12,'text-anchor':'middle'},svg,label); }
+})();
+</script>
+</body>
+</html>

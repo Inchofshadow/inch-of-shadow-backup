@@ -1,4 +1,4 @@
-# Polysix MIDI: handover (🎸 Studio 12, proposed number)
+# Polysix MIDI: handover (🎸 Studio 12, confirmed by ⚙️ System 12-01)
 
 Started 2026-11-13 from the 🎸 Studio parent chat. Amir asked: learn the Polysix manual and the
 "Tubetech" MIDI manual, tell him how to check whether his Polysix gets MIDI and which channel it is on.

@@ -74,7 +74,7 @@ Job colour only if 10+ sets saved in 2026 or in a User Library rack. New tags al
 
 ## Ticket updates (for ⚙️ System to merge)
 
-- 🎸 Studio (new, next free number; ⚙️ confirms):
+- 🎸 Studio 15 (confirmed by ⚙️ System 12-01, commit 84563de):
   - `bucket`: 🔥 now
   - `who`: 🙋 amir (pick), then 🎃
   - `label`: Plugin colours · cleaner Live browser tags from usage evidence
@@ -88,3 +88,29 @@ Job colour only if 10+ sets saved in 2026 or in a User Library rack. New tags al
 - 11-24 00:11: Mx1K (Canunda, VST3 only, no AU; scanned in Live) → `Mx1K.vstpreset` (1 KB). Temp MIDI track in "A Dorian 11bpm Composotion 1" deleted via right-click → Delete. Set not saved. No tags changed (Mx1K colors = 1).
 - ⚠️ Lesson: after dropping on the Synths place, the browser keeps focus. The Delete key then asks to move the new preset to the Trash (cancelled, file safe). Delete temp tracks via right-click → Delete, never the key.
 - Synths folder: 21 files.
+
+## 12-04 15:35-15:47: Synths folder filled (side chat from 🎸 Studio)
+
+- Ask (Amir 12-04): "still many of them are missing" + "include Ravel piano as well". SWAM (20) left out, not asked.
+- ✅ 26 presets added, same method (load on a temp track in the open Untitled set, drop the device on the Synths place). Folder on disk: 21 → 47 files.
+  - Instruments (16): EZdrummer 3, Bedroom Drummer, MT-PowerDrumKit, XO, Kontakt 7, BBC Symphony Orchestra, Vestral Voices, Tundra, SOLO, TSUD, UADx Ravel Grand Piano, UADx Electra 88 Vintage Keys, UADx Waterfall B3 Organ, Twin 3 (FabFilter; Live names it "Twin 3"), Flow Motion Stereo, OVox Instrument Stereo.
+  - Amps/FX on a temp audio track (9): Ampeg SVTVR Classic (Plugin Alliance, not the UAD one), Helix Stadium Native, UADx Paradise Guitar Studio, UADx Dream 65 / Lion 68 / Ruby 63 / Showtime 64, bx_bassdude, FX-Omnisphere.
+  - R-50e (1): not a plugin. It is the "CS R-50e" Drum Rack pack (`SAMPLES MAC/Cluster New Wave/CS-R50e-Live`, also under Packs). Saved Kit 1 only → `R-50e Kit 1.adg` (Kits 2 and 3 not added).
+- ~~Skipped: Sampler, Simpler~~ → done 16:26, see below.
+- Notes: EZdrummer 3 loads with "No libraries found" (EZX drive not mounted); preset saved anyway. MT-PowerDrumKit shows its donation screen; Helix asked to update to 1.4.1 (Cancel clicked, nothing installed).
+- Temp tracks: MIDI "9 …" and audio "10 Audio" (both landed inside the Guitar group) deleted via right-click → Delete. Track list is back to how it was. Set not saved (still "Untitled"); it has undo history from the temp tracks. No colour tags changed, no number keys pressed, nothing deleted.
+- Plug-in windows were hidden with Cmd+Alt+P while working.
+
+## 12-04 16:24-16:27: Sampler + Simpler added, Sampler grey (Amir: "Yes, add them", "sampler also should be grey")
+
+- Hidden sidebar items are set in the Library sidebar's own "Edit" button (hover the Library heading), not in Settings. Before: Instruments (`view:X-Synths`) IsEnabled=false in `~/Library/Preferences/Ableton/Live 12.3/Library.cfg`.
+- Instruments shown for the job, then hidden again → sidebar back as he had it.
+- ✅ `Sampler.adv` + `Simpler.adv` in Synths (both loaded his own default presets: "Using Default Preset"). Folder now 49 files.
+- ✅ Sampler tagged ⚪ grey (collection "Vocals", key 7). Live DB `files` 224357: colors 1 → 129. Simpler unchanged (1).
+- Temp MIDI track "20 Simpler" deleted via right-click → Delete; track list back as before. Set not saved.
+
+## 12-04: SWAM uninstalled (Amir: "i wanna delet ALL SWAM content from my mac", "yes please make sure u uninstall all files")
+
+- Dry run first: 80 paths, ~2.2 GB. 20 VST3 + 20 AU, /Library/Application Support/Audio Modeling, /Users/Shared/Audio Modeling (incl. Software Center), 38 prefs plists. No set in PROJECTS (Backup folders skipped) and no User Library rack used SWAM.
+- Moved to the Trash via Finder (Amir typed the admin password); checked: 0 of 80 paths left. Manifest + undo: `music-tools/uninstall/swam-removed-2026-12-04.txt`, `undo_swam_removal_2026-12-04.sh` (or Finder "Put Back" before the Trash is emptied).
+- Live still lists SWAM until a plug-in rescan.

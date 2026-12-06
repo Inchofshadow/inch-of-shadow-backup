@@ -1,0 +1,109 @@
+# Tone Library download list (2026-12-04)
+
+Target: ~/Music/Tone Library/<Guitar|Bass>/<Band>/<Album> - <Sound>/ with one subfolder per slot (load each with the plugin's "Load Folder").
+
+- Guitar/The Cure/Seventeen Seconds - Clean  [6 files]  (cure-early)
+  - amp: Roland JC-120B Jazz Chorus (official) -> 6 .nam
+- Guitar/The Cure/Faith to Bloodflowers - 6-string bass (Bass VI)  [71 files]  (cure-b6)
+  - amp: Peavey Ultra 60W pack -> 70 .nam
+  - ir: Marshall 1960 4x12, G12M Greenback -> 1 IR .wav
+- Guitar/The Cure/Disintegration - Clean  [24 files]  (cure-dis)
+  - amp: Selmer Zodiac Twin 30 pack -> 24 .nam
+- Guitar/The Cure/Disintegration - Drive  [33 files]  (cure-dis-d)
+  - ped: Boss SD-1 Super Overdrive -> 9 .nam
+  - amp: Selmer Zodiac Twin 30 pack -> 24 .nam
+- Guitar/The Cure/Songs of a Lost World, live rig - Clean  [6 files]  (cure-solw)
+  - amp: Roland JC-120B Jazz Chorus (official) -> 6 .nam
+- Guitar/Placebo/Without You I'm Nothing - Drive  [1 files]  (pla-wyin-d)
+  - amp: Marshall JCM900 SL-X -> 1 .nam
+- Guitar/Placebo/Without You I'm Nothing - Clean  [3 files]  (pla-wyin-c)
+  - amp: Fender '65 Twin Reverb Reissue -> 3 .nam
+- Guitar/Placebo/Without You I'm Nothing - Crunch (Orange side)  [9 files]  (pla-wyin-o)
+  - amp: Orange OR120 head + cab -> 9 .nam
+- Guitar/Placebo/Loud Like Love - Drive  [6 files]  (pla-lll)
+  - amp: Marshall JCM800 2203 + Marshall 4x12 -> 6 .nam
+- Guitar/Smashing Pumpkins/Siamese Dream - Fuzz  [41 files]  (sp-sd)
+  - ped: EHX Op-Amp Big Muff -> 35 .nam
+  - amp: Marshall JCM800 2203 + Marshall 4x12 -> 6 .nam
+- Guitar/A Perfect Circle/Mer de Noms - Clean to lead  [7 files]  (apc-mdn)
+  - amp: Naylor Super-Drive 60 -> 6 .nam
+  - ir: Marshall 1960 4x12, G12M Greenback -> 1 IR .wav
+- Guitar/A Perfect Circle/Eat the Elephant - Clean  [3 files]  (apc-ete)
+  - amp: Fender '65 Twin Reverb Reissue -> 3 .nam
+- Guitar/Puscifer/Money Shot - Clean  [15 files]  (pus-ms)
+  - amp: Fender Vibro-King -> 9 .nam
+  - amp2: Marshall JCM800 2203 + Marshall 4x12 -> 6 .nam
+- Guitar/Puscifer/Money Shot - Drive  [20 files]  (pus-ms-d)
+  - ped: Ibanez TS9 Tube Screamer -> 5 .nam
+  - amp: Fender Vibro-King -> 9 .nam
+  - amp2: Marshall JCM800 2203 + Marshall 4x12 -> 6 .nam
+- Guitar/Mogwai/As the Love Continues - Clean  [3 files]  (mog-atlc-c)
+  - amp: Fender '65 Twin Reverb Reissue -> 3 .nam
+- Guitar/Mogwai/As the Love Continues - Drive  [1 files]  (mog-atlc-d)
+  - amp: Marshall JCM900 SL-X -> 1 .nam
+- Guitar/The Stone Roses/The Stone Roses - Clean  [2 files]  (sr-c)
+  - amp: 1976 Twin Reverb Silverface, JBL D120F -> 2 .nam
+- Guitar/The Stone Roses/The Stone Roses - Drive  [18 files]  (sr-d)
+  - ped: Ibanez TS9 Tube Screamer -> 5 .nam
+  - ped2: Germanium Fuzz Face (AC128) -> 11 .nam
+  - amp: 1976 Twin Reverb Silverface, JBL D120F -> 2 .nam
+- Guitar/David Gilmour/On an Island - Clean  [3 files]  (dg-clean)
+  - amp: Fender '65 Twin Reverb Reissue -> 3 .nam
+- Guitar/David Gilmour/On an Island - Lead  [16 files]  (dg-lead)
+  - ped: BK Butler Tube Driver -> 2 .nam
+  - amp: Hiwatt Custom 100 DR103 (1974) -> 13 .nam
+  - ir: Hiwatt 4x12, Fane speakers -> 1 IR .wav
+- Guitar/Wild Nothing/Life of Pause - Clean  [3 files]  (wn-lop)
+  - amp: Fender '65 Twin Reverb Reissue -> 3 .nam
+- Guitar/Drab Majesty/His rig, 2022 interview - Clean  [17 files]  (dm-rig)
+  - amp: '65 Fender Princeton, various mics (official) -> 9 .nam
+  - amp2: Peavey Classic 50 combo 2x12 -> 8 .nam
+- Guitar/She Past Away/Live 2014 - Clean  [5 files]  (spa-live)
+  - amp: Fender Hot Rod Deluxe III, clean channel -> 5 .nam
+- Guitar/Low/Low years - Edge of breakup  [2 files]  (low-edge)
+  - amp: 1964 Fender Vibroverb AA763 -> 2 .nam
+- Guitar/Deftones/Saturday Night Wrist - Drive  [3 files]  (def-snw-d)
+  - amp: Marshall JMP-1 (1991) -> 3 .nam
+- Guitar/Deftones/Saturday Night Wrist - Clean  [3 files]  (def-snw-c)
+  - amp: Marshall JMP-1 (1991) -> 3 .nam
+- Guitar/Deftones/Saturday Night Wrist - Clean (Chino)  [30 files]  (def-chino-snw)
+  - amp: Orange AD30 (14 models) -> 14 .nam
+  - ir: Orange PPC412 -> 16 IR .wav
+- Guitar/Deftones/Gore - Clean (Chino)  [10 files]  (def-chino-gore)
+  - amp: Rivera KR7 head (2021) -> 8 .nam
+  - ir: Celestion Vintage 30 4x12 -> 2 IR .wav
+- Guitar/Radiohead/In Rainbows - Clean  [2 files]  (rh-ir-c)
+  - amp: Fender Champ 5F1 (prof.Rossi) -> 2 .nam
+- Guitar/Radiohead/In Rainbows - Drive  [11 files]  (rh-ir-d)
+  - ped: Boss SD-1 Super Overdrive -> 9 .nam
+  - amp: RR AC30 TB -> 2 .nam
+- Bass/Placebo/Without You I'm Nothing - Bass  [1 files]  (pla-bass)
+  - amp: Ampeg SVT-CL into Ampeg 8x10 -> 1 .nam
+- Bass/Tool/Fear Inoculum era, not split by album - Clean + dirty  [31 files]  (tool-fi)
+  - amp: GK 2001RB clean/dirty (Chancellor setup) -> 2 .nam
+  - ped2: Turbo Rat -> 13 .nam
+  - ped2: Demeter VTBP-201 preamp -> 1 .nam
+  - ir: Ampeg SVT 8x10 IR collection -> 15 IR .wav
+- Bass/Interpol/Turn On the Bright Lights to Interpol - Bass  [1 files]  (int-cd)
+  - amp: Ampeg SVT-CL into Ampeg 8x10 -> 1 .nam
+- Bass/Radiohead/2019 rig - Bass  [7 files]  (rh-cg)
+  - amp: Ampeg SVT-CL into Ampeg 8x10 -> 1 .nam
+  - ped2: SansAmp Bass Driver -> 6 .nam
+- Bass/Pixies/Beneath the Eyrie - Bass  [7 files]  (px-bte)
+  - ped: SansAmp Bass Driver -> 6 .nam
+  - amp: Ampeg SVT-CL into Ampeg 8x10 -> 1 .nam
+- Bass/Deftones/Saturday Night Wrist - Bass  [9 files]  (def-chi-snw)
+  - ped: SansAmp PSA-1 1993 -> 8 .nam
+  - amp: Ampeg SVT-2 Pro -> 1 .nam
+- Bass/Deftones/Deftones era - Bass  [9 files]  (def-chi)
+  - amp: Ampeg SVT-2 Pro -> 1 .nam
+  - ped2: SansAmp PSA-1 1993 -> 8 .nam
+- Bass/A Perfect Circle/Eat the Elephant tour - Bass  [16 files]  (apc-mj)
+  - amp: Demeter VTBP-201 preamp -> 1 .nam
+  - ir: Ampeg SVT 8x10 IR collection -> 15 IR .wav
+- Bass/The Stone Roses/The Stone Roses - Bass  [1 files]  (sr-mani)
+  - amp: Ampeg SVT-CL into Ampeg 8x10 -> 1 .nam
+- Bass/Joy Division/Unknown Pleasures - Bass  [6 files]  (jd-hook)
+  - amp: Hiwatt 100 -> 6 .nam
+
+Total files incl. repeats: 462

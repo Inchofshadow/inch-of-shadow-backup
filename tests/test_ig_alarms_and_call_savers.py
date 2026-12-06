@@ -193,6 +193,19 @@ def test_settle_returns_unused_calls_and_never_raises_a_claim(tmp_path):
     assert L.provider_calls_today("2026-11-30", led) == 182
 
 
+def test_settle_touches_only_the_newest_run_of_the_day(tmp_path):
+    # Fable gate 11-30: a second audit run must not shrink the first run's count.
+    led = tmp_path / "ledger.json"
+    led.write_text(json.dumps({"runs": [
+        {"date": "2026-11-30", "script": "ig_audit_queue_freshness", "kind": "provider", "est_calls": 154},
+        {"date": "2026-11-30", "script": "ig_audit_queue_freshness", "kind": "provider", "est_calls": 60}]}))
+    assert L.settle_provider_claim("ig_audit_queue_freshness", "2026-11-30", 20, path=led) == 40
+    runs = json.loads(led.read_text())["runs"]
+    assert runs[0]["est_calls"] == 154 and "claimed_calls" not in runs[0]
+    assert runs[1]["est_calls"] == 20 and runs[1]["claimed_calls"] == 60
+    assert L.provider_calls_today("2026-11-30", led) == 174
+
+
 def test_dispatcher_passes_fill_budget_and_keeps_count_last(monkeypatch):
     monkeypatch.setattr(D, "_audit_fill_budget", lambda: True)
     for name, val in (("vetted_pool_depth", lambda: 5), ("unvetted_pending", lambda: 500),

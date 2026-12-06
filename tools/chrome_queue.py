@@ -54,6 +54,34 @@ def resolve_root(root: Optional[str] = None) -> Path:
     return DEFAULT_ROOT
 
 
+CCD_SESSIONS_DIR = Path.home() / "Library" / "Application Support" / "Claude" / "claude-code-sessions"
+
+
+def canonical_session(session: Optional[str], ccd_dir: Optional[Path] = None) -> Optional[str]:
+    """Map a desktop-app id (local_...) to the Claude Code session id the hook sees.
+
+    A chat in the Claude desktop app knows itself as local_<uuid>, but the PreToolUse
+    hook gets the CLI session id. The app keeps both in
+    claude-code-sessions/<account>/<org>/local_<uuid>.json (lastAssistantCliSessionId,
+    else cliSessionId). Unknown or unreadable = the id as given (never fails).
+    """
+    if not session or not session.startswith("local_") or "/" in session:
+        return session
+    base = ccd_dir
+    if base is None:
+        env = os.environ.get("CHROME_QUEUE_CCD_DIR")
+        base = Path(env).expanduser() if env else CCD_SESSIONS_DIR
+    try:
+        for rec in base.glob("*/*/%s.json" % session):
+            data = json.loads(rec.read_text(encoding="utf-8"))
+            cli = data.get("lastAssistantCliSessionId") or data.get("cliSessionId")
+            if isinstance(cli, str) and cli:
+                return cli
+    except Exception:
+        pass
+    return session
+
+
 def is_priority(*texts: Optional[str]) -> bool:
     """Inch of Shadow work has priority for now: matched on title or cwd."""
     for text in texts:
@@ -324,6 +352,8 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: Optional[List[str]] = None, out=None) -> int:
     out = out or sys.stdout
     args = build_parser().parse_args(argv)
+    if getattr(args, "session", None):
+        args.session = canonical_session(args.session)  # local_ id -> the id the hook sees
     root = resolve_root(args.root)
     now = args.now if args.now is not None else time.time()
     code = 0

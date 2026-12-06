@@ -29,11 +29,11 @@ GAP_DAYS = 3                  # readings further apart than this are not joined
 TARGETS = {
     "soundcloud": {
         "name": "SoundCloud",
-        "dec31": 1.2,
+        "dec31": 1.25,       # Amir 2026-12-01 ("A + B"), was 1.2
         "long": (1.4, 1.6),
-        "long_when": "Aug 2027",
-        "source": "memory socials-digest-ratio-graph; plans/handovers/socials/sc-agent.md "
-                  "(Dec 31 600 at 1.2:1, Aug 2027 1000 at 1.4-1.6:1)",
+        "long_when": "Mar 2027",   # Amir 2026-12-01, was Aug 2027
+        "source": "docs/sc-engagement-sop.md goal ladder, re-set 2026-12-01 "
+                  "(Dec 31 600 at 1.25:1, Mar 31 2027 1000 at 1.4:1)",
     },
     "instagram": {
         "name": "Instagram",

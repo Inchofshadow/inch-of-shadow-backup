@@ -111,3 +111,7 @@ and a one-line verdict citing the rubric items that moved the score. Update the 
 | 2026-11-25 | Wed | **7** (auto) | 11 | 16 | 7 | -3 severe shortfall: ig_like 5/11 |
 | 2026-11-27 | Fri | **7** (auto) | 11 | 14 | 7 | -3 severe shortfall: ig_like 3/12 |
 | 2026-11-28 | Sat | **9** (auto) | 10 | 17 | 6 | -1 shortfall: ig_like 7/12 |
+| 2026-11-30 | Mon | **6** (auto) | 7 | 11 | 11 | -1 shortfall: ig_follow 7/9; -3 severe shortfall: ig_like 4/12 |
+| 2026-12-02 | Wed | **10** (auto) | 10 | 13 | 15 | note: session halted (safety: scene track stopped by class b breaker - 5 consecutive scene skips no_post_within_90_days (stale scene list, 7 of 10 tried); 3 scene handles + prominent not attempted; reach and unfollows completed) -- protocol-compliant stop, volume targets not scored (T-006 rule, precedents 08-07/08-17/08-26/08-28) |
+| 2026-12-04 | Fri | **7** (auto) | 11 | 16 | 15 | -3 severe shortfall: ig_like 5/12 |
+| 2026-12-05 | Sat | **9** (auto) | 8 | 16 | 12 | -1 shortfall: ig_like 8/12 |

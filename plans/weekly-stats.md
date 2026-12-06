@@ -2,6 +2,31 @@
 
 One section per week, newest first, written on Mondays by stats/weekly_summary.py from the daily snapshots. Numbers come from the snapshots only. SoundCloud and YouTube; Instagram is not collected (direct reads retired).
 
+## Week to 2026-11-30 (vs 2026-11-24)
+
+Missing: no Spotify for Artists read for this week.
+
+| Platform | Metric | Last week | This week | Change |
+|---|---|---|---|---|
+| SoundCloud | Followers | 535 | 563 | +28 |
+| SoundCloud | Following | 413 | 494 | +81 |
+| SoundCloud | Plays | 3618 | 3699 | +81 |
+| SoundCloud | Likes | 304 | 319 | +15 |
+| SoundCloud | Reposts | 61 | 63 | +2 |
+| SoundCloud | Comments | 75 | 77 | +2 |
+| YouTube | Subscribers | 6 | 6 | +0 |
+| YouTube | Views | 712 | 728 | +16 |
+| YouTube | Likes | 12 | 12 | +0 |
+| YouTube | Videos | 13 | 13 | +0 |
+
+| SoundCloud ratio | Last week | This week | Floor | Target |
+|---|---|---|---|---|
+| followers : following | 1.3:1 | 1.14:1 | 1:1 | 1.4-1.6:1 |
+
+- **The Deceiver +30 plays, top track.** Pin The Deceiver to your SoundCloud profile spotlight so new visitors hear it first.
+- **Insomnia DJ Set +15 plays, top set.** Add a full tracklist to the Insomnia set description so listeners can find tracks.
+- **Farewell video +4 views, YouTube mostly flat.** YouTube barely moved. Link Farewell on SoundCloud in that video's description.
+
 ## Week to 2026-11-23 (vs 2026-11-16)
 
 | Platform | Metric | Last week | This week | Change |

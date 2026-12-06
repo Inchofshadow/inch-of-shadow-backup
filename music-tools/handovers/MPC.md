@@ -59,9 +59,27 @@ Sources: MPC 2.10 User Guide, MPC Standalone 3.9 User Guide, 3.9 and 3.9.1 Relea
 - 11-05: asked Amir the two open questions (clip programs? long held notes across sequence changes?)
   plus his exact 2.x version. Waiting for his answers. Nothing tested, nothing changed on the MPC.
 - 11-05: PAUSED by Amir. Resume = he answers the two questions; nothing runs until then.
+- 12-01: Amir: "Start now on 2.x" for 🎸 Studio 8 (WAVs + drum programs carry to 3.x per Akai; keygroups switch engine, so build those after any upgrade). 🎸 Studio 7 questions still open.
 
 ## Ticket updates (for ⚙️ System to merge)
 | # | Ticket | State |
 |---|---|---|
 | 🎸 Studio 7 | MPC 3 upgrade decision: answer clip programs + long held notes, then test on a copy | open, waiting on Amir's two answers |
-| 🎸 Studio 8 | MPC `.xpm` programs from the sorted sample sets, small scope restart | open, after 🎸 Studio 7 |
+| 🎸 Studio 8 | MPC `.xpm` programs from the sorted sample sets, small scope restart | in progress 12-01: pilot built, waiting on Amir's load test |
+
+## From 🎸 Samples (Digitakt project, 12-01): inputs for 🎸 Studio 8
+Full log: `plans/handovers/studio/samples-audit.md`. Sources in `Desktop/SAMPLES MAC/`:
+- `Digitakt MAC set 2026-12-01/MAC`: 777 WAV, mono 48k/16, peaks -6 dBFS, type folders, manifest.csv + level_scan.csv.
+- `Digitakt MINE v2 2026-12-01`: Amir's own 78 (peaks -1 dBFS, starts trimmed). `Digitakt 3 folders 2026-12-01/PACKS`: 18 packs, 3,030 WAV. `Digitakt Backup 2026-12-01`: originals.
+- Tools in `music-tools/digitakt/` (build_mac_set.py, level_scan.py, build_mine_v2.py): dry run first, then --run; `.venv/bin/python -I`.
+- Lessons: ask which set a change applies to; Mac backup before deleting on a device; device transfers can leave 0-byte stubs, re-send only failures.
+- Not checked yet: the MPC may want full-quality stereo sources (CC Snares / Snares by Key) rather than the 48k mono Digitakt copies. Hypothesis, decide when 🎸 Studio 8 starts.
+
+## 🎸 Studio 8 pilot (12-01)
+- Builder: `music-tools/mpc/build_xpm.py` (dry run, then --run). Template = a real Akai drum program
+  (`/Volumes/Intenso/MPC/Akai Professional - Scott Storch Presents/HipHop-Kit-SS Ocean Drive Kit 88.xpm`, MPC 2.12 format).
+  All 128 pads reset to the template's empty-pad defaults, inserts stripped, one sample on layer 1 per pad,
+  SampleName = file name without .wav, SliceEnd = frame count. WAVs are COPIED next to the .xpm (originals untouched).
+- Pilot: `~/Desktop/SAMPLES MAC/MPC Programs/CC Snares 1/` = `CC Snares 1.xpm` + 32 WAV copies (4.1 MB), pads A01-B16 in file-name order.
+- NOT verified: only Amir loading it on the MPC and the pads playing counts (Ableton racks once loaded empty).
+- Next after a pass: Amir picks which sets become programs (keep the list short; "too many programs" stalled it before).

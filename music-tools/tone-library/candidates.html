@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tone folders</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a studio track sheet, exact and calm; one listener deciding blind
+   IDEA: the plugin's own folder tree: band folder > album preset > one chain
+   PICTURE: each preset drawn as four fixed slots (pedal, amp, cab, plugins), one amp only
+   COLOUR and TYPE: warm black + platinum (his brand default), green = confirmed, amber = not; Marcellus + Inter
+   LAYOUT: how-it-works strip, legend + filter, band nav, then folders with preset cards */
+:root{color-scheme:light dark;--bg:light-dark(#f3f0ea,#0f0d0c);--ink:light-dark(#191512,#d6d1c8);--mute:light-dark(#6d655c,#8f887e);--line:light-dark(#d9d3c9,#2b2623);--card:light-dark(#fbf9f5,#171412);--acc:light-dark(#7a1f2b,#c9566a);--y:light-dark(#2f6b3a,#7fbf8a);--q:light-dark(#8a6a14,#d9b457);--x:light-dark(#8d867c,#6d655c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 Marcellus,serif;margin:0 0 8px;text-wrap:balance}
+h2{font:400 30px/1.1 Marcellus,serif;margin:0}
+h3{font:600 18px/1.3 Inter,sans-serif;margin:0}
+.lead{color:var(--mute);max-width:72ch;margin:0 0 18px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.how div{background:var(--card);border:1px solid var(--line);padding:10px 12px;font-size:14px}
+.how b{display:block;font-weight:600;margin-bottom:2px}
+.rule{font-size:14px;max-width:90ch;margin:0 0 16px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin:0 0 16px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.dot.y{background:var(--y)}.dot.q{background:var(--q)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.status{font-size:13px;color:var(--mute);margin:12px 0 0}
+.nav{display:flex;gap:6px 16px;overflow-x:auto;padding:12px max(5vw,16px);border-block:1px solid var(--line);font-size:14px;white-space:nowrap;position:sticky;top:0;background:var(--bg);z-index:2}
+.nav a{color:var(--ink);text-decoration:none;flex:none}.nav a:hover{color:var(--acc)}
+.nav a.done::after{content:" ·";color:var(--y);font-weight:700}
+section.folder{border-top:1px solid var(--line);padding-top:26px;margin-top:36px}
+.fh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:14px}
+.path{font:13px ui-monospace,Menlo,monospace;color:var(--mute)}
+.preset{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px;margin-bottom:14px}
+.preset[data-v=keep]{border-color:var(--y);box-shadow:inset 4px 0 0 var(--y)}.preset[data-v=drop]{opacity:.55}.preset[data-v=maybe]{border-color:var(--q)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.snd{font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:2px;padding:1px 7px}
+.link{font-size:13px}
+.link.y{color:var(--y)}.link.q{color:var(--q)}
+.meta{font-size:14px;color:var(--mute);margin:4px 0 12px;max-width:90ch}
+.meta b{color:var(--ink);font-weight:600}
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:0 0 10px}
+.st{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--x);padding:10px 12px;font-size:14px;position:relative}
+.st:not(:last-child)::after{content:"";position:absolute;right:-13px;top:50%;width:12px;border-top:2px solid var(--line)}
+.st.y{border-top-color:var(--y)}.st.q{border-top-color:var(--q)}.st.off{border-style:dashed;border-top-style:solid}
+.st .k{font-size:12px;color:var(--mute);display:block}
+.st .g{font-weight:600;display:block;margin:2px 0}
+.st a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+.st .h{font-size:13px;color:var(--mute);display:block;margin-top:4px}
+.star{color:var(--acc)}.full{font-size:14px;font-weight:600;color:var(--y);margin:0 0 6px}.miss{font-size:14px;margin:0 0 8px;color:var(--q)}.miss ul{margin:2px 0 0;padding-left:20px}.miss li{color:var(--ink)}
+.why{font-size:14px;margin:0 0 6px;max-width:95ch}
+.alt{font-size:13px;color:var(--mute);margin:0 0 4px}
+.alt a{color:var(--mute)}
+.src{font-size:12px;color:var(--mute);margin:0 0 10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:end}
+.btns{display:flex;gap:6px}
+.btns button{font:500 14px Inter,sans-serif;min-height:44px;min-width:64px;padding:0 10px;border-radius:3px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.btns button[aria-pressed=true][data-v=keep]{background:var(--y);color:var(--bg);border-color:var(--y)}
+.btns button[aria-pressed=true][data-v=maybe]{background:var(--q);color:var(--bg);border-color:var(--q)}
+.btns button[aria-pressed=true][data-v=drop]{background:var(--x);color:var(--bg);border-color:var(--x)}
+textarea{width:100%;font:16px/1.4 Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px 10px;min-height:44px;resize:vertical}
+.foot{color:var(--mute);font-size:13px}
+@media(max-width:820px){.chain,.how{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.st:nth-child(2)::after{display:none}}
+@media(max-width:560px){.chain,.how{grid-template-columns:minmax(0,1fr)}.st::after{display:none}.row{grid-template-columns:minmax(0,1fr)}.btns button{flex:1}}
+.st{background:var(--card);border:1px solid var(--line);padding:18px 18px 8px;margin:0 0 8px}
+.st h2{font-size:26px;margin:0 0 4px}.st .when{color:var(--mute);font-size:14px;margin:0 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.tiles div{border:1px solid var(--line);padding:10px 12px;font-size:14px}.tiles b{display:block;font:400 28px/1.1 Marcellus,serif}
+.st ul{margin:0 0 14px;padding-left:20px;font-size:14px}.st details{border-top:1px solid var(--line);padding:10px 0}
+.st summary{cursor:pointer;font-weight:600;font-size:15px}.tw{overflow-x:auto;margin-top:10px}
+.st table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}.st th,.st td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.st th{color:var(--mute);font-weight:500}.st td.g{white-space:nowrap}.st .chg{color:var(--y)}.st .flag{color:var(--q)}
+@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1>Tone folders</h1>
+  <p class="lead">Ready chains. One folder per band, one preset per album and sound. Each preset is one player's own chain, with all of his documented gear: nothing mixed in from another player. Load the slots left to right in the TONE3000 plugin; the plugins go after it in Ableton.</p>
+  <div class="how">
+    <div><b>1 · Pedals</b>His drive, fuzz or preamp captures, loaded before the amp.</div>
+    <div><b>2 · Amp</b>His amp. A second amp only when he runs two side by side. "Full rig" includes the cab.</div>
+    <div><b>3 · Cab IR</b>Only when the amp is a "head" capture. Full rig = leave empty.</div>
+    <div><b>4 · Plugins</b>Chorus, flanger, delay, reverb. NAM can't capture these.</div>
+  </div>
+  <p class="rule"><b>How each amp was chosen</b> (no reviews, no listening): 1) the same amp the player named, 2) a full rig over a head when both exist, because it is one file instead of two, 3) the more accurate capture (lower ESR), 4) more downloads as a tie-break. Each preset says why in one line.</p>
+  <p class="rule"><b>★ Full chain</b> = every documented piece of his chain is here. Otherwise the card lists what is missing and why.</p>
+  <div class="legend"><span><span class="dot y"></span>Confirmed: the player or producer in an interview, or a magazine rig rundown</span><span><span class="dot q"></span>Not confirmed: fan sites, second-hand, the closest capture, or our best guess of the model when only the brand is known</span></div>
+  <div class="filters" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All folders</button><button type="button" data-f="guitar" aria-pressed="false">Guitar</button><button type="button" data-f="bass" aria-pressed="false">Bass</button></div>
+  <p class="status" id="status">Loading your marks…</p>
+</div>
+<div class="band" id="built" style="padding-bottom:0"><section class="st">
+  <h2>Where it stands</h2>
+  <p class="when">5 Dec 2026, 15:20. Read back from the preset files in the TONE3000 plugin.</p>
+  <div class="tiles"><div><b>50</b>presets saved in the plugin</div><div><b>23</b>drive presets, gate on at -45 dB</div><div><b>20</b>presets moved to the right model</div><div><b>2</b>bass presets flagged</div></div>
+  <ul>
+    <li><b>Done:</b> clean chains (27), drive chains (23), right model per block, gate on every drive preset.</li>
+    <li><b>Not checked by ear.</b> The model picks come from the model names, not from documented settings. Input and output levels are not set.</li>
+    <li><b>Flagged:</b> Bass Deftones (both presets). The SansAmp PSA-1 tone holds only guitar models.</li>
+    <li><b>Not started:</b> the emo and goth presets (5 are ready to build: Sunny Day Real Estate, American Football, Cocteau Twins, Joy Division guitar, The Sisters of Mercy) and the Ableton effects racks.</li>
+    <li><b>Not on this page yet:</b> the folder cards below are the 4 Dec plan. The 10 drive presets added on 5 Dec are only in the tables here.</li>
+  </ul>
+  <details open><summary>Drive presets (23)</summary><div class="tw"><table><tr><th>Preset</th><th>Model now</th><th>Gate</th></tr><tr><td>Title Fight - Floral Green - Drive</td><td class="chg">Big Muff CLASSIC · JCM800 CRUNCH</td><td class="g">-45 dB</td></tr><tr><td>The Cure - Songs of a Lost World - Drive</td><td class="chg">SD-1 Gain 4</td><td class="g">-45 dB</td></tr><tr><td>The Cure - Disintegration - Drive</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>Radiohead - The Bends to OK Computer - Drive (ShredMaster)</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>Radiohead - In Rainbows - Drive</td><td class="chg">SD-1 Drive III</td><td class="g">-45 dB</td></tr><tr><td>Deftones - Gore - Drive (Chino)</td><td class="chg">Rivera Gain 1 NoBoost HiGain</td><td class="g">-45 dB</td></tr><tr><td>Deftones - Saturday Night Wrist - Drive</td><td class="chg">JMP-1 OD1 Gain 20</td><td class="g">-45 dB</td></tr><tr><td>Wild Nothing - Life of Pause - Drive</td><td class="chg">RE-201 Instrument level 10</td><td class="g">-45 dB</td></tr><tr><td>Puscifer - 2022 rig - Drive</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>Puscifer - Money Shot - Drive</td><td class="chg">right-side JCM800 CRUNCH</td><td class="g">-45 dB</td></tr><tr><td>Placebo - Without You I&#39;m Nothing - Fuzz (Big Muff)</td><td class="chg">Big Muff FULLGAIN OPENTONE</td><td class="g">-45 dB</td></tr><tr><td>Placebo - Without You I&#39;m Nothing - Drive</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>Placebo - Without You I&#39;m Nothing - Crunch (Orange)</td><td class="chg">OR120 Crunch</td><td class="g">-45 dB</td></tr><tr><td>Placebo - Loud Like Love - Drive</td><td class="chg">JCM800 HOT</td><td class="g">-45 dB</td></tr><tr><td>Mogwai - As the Love Continues - Drive</td><td class="chg">Big Muff T5 S7</td><td class="g">-45 dB</td></tr><tr><td>Smashing Pumpkins - Siamese Dream - Fuzz</td><td class="chg">Op-Amp Big Muff V-6 T-5 S-10</td><td class="g">-45 dB</td></tr><tr><td>The Stone Roses - The Stone Roses - Drive</td><td class="chg">Fuzz Face Vol 7 Fuzz 9 Bias 5</td><td class="g">-45 dB</td></tr><tr><td>David Gilmour - On an Island - Lead</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>A Perfect Circle - Mer de Noms - Clean to lead</td><td>model 1 kept (Naylor Clean)</td><td class="g">-45 dB</td></tr><tr><td>Bass - Pixies - Beneath the Eyrie - Drive (RAT)</td><td>model 1 kept</td><td class="g">-45 dB</td></tr><tr><td>Bass - Radiohead - Colin fuzz (Shin-ei)</td><td class="chg">Companion F10</td><td class="g">-45 dB</td></tr><tr><td>Bass - Tool - Justin Chancellor rig - Drive (GT2)</td><td class="chg">SansAmp GT2</td><td class="g">-45 dB</td></tr><tr><td>Bass - Tool - Justin Chancellor rig</td><td class="chg">Turbo Rat D50 F0</td><td class="g">-45 dB</td></tr></table></div></details>
+  <details><summary>Clean presets (27)</summary><div class="tw"><table><tr><th>Preset</th><th>Model now</th><th>Gate</th></tr><tr><td>Deftones - Gore - Clean (Chino)</td><td class="chg">Rivera KR7 Deluxe Clean</td><td class="g">default -80</td></tr><tr><td>Drab Majesty - Deb Demure rig - Clean</td><td class="chg">Peavey Classic 50 Clean (was on Drive)</td><td class="g">default -80</td></tr><tr><td>Bass - Joy Division - Unknown Pleasures</td><td class="chg">Hiwatt 100 Clean</td><td class="g">default -80</td></tr><tr><td>The Cure - Faith to Bloodflowers - Bass VI</td><td class="chg">Peavey Ultra CH1 Clean (was CH3 HiGain)</td><td class="g">default -80</td></tr><tr><td>Bass - Deftones - Deftones era</td><td class="flag">SansAmp PSA-1: only guitar models in this tone, not changed</td><td class="g">default -80</td></tr><tr><td>Bass - Deftones - Saturday Night Wrist</td><td class="flag">SansAmp PSA-1: only guitar models in this tone, not changed</td><td class="g">default -80</td></tr><tr><td>A Perfect Circle - Eat the Elephant - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - A Perfect Circle - Eat the Elephant tour</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - Interpol - Turn On the Bright Lights to Interpol</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - Pixies - Beneath the Eyrie</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - Placebo - Without You I&#39;m Nothing</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - Radiohead - Colin 2019 rig</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Bass - The Stone Roses - The Stone Roses</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>David Gilmour - On an Island - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Deftones - Saturday Night Wrist - Clean (Chino)</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Deftones - Saturday Night Wrist - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Low - Edge of breakup</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Mogwai - As the Love Continues - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Placebo - Without You I&#39;m Nothing - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Puscifer - Money Shot - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Radiohead - In Rainbows - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>She Past Away - Live 2014 - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>The Cure - Disintegration - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>The Cure - Seventeen Seconds - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>The Cure - Songs of a Lost World - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>The Stone Roses - The Stone Roses - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr><tr><td>Wild Nothing - Life of Pause - Clean</td><td>model 1 kept (already a clean model by name)</td><td class="g">default -80</td></tr></table></div></details>
+</section></div>
+<nav class="nav" id="nav"></nav>
+<div class="band" id="list"></div>
+<div class="band foot">Built 4 Dec 2026 from GUITAR.md. Capture types (full rig / head / pedal) and download counts read on TONE3000 that day. Only dirty sounds that are documented are included.</div>
+<script>
+{
+const T='https://www.tone3000.com/tones/';
+// slot: [name, slug, status y/q, hint]
+const F=[
+{f:'The Cure',r:'guitar',ps:[
+ {id:'cure-early',alb:'Seventeen Seconds (1980) · Faith (1981) · Pornography (1982)',snd:'Clean',who:'Robert Smith',songs:'A Forest, Primary, The Hanging Garden',link:'q',why:'Mixdown says a Roland JC-120 can be heard on Seventeen Seconds and Pornography. Official JC-120 capture, full rig, 93K downloads.',src:'Guitar Player (his words): a Fender Jazzmaster with the pickup from his first guitar, a Woolworth Top 20, put in. Mixdown: that Jazzmaster on Seventeen Seconds, Faith and Pornography. Guitar Player: he often detuned a whole step or more on these albums.',
+  ped:null,amp:['Roland JC-120B Jazz Chorus (official)','roland-jc-120b-jazz-chorus-10912','q','Clean model. ESR ≤ .009.'],full:1,ir:null,
+  fx:'Flanger (BF-2 style), chorus, delay, reverb',alt:[]},
+ {id:'cure-b6',alb:'Faith (1981) to Bloodflowers (2000)',snd:'6-string bass (Bass VI)',who:'Robert Smith',songs:'Pictures of You, The Exploding Boy (capo, lots of chorus)',link:'y',why:'His own words: the Bass VI always went through a Boss delay, a Boss chorus and a noise gate into an early-80s Peavey Ultra head and 4x12, unchanged since Faith. The only Peavey Ultra capture with a clean channel is the 60W.',src:'Guitar Player, April 2000 ("Guitar Gardens"), his own words, with his exact knob settings. Mixdown: Bass VI on Pictures of You, with a capo on The Exploding Boy.',
+  ped:null,amp:['Peavey Ultra 60W pack','peavey-ultra-60w-oldie-but-goodie-pack-4971','q','Use a "Clean" model. His was the Ultra 120. Some models loose (ESR up to .17).'],full:0,ir:['Marshall 1960 4x12, G12M Greenback','celestion-g12m-greenback-1973-marshall-1960-lead-4x12-96222','q','His cab is a Peavey 412S; no IR of it found.'],
+  fx:'Boss-style digital delay (all knobs at 12 o\'clock, time just past 12 = about 800 ms), Boss-style chorus (rate 10 o\'clock, depth 2 o\'clock), light noise gate',alt:[]},
+ {id:'cure-dis',alb:'Disintegration (1989) · Wish (1992)',snd:'Clean',who:'Robert Smith',songs:'Pictures of You, Lovesong, Plainsong, High',link:'y',why:'One of his three amps on these two albums, and the only one on TONE3000 as a full rig with many clean settings.',src:'Mixdown gear rundown citing Guitar World: Vox AC30, Orange AD30 and Selmer Zodiac Twin 30 on Disintegration and Wish. His 80s-90s board: Boss CH-1, SD-1, BF-2, PN-2, Crybaby.',
+  ped:null,amp:['Selmer Zodiac Twin 30 pack','selmer-zodiac-twin-30-pack-38719','y','Start on a "clean" model. 24 models, ESR ≤ .011.'],full:1,ir:null,
+  fx:'Chorus (Boss CH-1 style), flanger (BF-2 style), tremolo/pan (PN-2 style), long reverb, delay',alt:[['RR AC30 TB','rr-ac30-tb-75774','full rig, his AC30 side'],['Orange AD30','orange-ad30-w-custom-ir-2627','head, its own IR is in the pack']]},
+ {id:'cure-dis-d',alb:'Disintegration (1989) · Wish (1992)',snd:'Drive',who:'Robert Smith',songs:'Fascination Street, From the Edge of the Deep Green Sea',link:'q',why:'The Boss SD-1 was on his board in this era, into the same amp.',src:'Mixdown gear rundown (board and amps of the era).',
+  ped:['Boss SD-1 Super Overdrive','boss-sd-1-super-overdrive-87914','y','9 models (Boost and Drive steps), ESR ≤ .0015. 156K downloads, the most used SD-1.'],amp:['Selmer Zodiac Twin 30 pack','selmer-zodiac-twin-30-pack-38719','y',''],full:1,ir:null,
+  fx:'Chorus, flanger, delay, reverb',alt:[]},
+ {id:'cure-solw',alb:'Songs of a Lost World (2024), live rig',snd:'Clean',who:'Robert Smith',songs:'Alone, Endsong',link:'q',why:'Live he plays two Roland Cube-80GX, most likely on their JC Clean model (a Jazz Chorus copy). No Cube capture exists, so the real JC-120.',src:'Guitar World + Gearnews 2024, from his own rehearsal photo: two Cube-80GX, a Cube 60-XL for the Schecter UltraCure VI, Boss SD-1, BD-2, GE-7, PH-3, BF-3 and a Boss delay. Live rig, not the studio.',
+  ped:null,amp:['Roland JC-120B Jazz Chorus (official)','roland-jc-120b-jazz-chorus-10912','q',''],full:1,ir:null,
+  fx:'Phaser (PH-3 style), flanger (BF-3 style), delay',alt:[]}]},
+{f:'Placebo',r:'guitar',ps:[
+ {id:'pla-wyin-d',alb:"Without You I'm Nothing (1998)",snd:'Drive',who:'Brian Molko',songs:"Pure Morning, Every You Every Me, Without You I'm Nothing",link:'y',why:'The producer named a JCM900. This capture is a full rig (no IR) and very accurate.',src:'Guitar.com "The Genius Of", producer Steve Osborne: three amps for Molko, a Marshall JCM900, an Orange and a Fender Twin, switched in the mix. Jaguar "Goddess" all sessions. Tuning F A# D# G# C C. SG on Every You Every Me (not confirmed).',
+  ped:null,amp:['Marshall JCM900 SL-X','marshall-jcm900-sl-x-99813','y','JCM900 confirmed; the SL-X version is not. One model, high gain, ESR .002.'],full:1,ir:null,
+  fx:'Flanger, delay (Boss DD style), big reverb',alt:[['Marshall JCM900 (8 models, clean to heavy)','marshall-jcm900--109566','head, needs a 4x12 IR'],['Marshall 6100 5881','marshall-6100-5881-non-lm-nov-1993-94773','head; a fan site says a 6100 came before the JCM900, not confirmed']]},
+ {id:'pla-wyin-c',alb:"Without You I'm Nothing (1998)",snd:'Clean',who:'Brian Molko',songs:'My Sweet Prince, Burger Queen',link:'y',why:'The Twin is one of the three amps the producer named. Most downloaded Twin full rig.',src:'Same Guitar.com producer interview.',
+  ped:null,amp:["Fender '65 Twin Reverb Reissue","fender-65-twin-reverb-reissue-2x12-combo-89797",'y','Twin confirmed; the year of his Twin is not. 44.9K downloads.'],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]},
+ {id:'pla-wyin-o',alb:"Without You I'm Nothing (1998)",snd:'Crunch (Orange side)',who:'Brian Molko',songs:'the third amp the producer switched to in the mix',link:'y',why:'The producer named "an Orange" but not the model. Best guess: a 1970s OR120, the classic British studio Orange; the Rockerverb only came out in 2003, too late. Full rig, Crunch model.',src:'Guitar.com "The Genius Of", producer Steve Osborne. The OR120 model is our guess.',
+  ped:null,amp:['Orange OR120 head + cab','orange-or120-amp-head-cab-6694','q','Use "Crunch". ESR .0021, 3.5K downloads. Model guessed.'],full:1,ir:null,
+  fx:'Flanger, delay, big reverb',alt:[['Orange OR120 Low gain','orange-or120-low-gain-111561','full rig, edge of breakup']]},
+ {id:'pla-lll',alb:'Loud Like Love (2013)',snd:'Drive',who:'Stefan Olsdal (guitar)',songs:'his guitar parts on the album',link:'y',why:'He named a JCM800. This one is a full rig with 6 gain levels.',src:'MusicRadar 2013, his own words: "I mainly used a Les Paul into a Marshall JCM 800 in the studio."',
+  ped:null,amp:['Marshall JCM800 2203 + Marshall 4x12','marshall-jcm800-2203-4x12-marshall-89825','y','6 models from CLEAN to HI GAIN. Start on CRUNCH. ESR ≤ .0027, 12.4K downloads.'],full:1,ir:null,
+  fx:'Reverb',alt:[]}]},
+{f:'Smashing Pumpkins',r:'guitar',ps:[
+ {id:'sp-sd',alb:'Siamese Dream (1993)',snd:'Fuzz',who:'Billy Corgan',songs:'Cherub Rock, Today, Hummer, Mayonaise',link:'y',why:'He named both: op-amp Big Muff into a JCM800 with the preamp almost off. The JCM800 full rig has a CLEAN model for exactly that.',src:'Corgan quotes (kitrae.net): op-amp Big Muff into the LOW input of a 100W JCM800, master full, preamp barely on. His amp had KT88 tubes; the capture has stock EL34.',
+  ped:['EHX Op-Amp Big Muff','electro-harmonix-op-amp-big-muff-37818','y','The op-amp version he named (Nano reissue). 35 models, calibrated, 15.2K downloads. ESR up to .056 on some settings.'],amp:['Marshall JCM800 2203 + Marshall 4x12','marshall-jcm800-2203-4x12-marshall-89825','y','Use CLEAN or EDGE: the fuzz does the work.'],full:1,ir:null,
+  fx:'Phaser (Mu-Tron Bi-Phase style), reverb',alt:[['JCM800 2203 head, 30 models','marshall-jcm-800-2203-1071','head, needs a 4x12 IR'],['Op-Amp Big Muff, 8 settings','electro-harmonix-opamp-big-muff-1574','pedal, tighter fit (ESR ≤ .008), fewer downloads']]}]},
+{f:'A Perfect Circle',r:'guitar',ps:[
+ {id:'apc-mdn',alb:'Mer de Noms (2000) · Thirteenth Step (2003)',snd:'Clean to lead',who:'Billy Howerdel',songs:'Judith, The Hollow, Weak and Powerless, The Noose',link:'y',why:'His Marshall was modded to sound like a Naylor, so the Naylor capture is the target sound. It is a head, so it needs one cab IR.',src:'MusicRadar career in gear + Premier Guitar 2017: Les Paul Classic, a 1978 Marshall Super Lead modded by Dave Friedman to sound like a 60W Naylor, Prescription Electronics Experience ("the only pedal on any APC record", not on TONE3000), Lexicon MPX G2 + DigiTech GSP 2101.',
+  ped:null,amp:['Naylor Super-Drive 60','naylor-superdrive-60-102134','y','Models: Clean, EOB, Crunch, Lead. ESR ≤ .013.'],full:0,ir:['Marshall 1960 4x12, G12M Greenback','celestion-g12m-greenback-1973-marshall-1960-lead-4x12-96222','q','His cab is not documented; any good 4x12 works.'],
+  fx:'Big stereo delays and reverbs (Lexicon style), some pitch shift',alt:[['1969 Marshall JMP Super Lead','1969-marshall-jmp-super-lead-87031','full rig, his amp model but stock, 1 model']]},
+ {id:'apc-ete',alb:'Eat the Elephant (2018)',snd:'Clean',who:'Billy Howerdel',songs:'the clean parts',link:'y',why:'He used a Fender Twin model in his Fractal; this is a real Twin full rig.',src:'MusicRadar career in gear.',
+  ped:null,amp:["Fender '65 Twin Reverb Reissue","fender-65-twin-reverb-reissue-2x12-combo-89797",'q',''],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]}]},
+{f:'Puscifer',r:'guitar',ps:[
+ {id:'pus-ms',alb:'Money Shot (2015)',snd:'Clean',who:'Mat Mitchell',songs:'Money Shot, Grand Canyon',link:'y',why:'He said the Vibro-King is "90% of the sound" in this era. Full rig, very accurate.',src:'AltWire 2016, his own words: Vibro-King blended with a Marshall, a Tube Screamer and an old Boss fuzz.',
+  ped:null,amp:['Fender Vibro-King','fender-vibro-king-93333','y','9 models, ESR ≤ .0036.'],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]},
+ {id:'pus-ms-d',alb:'Money Shot (2015)',snd:'Drive',who:'Mat Mitchell',songs:'the heavier parts',link:'y',why:'Same interview: a Tube Screamer in front of the Vibro-King. TS9 = most used Tube Screamer capture.',src:'AltWire 2016. His exact Tube Screamer model is not named.',
+  ped:['Ibanez TS9 Tube Screamer','ibanez-ts9-tube-screamer-86314','q','96K downloads.'],amp:['Fender Vibro-King','fender-vibro-king-93333','y',''],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]}]},
+{f:'Mogwai',r:'guitar',ps:[
+ {id:'mog-atlc-c',alb:'As the Love Continues (2021)',snd:'Clean',who:'Stuart Braithwaite',songs:'Dry Fantasy, Ritchie Sacramento',link:'y',why:'He always uses a Twin. Mostly played on an American Pro Jazzmaster, like yours.',src:'Guitar World 2021 + MusicRadar.',
+  ped:null,amp:["Fender '65 Twin Reverb Reissue","fender-65-twin-reverb-reissue-2x12-combo-89797",'y',''],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]},
+ {id:'mog-atlc-d',alb:'As the Love Continues (2021)',snd:'Drive',who:'Stuart Braithwaite',songs:'the loud sections',link:'y',why:'The JCM900 is his loud amp. Full rig.',src:'Guitar World 2021 + MusicRadar.',
+  ped:null,amp:['Marshall JCM900 SL-X','marshall-jcm900-sl-x-99813','y','JCM900 confirmed; SL-X version not.'],full:1,ir:null,
+  fx:'Reverb, delay',alt:[]}]},
+{f:'The Stone Roses',r:'guitar',ps:[
+ {id:'sr-c',alb:'The Stone Roses (1989)',snd:'Clean',who:'John Squire',songs:'Waterfall, I Wanna Be Adored, Sally Cinnamon',link:'y',why:'A Twin with the exact JBL speakers he described. Full rig.',src:'Produce Like A Pro on the John Leckie sessions + a Guitar World quote: 1982 Twin Reverb, two Twins with JBL speakers, Fuzz Face, TS-9, CS-9 chorus.',
+  ped:null,amp:['1976 Twin Reverb Silverface, JBL D120F','fender-twin-reverb-silverface-76-w-jbl-d120f-35841','y','ESR ≤ .006.'],full:1,ir:null,
+  fx:'Chorus (Ibanez CS-9 style), delay, reverb',alt:[]},
+ {id:'sr-d',alb:'The Stone Roses (1989)',snd:'Drive',who:'John Squire',songs:'I Am the Resurrection, Made of Stone',link:'y',why:'He named a TS-9 into the Twin.',src:'Same sources. Which drive he used per song is not documented.',
+  ped:['Ibanez TS9 Tube Screamer','ibanez-ts9-tube-screamer-86314','y','96K downloads.'],amp:['1976 Twin Reverb Silverface, JBL D120F','fender-twin-reverb-silverface-76-w-jbl-d120f-35841','y',''],full:1,ir:null,
+  fx:'Chorus, delay, reverb',alt:[]}]},
+{f:'David Gilmour',r:'guitar',ps:[
+ {id:'dg-clean',alb:'On an Island (2006) · Rattle That Lock (2015)',snd:'Clean',who:'David Gilmour',songs:'On an Island, Faces of Stone',link:'y',why:'He named an old Fender Twin. Full rig.',src:'MusicRadar 2015, his own words: old Fender Twin, ~50W Hiwatt combo, Yamaha rotary. No Big Muff on these two albums.',
+  ped:null,amp:["Fender '65 Twin Reverb Reissue","fender-65-twin-reverb-reissue-2x12-combo-89797",'y',''],full:1,ir:null,
+  fx:'Compressor first, rotary speaker (Leslie style), delay, reverb',alt:[]},
+ {id:'dg-lead',alb:'On an Island (2006) · Rattle That Lock (2015)',snd:'Lead',who:'David Gilmour',songs:'the solos',link:'y',why:'He named a Tube Driver into the Hiwatt. No Hiwatt combo full rig exists, so the head + a Hiwatt cab IR.',src:'Same interview.',
+  ped:['BK Butler Tube Driver','bk-butler-tube-driver-44767','y','ESR ≤ .011.'],amp:['Hiwatt Custom 100 DR103 (1974)','hiwatt-custom-100-dr-103-1974-6233','q','A Hiwatt head, not his 50W combo. Try VOL3 Bright.'],full:0,ir:['Hiwatt 4x12, Fane speakers','hiwatt-cab-4x12-fane-50-purple-label-1684','q','His combo speaker is not documented.'],
+  fx:'Compressor, delay, reverb',alt:[]}]},
+{f:'Wild Nothing',r:'guitar',ps:[
+ {id:'wn-lop',alb:'Life of Pause (2016)',snd:'Clean',who:'Jack Tatum',songs:'To Know You, Reichpop',link:'q',why:'A Twin is one of his two usual clean amps. Full rig.',src:'MusicRadar, Happy Mag, Reverb: Strat + Roland chorus echo on this album; Twin or JC-120 usually. The amp is not tied to the album.',
+  ped:null,amp:["Fender '65 Twin Reverb Reissue","fender-65-twin-reverb-reissue-2x12-combo-89797",'y',''],full:1,ir:null,
+  fx:'Chorus echo (Roland RE-501 style), flanger, chorus',alt:[['Roland JC-120B (official)','roland-jc-120b-jazz-chorus-10912','full rig, his other clean amp']]}]},
+{f:'Drab Majesty',r:'guitar',ps:[
+ {id:'dm-rig',alb:'His rig, 2022 interview (not tied to one album)',snd:'Clean',who:'Deb Demure',songs:'',link:'q',why:'His own two-amp rig: Princeton dry, Peavey Classic 50 wet. Both full rigs.',src:'Reverb interview, his own words: Princeton dry, delays into two Peavey Classic 50s, Boss DC-2, stereo flanger, no reverb.',
+  ped:null,amp:["'65 Fender Princeton, various mics (official)",'65-fender-princeton-with-various-mics-42319','y','9 models, ESR ≤ .049.'],full:1,ir:null,
+  fx:'Dimension chorus (Boss DC-2 style), stereo flanger, delays. No reverb.',alt:[]}]},
+{f:'She Past Away',r:'guitar',ps:[
+ {id:'spa-live',alb:'Live 2014 (no album rig known)',snd:'Clean',who:'Volkan Caner',songs:'',link:'q',why:'Same amp as the "Normal Ch V2" capture, but this one is a full rig: one file. Normal Ch V2 is a head, so it needs a separate cab IR (two files) and is not more accurate.',src:'Equipboard, from live photos and videos. No gear interview found.',
+  ped:null,amp:['Fender Hot Rod Deluxe III, clean channel','fender-hot-rod-deluxe-iii-clean-channel-103418','q','5 models, ESR ≤ .053.'],full:1,ir:null,
+  fx:'Chorus (Ibanez CS9 style), flanger (BF-2 style), reverb',alt:[['Hot Rod Deluxe III Normal Ch V2','fender-hot-rod-deluxe-iii-normal-ch-v2-5852','head + IR hot-rod-deluxe-cabinet-celestion-g12p-80-6003'],['Roland JC-120B (official)','roland-jc-120b-jazz-chorus-10912','full rig']]}]},
+{f:'Low',r:'guitar',ps:[
+ {id:'low-edge',alb:'Low years (no album named)',snd:'Edge of breakup',who:'Alan Sparhawk',songs:'',link:'q',why:'The Vibroverb is one of the amps in a second-hand quote. Most accurate of the three, full rig.',src:'Quote seen only second-hand: Carr, Vibroverb or a Champ at the edge of breakup. His 2025 solo rig (Premier Guitar): Silvertone, Pro Junior, Twin.',
+  ped:null,amp:['1964 Fender Vibroverb AA763','1964-fender-vibroverb-aa763-80770','q','2 models, ESR ≤ .0065.'],full:1,ir:null,
+  fx:'Long reverb, slow delay',alt:[['Carr Mercury V','carr-mercury-v-creamback-39923','full rig']]}]},
+{f:'Deftones',r:'guitar',ps:[
+ {id:'def-snw-d',alb:'Saturday Night Wrist (2006)',snd:'Drive',who:'Stephen Carpenter',songs:'Rapture, Combat, Rats!Rats!Rats!',link:'y',why:'His words (Total Guitar 2010): a Marshall JMP-1 preamp into an EL34 power amp was his rig for the whole decade, so 2006 included. This capture is a real JMP-1, full rig, with clean and drive models.',src:'Total Guitar 2010: "the same rig I\'ve had for the last decade ... Marshall JMP 1 preamp and the EL34 power amp ... since they were known as 9200s", plus one Rocktron rack effect. Premier Guitar: on Saturday Night Wrist he played a 7-string with the bottom string dropped to F#.',
+  ped:null,amp:['Marshall JMP-1 (1991)','marshall-jmp-1-1991-100350','y','Use "OD1 Gain 20". ESR ≤ .0068.'],full:1,ir:null,
+  fx:'Reverb, delay',alt:[['Marshall JMP-1 "Stephen Carpenter rig"','marshall-jmp-1-stephen-carpenter-guitar-rig-47646','a fan recreation, Tube Screamer included, 5K downloads'],['Deftones IR pack 1995-2012','deftones-ir-pack-1995-2012-93430','fan IRs per era, for the JMP-1 head captures']]},
+ {id:'def-snw-c',alb:'Saturday Night Wrist (2006)',snd:'Clean',who:'Stephen Carpenter',songs:'Hole in the Earth (verses), Cherry Waves, Beware',link:'y',why:'Same JMP-1 rig, its clean model.',src:'Total Guitar 2010 (same rig for the decade). Which clean parts are his and which are Chino\'s: not documented.',
+  ped:null,amp:['Marshall JMP-1 (1991)','marshall-jmp-1-1991-100350','y','Use "Clean Gain 12". ESR .002.'],full:1,ir:null,
+  fx:'Chorus, delay, reverb',alt:[]},
+ {id:'def-chino-snw',alb:'Saturday Night Wrist (2006)',snd:'Clean (Chino)',who:'Chino Moreno',songs:'his clean layers; Hole in the Earth',link:'q',why:'Puzzled together, not documented. Before he moved to Rivera (around 2015) he was an Orange player: Equipboard lists an Orange AD140 HTC, and Orange itself wrote he used a Thunderverb 50 with a PPC412 cab. The Thunderverb came later (2013 photo), so the AD140 is the most likely amp for this album. No AD140 capture exists; the AD30 is the smaller amp of the same AD series, with a very clean model.',src:'His own words (Yamaha All Access, Bob Ezrin era): Yamaha Mike Stern Pacifica, "just some delay and a bit of chorus". Equipboard (not confirmed): Fender Strat in the Hole in the Earth video (2006); Orange AD140 HTC; Orange Thunderverb 50 + PPC412 (Orange article; Total Guitar photo 2013); later Orange Dual Terror and Rivera.',
+  ped:null,amp:['Orange AD30 (14 models)','orange-ad30-w-custom-ir-2627','q','Our guess. Use "10 Orange AD30 Ch1 Cleanest". ESR .0024, 3.1K downloads.'],full:0,ir:['Orange PPC412','orange-ppc412-straight-multi-mics-70608','q','The Orange cab he is listed with.'],
+  fx:'Delay, a little chorus',alt:[['Orange Thunderverb','orange-thunderverb-37841','full rig, his later Orange (2 models)']]},
+ {id:'def-chino-gore',alb:'Gore (2016)',snd:'Clean (Chino)',who:'Chino Moreno',songs:'his clean and washy parts; Rosemary (Koi No Yokan, 2012) live',link:'y',why:'His words: in the studio he uses his live rig, a Rivera Knucklehead Tre Reverb into a Rivera 4x12 with Vintage 30s. The Knucklehead Tre capture has no clean channel, so the newer Rivera Knucklehead (KR7) clean channel stands in, into a Vintage 30 4x12 IR.',src:'Premier Guitar 2016 (Gore): "my little pedalboard, my Rivera head and cabinet, and put a mic in front of it"; gear list Rivera Knucklehead Tre Reverb, Rivera 4x12 V30, MXR Carbon Copy, Boss DC-2, Eventide H9. MusicRadar rig tour 2016: 1996 Gibson SG for everything, Rivera Tre Reverb with EL34s, Orange Dual Terror backup, two Carbon Copys, EHX Memory Toy (warp on Rosemary), Boss DC-2 ("straight-up 80s, like Cocteau Twins").',
+  ped:null,amp:['Rivera KR7 head (2021)','rivera-kr7-head-2021-80116','q','Use "Ch.1" (clean channel). 1.4K downloads.'],full:0,ir:['Celestion Vintage 30 4x12','the-legend-celestion-vintage-30-4x12--1679','y','His speakers. 19.2K downloads.'],
+  fx:'Two analog delays (MXR Carbon Copy style, one a little faster), dimension chorus (Boss DC-2 style), Memory Toy style warp modulation, harmonizer (Eventide H9 style)',alt:[['Orange Dual Terror 30W','orange-dual-terror-30w-50497','head, his UK backup amp; use the lowest gain model']]}]},
+{f:'Radiohead',r:'guitar',ps:[
+ {id:'rh-ir-c',alb:'In Rainbows (2007)',snd:'Clean',who:'Jonny Greenwood',songs:'15 Step, Weird Fishes/Arpeggi',link:'q',why:'His favourite amp on this album was a tiny 1953 Fender Champ 5C1. No 5C1 capture exists; the tweed Champ 5F1 is the next model of the same amp. Full rig.',src:'The King of Gear fan archive, from session photos and the band tech\'s (Plank) own posts: Telecaster Plus into a 1953 Champ 5C1 with a Roland Space Echo, only the Champ mic\'d; totally clean on 15 Step and Weird Fishes. Also used: a 1998 Vox AC30TB, Nigel Godrich\'s Orpheum amp.',
+  ped:null,amp:['Fender Champ 5F1 (prof.Rossi)','profrossi-fender-champ-5f1-crunch-41341','q','Use the "Clean" model. ESR .0007.'],full:1,ir:null,
+  fx:'Tape echo (Roland Space Echo style), looper live',alt:[]},
+ {id:'rh-ir-d',alb:'In Rainbows (2007)',snd:'Drive',who:'Jonny Greenwood',songs:'Bodysnatchers, House of Cards',link:'q',why:'For the band\'s own live-in-studio versions right after the album (Scotch Mist 2007, From the Basement 2008), the archive lists his Bodysnatchers chain as Telecaster Plus (bridge pickup) into a Boss SD-1 into his 1990s Vox AC30 TB. A different amp and a drive pedal, so this preset sounds clearly heavier than the clean Champ one.',src:'The King of Gear fan archive (photos + gear lists per performance): Bodysnatchers = Tele Plus bridge pickup, Boss SD-1, 90s Vox AC30; Boss overdrive + Space Echo slap-back on the first verse; House of Cards = light distortion + Space Echo delay and reverb. Thom\'s distorted rhythm on the album went straight into the mixing desk.',
+  ped:['Boss SD-1 Super Overdrive','boss-sd-1-super-overdrive-87914','q','Start with a Drive model, drive 3-4. 156K downloads, the most used SD-1.'],amp:['RR AC30 TB','rr-ac30-tb-75774','q','His amp type (1990s AC30 Top Boost). Full rig, 43.5K downloads.'],full:1,ir:null,
+  fx:'Fast slap-back tape echo (Space Echo style), a little reverb',alt:[]}]},
+{f:'Placebo',r:'bass',ps:[
+ {id:'pla-bass',alb:"Without You I'm Nothing (1998) · Loud Like Love (2013) · Never Let Me Go (2022)",snd:'Bass',who:'Stefan Olsdal',songs:"You Don't Care About Us, Burger Queen (Bass VI)",link:'y',why:'Ampeg SVT on every album. SVT full rig, one file. Only the bass changes per album.',src:'Guitar.com: two Ampeg SVT rigs on WYIN, Fender Bass VI. MusicRadar 2013: "I\'m still using the Ampeg"; Thunderbird + Jazz. Guitar World + Gitarre & Bass 2022: Precision, Ampeg SVT + cab. Jazz Bass on the first three albums.',
+  ped:null,amp:['Ampeg SVT-CL into Ampeg 8x10','ampeg-svt-cl-into-ampeg-8x10-109749','q','SVT confirmed; the SVT model is not named.'],full:1,ir:null,
+  fx:'Phaser (MXR Phase 90 style), fuzz on some songs',alt:[]}]},
+{f:'Tool',r:'bass',ps:[
+ {id:'tool-fi',alb:'Fear Inoculum era (2019), not split by album',snd:'Clean + dirty',who:'Justin Chancellor',songs:'',link:'q',why:'The GK 2001RB is his amp, captured with his settings (clean and dirty in one file). His Demeter preamp and Turbo Rat go before it, as in his rig.',src:'Premier Guitar rig rundown + Guitar World: Wal bass, Demeter VTBP-201S, two GK 2001RB, Mesa 8x10 + 4x12.',
+  ped:null,amp:['GK 2001RB clean/dirty (Chancellor setup)','tool-bass-justin-chancellor-cleandirty-gallien-krueger-2001rb-108467','y','2 models: clean and dirty. ESR ≤ .0013.'],full:0,ir:['Ampeg SVT 8x10 IR collection','ampeg-svt-di-4x10-8x10-the-definitive-speaker-capture-collection-45241','q','He uses a Mesa 8x10; this is an Ampeg 8x10.'],
+  fx:'Wah, flanger (BF-2 style)',alt:[]}]},
+{f:'Interpol',r:'bass',ps:[
+ {id:'int-cd',alb:'Turn On the Bright Lights (2002) to Interpol (2010)',snd:'Bass',who:'Carlos D',songs:'Obstacle 1, Evil, Slow Hands',link:'y',why:'Exact amp and cab he used, full rig.',src:'Mixdown gear rundown: black Jazz Bass, Ampeg SVT-CL into SVT-810E, with a pick.',
+  ped:null,amp:['Ampeg SVT-CL into Ampeg 8x10','ampeg-svt-cl-into-ampeg-8x10-109749','y','ESR ≤ .008.'],full:1,ir:null,
+  fx:'None',alt:[]}]},
+{f:'Radiohead',r:'bass',ps:[
+ {id:'rh-cg',alb:'2019 rig (Airbag on OK Computer not confirmed)',snd:'Bass',who:'Colin Greenwood',songs:'',link:'q',why:'He said he plugs into an Ampeg SVT head. SVT full rig.',src:'Bass Magazine 2019: also a B-15, Ashdown ABM 300, Big Cheese, SansAmp.',
+  ped:null,amp:['Ampeg SVT-CL into Ampeg 8x10','ampeg-svt-cl-into-ampeg-8x10-109749','y','SVT confirmed; model not named.'],full:1,ir:null,
+  fx:'None',alt:[['Ampeg B-15 Fliptop (official)','ampeg-b-15-fliptop-26828','full rig, his second amp']]}]},
+{f:'Pixies',r:'bass',ps:[
+ {id:'px-bte',alb:'Beneath the Eyrie (2019)',snd:'Bass',who:'Paz Lenchantin',songs:'',link:'y',why:'Her words: "SansAmp DI through my Ampeg SVT". Pedal + one amp.',src:'Bass Magazine. Same SansAmp with A Perfect Circle.',
+  ped:['SansAmp Bass Driver','tech21-sansamp-bass-driver-31010','y','6 models, ESR ≤ .004.'],amp:['Ampeg SVT-CL into Ampeg 8x10','ampeg-svt-cl-into-ampeg-8x10-109749','q','SVT confirmed; model not named.'],full:1,ir:null,
+  fx:'None',alt:[]}]},
+{f:'Deftones',r:'bass',ps:[
+ {id:'def-chi-snw',alb:'Saturday Night Wrist (2006)',snd:'Bass',who:'Chi Cheng',songs:'Hole in the Earth, Rapture, Cherry Waves',link:'q',why:'His amp for this album is not named; his 2003 words say the same rig in studio and live, so the SVT-2 Pro with his SansAmp PSA-1.',src:'Bass Player, February 2007 (his last album): almost everything on 4-string; "I tune my Tele bass EADG or drop everything a whole-step, and I tune the P-Bass down as much as two steps." Amp from his 2003 interview.',
+  ped:['SansAmp PSA-1 1993','tech-21-sansamp-psa-1-1993-guitar-bass-preamp-86870','q','His preamp in 2003. Loose capture (ESR up to .096).'],amp:['Ampeg SVT-2 Pro','ampeg-svt-2-pro-5728','q','ESR ≤ .0037.'],full:1,ir:null,
+  fx:'None',alt:[]},
+ {id:'def-chi',alb:'Deftones (2003) era · fretless on some White Pony tracks',snd:'Bass',who:'Chi Cheng',songs:'',link:'y',why:'His exact amp, full rig, with his SansAmp PSA-1 in front.',src:'Bass Guitar 2003 interview + Premier Guitar: passive P, SansAmp PSA-1, two SVT-2 Pro into 8x10s.',
+  ped:null,amp:['Ampeg SVT-2 Pro','ampeg-svt-2-pro-5728','y','ESR ≤ .0037.'],full:1,ir:null,
+  fx:'None',alt:[]}]},
+{f:'A Perfect Circle',r:'bass',ps:[
+ {id:'apc-mj',alb:'Eat the Elephant tour (2017)',snd:'Bass',who:'Matt McJunkins',songs:'',link:'q',why:'His Mesa amp is not on TONE3000, so his Demeter preamp carries the tone, into his Ampeg 8x10 cab IR.',src:'Premier Guitar 2017: P-bass with a pick, Demeter tube preamp, Mesa Bass 400+, Ampeg 8x10. Tour rig, not the album.',
+  ped:null,amp:['Demeter VTBP-201 preamp','demeter-vtbp-201-43845','q','A Demeter is confirmed; the model is not.'],full:0,ir:['Ampeg SVT 8x10 IR collection','ampeg-svt-di-4x10-8x10-the-definitive-speaker-capture-collection-45241','y',''],
+  fx:'None',alt:[]}]},
+{f:'The Stone Roses',r:'bass',ps:[
+ {id:'sr-mani',alb:'The Stone Roses (1989)',snd:'Bass',who:'Mani',songs:'She Bangs the Drums, Fools Gold',link:'y',why:'He recorded through an Ampeg SVT. SVT full rig.',src:'Produce Like A Pro on the Leckie sessions: Rickenbacker 4005, DI + AKG D12 on an Ampeg SVT.',
+  ped:null,amp:['Ampeg SVT-CL into Ampeg 8x10','ampeg-svt-cl-into-ampeg-8x10-109749','q','SVT confirmed; model not named.'],full:1,ir:null,
+  fx:'None',alt:[]}]},
+{f:'Joy Division',r:'bass',ps:[
+ {id:'jd-hook',alb:'Unknown Pleasures (1979)',snd:'Bass',who:'Peter Hook',songs:"Disorder, She's Lost Control",link:'y',why:'He named a HiWatt 100. The only Hiwatt 100 full rig.',src:'Mixdown, quoting his 2014 interview: HiWatt 100 into a Vox TB18 cab. Six-string bass on Closer and Blue Monday.',
+  ped:null,amp:['Hiwatt 100','hiwatt-100-89256','q','Captured for guitar with a different cab.'],full:1,ir:null,
+  fx:'Chorus, flanger (for Closer)',alt:[]}]}
+];
+// X: the rest of each player's own chain. ped2 = more pedals of HIS chain, amp2 = a second amp HE runs side by side,
+// miss = what is missing and why (empty = full chain, star)
+const X={
+ 'cure-early':{miss:['Which amp: only Mixdown\'s ear, no interview','Exact pedals per album: not documented'],note:'Tune down a whole step for the early-album sound.'},
+ 'cure-b6':{miss:['His Peavey Ultra 120: only the Ultra 60W is on TONE3000','His Peavey 412S cab: no IR, a Marshall 4x12 stands in'],note:'His amp: mids at 0, bass at 5, treble at 10, presence at 5. Copy that with an EQ plugin after the amp: cut the mids hard, boost the treble.'},
+ 'cure-dis':{miss:['Which of his three amps on which song: not documented','His guitar on these albums: not documented']},
+ 'cure-dis-d':{miss:['Which songs use the SD-1: not documented']},
+ 'cure-solw':{miss:['Roland Cube-80GX: not on TONE3000','Studio rig for the album: not documented']},
+ 'pla-wyin-d':{miss:['Pedals on this album: only fan lists, not confirmed'],note:'The Orange is its own preset (Crunch, Orange side). The producer switched between the three amps in the mix, never stacked them.'},
+ 'pla-wyin-o':{miss:['The Orange model is a guess (the producer said only "an Orange")','Pedals on this album: only fan lists, not confirmed']},
+ 'pla-wyin-c':{miss:['Pedals on this album: only fan lists, not confirmed']},
+ 'pla-lll':{miss:[]},
+ 'sp-sd':{miss:[],note:'His amp had KT88 tubes; the capture has stock EL34. Small difference.'},
+ 'apc-mdn':{miss:['Prescription Electronics Experience pedal: not on TONE3000','His modded Marshall: no capture, the Naylor stands in for the sound it copies','His cab: not documented']},
+ 'apc-ete':{miss:['He used a digital Twin model in his Fractal; the rest of that chain is not documented']},
+ 'pus-ms':{amp2:['Marshall JCM800 2203 + Marshall 4x12','marshall-jcm800-2203-4x12-marshall-89825','q','His Marshall blend. Model not named; the JCM800 is our guess, the most common studio Marshall. Use CLEAN or EDGE, low in the mix.'],miss:['The Marshall model is a guess']},
+ 'pus-ms-d':{amp2:['Marshall JCM800 2203 + Marshall 4x12','marshall-jcm800-2203-4x12-marshall-89825','q','His Marshall blend (model guessed).'],miss:['The Marshall model is a guess','His old Boss fuzz: model not named','His Tube Screamer model: not named (TS9 stands in)']},
+ 'mog-atlc-c':{miss:['Pedals on this album: not documented']},
+ 'mog-atlc-d':{miss:['Pedals on this album: not documented']},
+ 'sr-c':{miss:[]},
+ 'sr-d':{ped2:[['Germanium Fuzz Face (AC128)','germanium-fuzz-face-ac128-96791','q','His Fuzz Face, a germanium clone capture. 11 models, calibrated. Use TS9 or Fuzz Face per song.']],miss:['Which drive per song: not documented'],note:'Both of his pedals are in the chain; turn on one at a time.'},
+ 'dg-clean':{miss:['How he splits the Twin and the Hiwatt combo: not documented']},
+ 'dg-lead':{miss:['His ~50W Hiwatt combo: not on TONE3000, a Hiwatt head + Hiwatt cab stand in']},
+ 'wn-lop':{miss:['Which amp on this album: not documented']},
+ 'dm-rig':{amp2:['Peavey Classic 50 combo 2x12','peavey-classic-50-combo-2x12-2003-67744','y','His wet amp: the delays go into this one. Blend it with the Princeton on a second track.'],miss:[]},
+ 'spa-live':{miss:['Everything is from live photos; no studio rig known']},
+ 'low-edge':{miss:['No album rig known; the amp list is a second-hand quote']},
+ 'def-snw-d':{miss:['His EL34 power amp (Marshall 9200): this capture runs through a different power amp and Jensen speakers','His cab for this album: not documented','His Rocktron rack effect: model not named'],note:'Tune a 7-string with the low string dropped to F#. On your Jazzmaster that is not possible; the Washburn in drop C gets closest.'},
+ 'def-snw-c':{miss:['His EL34 power amp and cab: not in this capture','Which clean parts are his and which are Chino\'s: not documented']},
+ 'def-chino-snw':{miss:['The whole amp + cab is a puzzle guess, no source names his amp for this album','His delay and chorus models: not named'],note:'Guitar: single-coil, like his Pacifica or the Strat in the Hole in the Earth video. Your Jazzmaster is close to that brighter single-coil sound.'},
+ 'def-chino-gore':{miss:['His Rivera Knucklehead Tre: the only capture has no clean channel, the newer Rivera KR7 clean stands in','His Rivera cab: a Vintage 30 4x12 IR stands in (same speakers)'],note:'Guitar: his 1996 Gibson SG. For Rosemary, the washy My Bloody Valentine style line uses the Memory Toy warp: a pitch-wobble modulation plugin.'},
+ 'def-chi-snw':{miss:['His amp on this album: not named (2003 rig used)'],note:'He played a Fender Telecaster bass in EADG or a whole step down, and a P-bass down as much as two steps.'},
+ 'rh-ir-c':{miss:['All from a fan archive (photos + the band tech\'s posts), not an interview','His 1953 Champ 5C1: not on TONE3000, the 5F1 stands in']},
+ 'rh-ir-d':{miss:['From live studio sessions right after the album (2007-08), not the album sessions','Fan archive only, not an interview'],note:'Bodysnatchers: tune the low E down to D. Thom\'s rhythm part on the album = no amp, guitar straight into the mixer, distorted there.'},
+ 'pla-bass':{miss:[],note:'Same chain every album. Change only the bass: Bass VI / Jazz (1998), Thunderbird (2013), Precision (2022).'},
+ 'tool-fi':{ped2:[['Demeter VTBP-201 preamp','demeter-vtbp-201-43845','y','His clean feed, before the GK. Model 201S vs 201: close.'],['Turbo Rat','turbo-rat-2411','y','His drive pedal. 992 downloads.']],miss:['His Mesa 8x10 + 4x12 cabs: no Mesa bass cab IR found, an Ampeg 8x10 stands in'],note:'He runs two GKs, one clean and one dirty. The capture has both: load it twice on two tracks to blend like him. Bass Whammy, BF-2 and wah = plugins.'},
+ 'int-cd':{miss:[]},
+ 'rh-cg':{ped2:[['SansAmp Bass Driver','tech21-sansamp-bass-driver-31010','y','In his rig. How he uses it per song: not documented.']],miss:['Not tied to one album','Big Cheese: only clone captures exist, not added','How he combines SVT, B-15 and Ashdown: not documented']},
+ 'px-bte':{miss:[]},
+ 'def-chi':{ped2:[['SansAmp PSA-1 1993','tech-21-sansamp-psa-1-1993-guitar-bass-preamp-86870','y','His preamp. A loose capture (ESR up to .096), but it is his gear.']],miss:[],note:'He ran two SVT-2 Pro rigs; one capture covers both.'},
+ 'apc-mj':{miss:['Mesa/Boogie Bass 400+: not on TONE3000','Tour rig, not the album']},
+ 'sr-mani':{miss:[],note:'He was recorded through the SVT plus a clean DI. Blend a dry DI track under it.'},
+ 'jd-hook':{miss:['Vox TB18 cab: not on TONE3000']},
+ 'x':{miss:[]}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SL={y:'Confirmed',q:'Not confirmed'};
+const fid=x=>(x.r+'-'+x.f).toLowerCase().replace(/[^a-z0-9]+/g,'-');
+let marks={},notes={},db=null,filt='all';
+try{marks=JSON.parse(localStorage.getItem('tf_marks')||'{}');notes=JSON.parse(localStorage.getItem('tf_notes')||'{}')}catch(e){}
+const VS=[['keep','Keep'],['maybe','Maybe'],['drop','Drop']];
+function slot(k,s,off){if(!s)return `<div class="st off"><span class="k">${k}</span><span class="g">${off}</span></div>`;const[n,sl,st,h]=s;return `<div class="st ${st}"><span class="k">${k} · ${SL[st]}</span><span class="g"><a href="${T+sl}" target="_blank" rel="noopener">${esc(n)}</a></span>${h?`<span class="h">${esc(h)}</span>`:''}</div>`}
+function preset(x,p){const x1=X[p.id]||{miss:[]},v=marks[p.id]||'';const peds=[p.ped,...(x1.ped2||[])].filter(Boolean);
+ const full=!(x1.miss||[]).length;const fc=full?`<p class="full">★ Full chain</p>`:`<div class="miss"><b>Missing:</b><ul>${x1.miss.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div>`;const nt=x1.note?`<p class="why"><b>How to use:</b> ${esc(x1.note)}</p>`:'';
+ const alt=p.alt.length?`<p class="alt">Other options: ${p.alt.map(([n,sl,w])=>`<a href="${T+sl}" target="_blank" rel="noopener">${esc(n)}</a> (${esc(w)})`).join(' · ')}</p>`:'';
+ return `<div class="preset" data-v="${v}" id="${p.id}"><div class="ph"><h3>${full?'<span class="star" aria-label="Full chain">★</span> ':''}${esc(p.alb)}</h3><span class="snd">${esc(p.snd)}</span><span class="link ${p.link}">${p.link==='y'?'Album link confirmed':'Album link not confirmed'}</span></div>
+ <p class="meta"><b>${esc(p.who)}</b>${p.songs?' · '+esc(p.songs):''}<br><span class="path">Plugin folder: ${esc(x.f)} / ${esc(p.alb.split(' (')[0])} - ${esc(p.snd)}</span></p>
+ <div class="chain">${peds.length?peds.map((q,i)=>slot('1 · Pedal'+(peds.length>1?' '+(i+1):''),q,'')).join(''):slot('1 · Pedal',null,'None')}${slot('2 · Amp',p.amp,'Not documented')}${x1.amp2?slot('2 · Amp 2, side by side',x1.amp2,''):''}${slot('3 · Cab IR',p.ir,!p.amp?'Depends on the amp':p.full?'Not needed: full rig':'Needed')}<div class="st off"><span class="k">4 · Plugins</span><span class="g">${esc(p.fx)}</span></div></div>
+ ${fc}<p class="why"><b>Why this amp:</b> ${esc(p.why)}</p>${nt}${alt}<p class="src">Source: ${esc(p.src)}</p>
+ <div class="row"><textarea data-p="${p.id}" rows="1" aria-label="Your note for ${esc(p.alb)} ${esc(p.snd)}" placeholder="Your note">${esc(notes[p.id]||'')}</textarea><div class="btns">${VS.map(([vv,l])=>`<button type="button" data-k="${p.id}" data-v="${vv}" aria-pressed="${v===vv}">${l}</button>`).join('')}</div></div></div>`}
+function render(){const vis=F.filter(x=>filt==='all'||x.r===filt);
+ document.getElementById('nav').innerHTML=vis.map(x=>`<a href="#${fid(x)}" data-f="${fid(x)}" class="${x.ps.some(p=>marks[p.id]==='keep')?'done':''}">${esc(x.f)}${x.r==='bass'?' (bass)':''}</a>`).join('');
+ document.getElementById('list').innerHTML=vis.map(x=>`<section class="folder" id="${fid(x)}"><div class="fh"><h2>${esc(x.f)}</h2><span class="path">${x.r==='bass'?'Bass':'Guitar'} · ${x.ps.length} preset${x.ps.length>1?'s':''}</span></div>${x.ps.map(p=>preset(x,p)).join('')}</section>`).join('')}
+function save(){try{localStorage.setItem('tf_marks',JSON.stringify(marks));localStorage.setItem('tf_notes',JSON.stringify(notes))}catch(e){}}
+function setStatus(t){document.getElementById('status').textContent=t}
+async function put(path,data){if(!db)return;try{await db.doc(path).set(data)}catch(e){setStatus('Saved on this device only (sync failed).')}}
+document.addEventListener('click',e=>{
+ const f=e.target.closest('.filters button');if(f){filt=f.dataset.f;document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b===f));render();return}
+ const bt=e.target.closest('.btns button');if(!bt)return;const k=bt.dataset.k,v=bt.dataset.v;marks[k]=marks[k]===v?'':v;save();
+ const c=bt.closest('.preset');c.dataset.v=marks[k];c.querySelectorAll('.btns button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===marks[k]));
+ const sec=bt.closest('section');const x=F.find(y=>fid(y)===sec.id);const a=document.querySelector(`.nav a[data-f="${sec.id}"]`);if(a&&x)a.className=x.ps.some(p=>marks[p.id]==='keep')?'done':'';
+ put('picks/'+k,{v:marks[k],t:Date.now()})});
+const tm={};document.addEventListener('input',e=>{const ta=e.target.closest('textarea[data-p]');if(!ta)return;const p=ta.dataset.p;notes[p]=ta.value;save();clearTimeout(tm[p]);tm[p]=setTimeout(()=>put('notes/'+p,{text:notes[p],t:Date.now()}),800)});
+render();
+(async()=>{const to=setTimeout(()=>setStatus('Marks are saved on this device.'),10000);try{const w=window.claude;db=w&&w.use?await w.use('db'):null;if(!db){clearTimeout(to);setStatus('Marks are saved on this device.');return}
+ const [ps,ns]=await Promise.all([db.collection('picks').get(),db.collection('notes').get()]);clearTimeout(to);
+ for(const d of ps.docs){const x=d.data();if(x&&typeof x.v==='string')marks[d.id]=x.v}
+ for(const d of ns.docs){const x=d.data();if(x&&typeof x.text==='string')notes[d.id]=x.text}
+ save();render();setStatus('Marks sync to Claude. Keep = goes into your plugin folder.')}catch(e){clearTimeout(to);setStatus('Marks are saved on this device.')}})();
+}
+</script>
+</body>
+</html>

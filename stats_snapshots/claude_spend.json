@@ -23,12 +23,12 @@
       }
     },
     "2026-11": {
-      "usd": 71.99152,
-      "calls": 137,
+      "usd": 72.02013,
+      "calls": 138,
       "by": {
         "weekly stats": {
-          "usd": 0.14316,
-          "calls": 5
+          "usd": 0.17177,
+          "calls": 6
         },
         "gap_radar": {
           "usd": 2.06135,
@@ -95,14 +95,68 @@
           "calls": 1
         }
       }
+    },
+    "2026-12": {
+      "usd": 8.00212,
+      "calls": 21,
+      "by": {
+        "gap_radar_producer-tools": {
+          "usd": 0.19194,
+          "calls": 1
+        },
+        "gap_radar_crowding": {
+          "usd": 5.95073,
+          "calls": 10
+        },
+        "gap_radar_song-ideas": {
+          "usd": 0.18847,
+          "calls": 1
+        },
+        "gap_radar_brand-marketing": {
+          "usd": 0.15293,
+          "calls": 1
+        },
+        "gap_radar_ig-hooks": {
+          "usd": 0.19253,
+          "calls": 1
+        },
+        "gap_radar_music-seo": {
+          "usd": 0.31849,
+          "calls": 1
+        },
+        "gap_radar_scene-outreach": {
+          "usd": 0.17859,
+          "calls": 1
+        },
+        "gap_radar_money-back": {
+          "usd": 0.1564,
+          "calls": 1
+        },
+        "gap_radar_deal-alerts": {
+          "usd": 0.29124,
+          "calls": 1
+        },
+        "gap_radar_free-stuff-berlin": {
+          "usd": 0.13657,
+          "calls": 1
+        },
+        "gap_radar_before-you-sign": {
+          "usd": 0.03267,
+          "calls": 1
+        },
+        "gap_radar_regret-check": {
+          "usd": 0.21156,
+          "calls": 1
+        }
+      }
     }
   },
   "last": {
-    "what": "weekly stats",
+    "what": "gap_radar_regret-check",
     "model": "claude-opus-5-5",
-    "made": "2026-11-23T08:45:19",
-    "input_tokens": 3209,
-    "output_tokens": 886,
-    "cost_usd": 0.03056
+    "made": "2026-12-06T05:25:28",
+    "input_tokens": 33886,
+    "output_tokens": 3801,
+    "cost_usd": 0.21156
   }
 }

@@ -101,12 +101,47 @@ Not done: layer timing alignment to the lead (rule: max ~50 %). That needs VocAl
   - Line levels from round 1 re-verified on both tracks after a selection slip (see lessons).
 - Lesson: in Melodyne, SHIFT-click selects a RANGE, not single notes. Use CMD-click to add single notes, and check the selection before typing a value. A shift-click selection pulled whole lines to -6 dB on both tracks; fixed by Undo (t10) and by re-setting each line (t11), all values verified note by note.
 
+- 11-30 (Amir, relayed by the research chat): "i closed those projects// all of this was a test". The Night F Dorian set was closed WITHOUT saving, so all Melodyne edits on t10/t11 are gone (test only). The print-for-RX question is void; Live not touched.
+- Open: the vocal/production guide waits for Amir's own conclusions. Agreed facts so far: RX can go before Melodyne (cleaner detection, edits stay editable) or after it on a printed copy; shift-click in Melodyne = range select.
+
 ## Lessons / mistakes (for the next Melodyne run)
 - Claude first started a transfer from bar 1 with the loop off; Amir stopped it: only the recorded section (the loop) matters. Ask the range first.
 - One device move first landed on the ORIGINAL Mic 1 (view scrolled after the duplicate); undone at once with Cmd+Z.
 - A vertical drag in Melodyne's time ruler zooms but also starts Melodyne's own preview playback with auto-scroll; that made box selections fail. Stop it before selecting.
 - Melodyne disarms Transfer by itself after one pass; check the button before playing.
 - Box-select works with mouse-down / slow moves / mouse-up starting inside the note rows (not the top 20 px).
+
+## Final summary + mistakes (2026-12-01, before this side chat is deleted)
+
+**Built and kept (on disk)**
+- `~/Music/Ableton/User Library/Templates/Vocal Template - RME (In 10).als` and `Vocal Template - Apollo (In 1).als` (re-saved 11-15): Vocal → LEAD / HARMONY / BVOX / ADLIB / GUIDE, one FX Return (11/12) per group, lean names ending in "L", monitor Off, VocAlign sidechains (layers → Lead, BV Pad 2 → BV Pad 1, Pre FX). The 11-14 versions are in the Trash.
+- `FX - Vocal Crystal Castles.adg` re-saved from Live (reverb chain "Room"); the old file is in the Trash.
+- RX 11 set as Live's Sample Editor (Amir).
+
+**Test work, not kept**
+- Both Melodyne passes (D minor 112 voc rec, Night F Dorian) were tests; the sets were closed without saving.
+
+**Still open**
+- High-pass on the 5 sub-groups (agreed for CPU, not built).
+- Stutter send (Beat Repeat / ShaperBox not the sound he wants).
+- Melodyne → MIDI guide for harmonies.
+- The production guide now lives in `music-tools/VOCAL-GUIDE.md` (written in the parent chat).
+
+**Mistakes and lessons**
+1. Transferred from bar 1 with the loop off; Amir stopped it. → Ask for the range first; transfer only the recorded section.
+2. Moved a Melodyne device onto an ORIGINAL track after the view scrolled. → Re-read the selected track name before every device move.
+3. The lead copy's Melodyne data was lost after the set was regrouped (cause unknown). → Check each copy's Melodyne window after any regrouping.
+4. Melodyne's own preview playback auto-scrolled the view and broke box selects. → Stop playback before selecting.
+5. A re-transfer recorded nothing because my click had switched Transfer off. → Check the dot is red before playing.
+6. Clicked the C Plate Reverb return by mistake and opened EMT 140 (no change). → Click empty lanes or type the song position instead.
+7. Reported the high layer as "Gb3 +90" when it was really G3 −10. → Melodyne's cents are relative to its own label; read both before judging.
+8. A scroll changed a chain volume (−5 → −1 dB) while renaming a rack chain. → Never scroll over device controls; check values after each step.
+9. Hit Hot-Swap instead of Save on the rack. → Zoom on the rack header before clicking.
+10. Live suggested the old template name on Save As Template. → Always select all and type the name.
+11. One FX Return landed straight in Vocal instead of its group. → Check the track's output after each insert.
+12. Shift-click in Melodyne selected a RANGE, so lines went to −6 dB on both tracks (fixed by undo and re-setting). → Add single notes with cmd-click and look at the selection before typing a value.
+13. Said "LA-2A" for tracking without checking the racks already had an opto (CL 1B). → Check the existing chain before advising gear.
+14. Called D16 Repeater a Newfangled plug-in. → Read the bundle ID before naming a plug-in.
 
 ## Ticket updates (for ⚙️ System to merge)
 - 🎸 Studio 13 (new, next free number after Studio 12; ⚙️ System to confirm):

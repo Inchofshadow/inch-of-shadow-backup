@@ -1,0 +1,1130 @@
+[
+ {
+  "name": "Lost work and missing undo or version history in paid music apps",
+  "pain": "Paid sampler, groovebox and host apps lose hours of work through missing undo, crashes, cloud sync overwriting newer projects, or plugin settings resetting to init.",
+  "who_pays": "Hobby and semi-pro producers who already paid $5–$40 for iOS and desktop music apps and keep ideas in them.",
+  "evidence_ids": [
+   4,
+   9,
+   49,
+   11,
+   14,
+   28,
+   38,
+   44,
+   47
+  ],
+  "pay_signal": "Reviewers paid for Koala, Ableton Note, AUM and other apps. They downgraded them to 1–2 stars over lost work. One wrote 'I really wish I had known that before spending the money'.",
+  "product_idea": "Build it: a small desktop app that watches Ableton project folders and auto-snapshots .als files and plugin presets. It would offer timestamped restore and a diff of what changed. Use it: Splice Studio-style backup or git for Ableton projects in the meantime.",
+  "build_weeks": 3,
+  "fit_for_us": 3,
+  "known_competitors": "Splice Studio (discontinued), manual git for .als files, Ableton's own backup folder (limited), Dropbox version history",
+  "check_next": "Search Ableton forums and Reddit for 'lost project' and 'version history' threads. Check if anyone currently sells a paid Live project versioning tool.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "At least 10 tools already auto-snapshot Ableton .als saves with restore and diff, including three paid ~$39 desktop apps and several free ones (DAWLab, VersionAble, Clavus); reviews and traction were not checked.",
+   "competitors": [
+    {
+     "name": "MixRestore",
+     "price": "$39.99 lifetime (7-day free trial)",
+     "url": "http://mixrestore.owenbush.dev/",
+     "verified": true
+    },
+    {
+     "name": "Audyn",
+     "price": "Free tier; Pro $39",
+     "url": "https://audyn.app/",
+     "verified": true
+    },
+    {
+     "name": "Als Preview",
+     "price": "unknown (paid Mac App Store app)",
+     "url": "https://als-preview.com/",
+     "verified": false
+    },
+    {
+     "name": "DAWLab",
+     "price": "free",
+     "url": "https://dawlab.online/ableton-backup",
+     "verified": true
+    },
+    {
+     "name": "VersionAble",
+     "price": "free (open source)",
+     "url": "https://github.com/cha18/versionable",
+     "verified": false
+    },
+    {
+     "name": "Clavus",
+     "price": "free (open source)",
+     "url": "https://github.com/castle-queenside/clavus",
+     "verified": false
+    },
+    {
+     "name": "TunesFork",
+     "price": "unknown",
+     "url": "https://www.tunesfork.com/",
+     "verified": false
+    },
+    {
+     "name": "SoundHaus",
+     "price": "unknown",
+     "url": "https://www.thesound.haus/",
+     "verified": false
+    },
+    {
+     "name": "VERSE'NING",
+     "price": "unknown",
+     "url": "https://versening.com/",
+     "verified": false
+    },
+    {
+     "name": "SyncMuse",
+     "price": "unknown",
+     "url": "https://syncmuse.co/splice-studio-alternative",
+     "verified": false
+    },
+    {
+     "name": "Splice Studio",
+     "price": "was free; shut down May 2023",
+     "url": "https://splice.com/blog/studio-shutdown/",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "MixRestore sells Ableton auto-versioning for $39.99 as a lifetime license",
+     "url": "http://mixrestore.owenbush.dev/",
+     "verified": true
+    },
+    {
+     "claim": "Audyn charges $39 for a Pro tier that includes version snapshots and comparison",
+     "url": "https://audyn.app/",
+     "verified": true
+    },
+    {
+     "claim": "Als Preview, a paid Mac App Store app, shows Ableton project version history",
+     "url": "https://als-preview.com/",
+     "verified": true
+    },
+    {
+     "claim": "Reviewers downgraded Koala, Ableton Note and AUM to 1-2 stars over lost work after paying (from the brief; not checked)",
+     "url": "unknown",
+     "verified": false
+    }
+   ],
+   "cost_usd": 0.7029,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Turning groovebox loops into finished songs",
+  "pain": "Elektron and groovebox users get stuck on one pattern and cannot turn 16 occupied tracks into an arranged song. Viewers react strongly to any system that structures this.",
+  "who_pays": "Digitakt, Digitone, Syntakt and Tonverk owners, many of them beginners or hobbyists, who already back YouTube educators on Patreon.",
+  "evidence_ids": [
+   113,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   134,
+   136,
+   137,
+   111
+  ],
+  "pay_signal": "Viewers join Patreon after workflow tips. Many comments call this one of the biggest annoyances in loop-based music. Users own several €800+ boxes.",
+  "product_idea": "Build it: a web or iPad 'pattern-to-song planner'. Users sketch zones of 4 tracks, mute states per pattern and transitions, then export a printable or on-screen cheat sheet for a live set or song chain. Could be paired with template guides.",
+  "build_weeks": 3,
+  "fit_for_us": 4,
+  "known_competitors": "YouTube tutorials (Ezbot, others), Elektron's own song mode, generic notes apps",
+  "check_next": "Ask in Elektronauts and the Ezbot Discord whether people would pay €10–20 for a planner. Check if Elektron's song mode already solves this for Digitakt 2 users.",
+  "crowding": {
+   "verdict": "unclear",
+   "reason": "No paid pattern-to-song planner tool found, but free built-in song mode plus a free song-mode app cover the mechanics, and verified paying is for courses, not planning tools; search budget ran out before tier and course prices could be checked.",
+   "competitors": [
+    {
+     "name": "Elektron built-in Song Mode (OS 1.40 Digitakt/Syntakt/Digitone; Digitakt II)",
+     "price": "free (included with hardware)",
+     "url": "https://www.musicradar.com/news/elektron-song-mode-digitakt-syntakt-digitone",
+     "verified": true
+    },
+    {
+     "name": "digitakt-song-mode (open-source desktop app, pattern scheduling + track mutes)",
+     "price": "free",
+     "url": "https://github.com/mcjlnrtwcz/digitakt-song-mode",
+     "verified": true
+    },
+    {
+     "name": "songmode Norns script (pattern chaining for Digitakt/Model:Cycles)",
+     "price": "free",
+     "url": "https://github.com/klingklangmatze/songmode",
+     "verified": true
+    },
+    {
+     "name": "Dave Mech - Mastering Digitakt II Complete Course (includes arranging patterns into full songs)",
+     "price": "unknown",
+     "url": "https://shop.davemech.live/b/mastering-digitakt-2-course",
+     "verified": false
+    },
+    {
+     "name": "59perlen - Create Minimal House Tracks With Elektron Digitakt",
+     "price": "CHF 19.00 or Patron membership",
+     "url": "https://www.59perlen.com/digitakt-online-class",
+     "verified": true
+    },
+    {
+     "name": "Udemy - Electronic Music Arrangement: Escape the 8 Bar Loop",
+     "price": "unknown",
+     "url": "https://www.udemy.com/course/electronic-music-arrangement-escape-the-8-bar-loop/",
+     "verified": false
+    },
+    {
+     "name": "Dave Mech Digitakt cheat sheet",
+     "price": "free / pay what you want",
+     "url": "https://www.elektronauts.com/t/digitakt-cheat-sheet-is-here-updated-v1-24/185449",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "Digitakt course to build a full track sells for CHF 19.00 with 46 participants listed",
+     "url": "https://www.59perlen.com/digitakt-online-class",
+     "verified": true
+    },
+    {
+     "claim": "Octatrack course on making a complete dawless track and live delivery sells for EUR 49.00",
+     "url": "https://www.analogcourses.com/courses/creating-music-with-the-elektron-octatrack",
+     "verified": true
+    },
+    {
+     "claim": "Elektron University sells Octatrack 101 lessons for $30.00",
+     "url": "https://elektronuniversity.thinkific.com/",
+     "verified": true
+    },
+    {
+     "claim": "Paid Digitakt II course includes a module on arranging patterns into a full song with transitions",
+     "url": "https://davemech.gumroad.com/l/cvzrx?layout=discover&recommended_by=discover",
+     "verified": true
+    },
+    {
+     "claim": "Udemy 'Escape the 8 Bar Loop' arrangement course has 262 ratings (4.1)",
+     "url": "https://www.udemy.com/course/electronic-music-arrangement-escape-the-8-bar-loop/",
+     "verified": true
+    },
+    {
+     "claim": "EZBOT runs an Elektron-focused Patreon and sells Octatrack magnetic overlays with performance templates",
+     "url": "https://www.patreon.com/posts/octatrack-now-105382946",
+     "verified": true
+    },
+    {
+     "claim": "Printable song structure/arrangement planners sell on Etsy for about $3-$6",
+     "url": "https://www.etsy.com/market/songwriting_planner",
+     "verified": true
+    },
+    {
+     "claim": "Tonverk costs 1599 USD / 1399 EUR, confirming buyers own expensive boxes",
+     "url": "https://www.matrixsynth.com/2025/09/elektron-introduces-tonverk.html",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.5201,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "EBM and dark electro sound and arrangement packs",
+  "pain": "Producers say there is a huge gap in EBM teaching. They want arrangement tips and authentic bass and synth sounds beyond generic techno content.",
+  "who_pays": "EBM, industrial and dark techno producers using Ableton or hardware.",
+  "evidence_ids": [
+   156,
+   157,
+   158,
+   160,
+   164,
+   154,
+   155
+  ],
+  "pay_signal": "Creators already sell EBM bass racks through Shopify with discount codes and Current 2.0 EBM packs on Gumroad. Commenters ask for arrangement content and say they finally found the channel they were looking for.",
+  "product_idea": "Both. Use it: study existing Studio Brootle and Cage Audio packs. Build it: an Inch of Shadow Ableton rack and preset pack (EBM, dark disco, coldwave basses, sequenced arps) with an arrangement-map PDF and project file built from his own productions.",
+  "build_weeks": 2,
+  "fit_for_us": 5,
+  "known_competitors": "Studio Brootle racks, Cage Audio Gumroad packs, Loopmasters/Splice dark disco sample packs",
+  "check_next": "Check sales signals and pricing of Studio Brootle and Cage Audio packs. Test demand with one free rack plus email capture.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Five-plus active sellers already offer EBM-specific Ableton racks and synth presets at $7-$49 (Studio Brootle, Cage Audio, Tonepusher, Industrial Strength/Loopmasters, Splice), and Studio Brootle gives away EBM tutorials and racks; only the arrangement-map/project-file angle is possibly open, and that was not checked.",
+   "competitors": [
+    {
+     "name": "Studio Brootle - 16 EBM, Industrial and EBM Techno Racks (Ableton Live)",
+     "price": "$18 USD sale (regular $35)",
+     "url": "https://studiobrootle.myshopify.com/products/studio-brootle-16-ebm-industrial-and-ebm-techno-racks-ableton-live-preset-pack",
+     "verified": true
+    },
+    {
+     "name": "Cage Audio - Spire VST Industrial/EBM Presets (356 Sonic Weapons)",
+     "price": "$6.99 (from $13.99)",
+     "url": "https://cageaudio.gumroad.com/l/buxua",
+     "verified": true
+    },
+    {
+     "name": "Cage Audio - Quantum EBM (425 NI Massive patches)",
+     "price": "$49",
+     "url": "https://cageaudio.gumroad.com/l/BGEHs",
+     "verified": true
+    },
+    {
+     "name": "Cage Audio - EBM Workstation (2GB, Kontakt & Ableton)",
+     "price": "unknown",
+     "url": "https://cageaudio.gumroad.com/l/wcbpg",
+     "verified": false
+    },
+    {
+     "name": "Tonepusher - Old School EBM (Serum presets, via ADSR)",
+     "price": "unknown",
+     "url": "https://www.adsrsounds.com/product/presets/tonepusher-old-school-ebm-serum-presets/",
+     "verified": false
+    },
+    {
+     "name": "Tonepusher - The EBM Arsenal Serum Bundle",
+     "price": "unknown",
+     "url": "https://www.tonepusher.com/product-page/the-ebm-arsenal-serum-bundle",
+     "verified": false
+    },
+    {
+     "name": "Loopmasters - EBM Techno",
+     "price": "$13.95 (from $27.93)",
+     "url": "https://www.loopmasters.com/genres/40-Techno/products/13411-EBM-Techno",
+     "verified": true
+    },
+    {
+     "name": "Industrial Strength - Mechanical EBM (Loopmasters)",
+     "price": "$33.45",
+     "url": "https://www.loopmasters.com/genres/176-Industrial-Techno/products/16367-Mechanical-EBM",
+     "verified": true
+    },
+    {
+     "name": "Industrial Strength - EBM Drum Shots (Loopmasters)",
+     "price": "$11.95 (from $23.44)",
+     "url": "https://www.loopmasters.com/genres/176-Industrial-Techno/products/18357-EBM-Drum-Shots",
+     "verified": true
+    },
+    {
+     "name": "Industrial Strength - Dark EBM (Big Fish Audio)",
+     "price": "unknown",
+     "url": "https://www.bigfishaudio.com/Dark-EBM",
+     "verified": false
+    },
+    {
+     "name": "Four4 - Electronic Body Movements (Splice)",
+     "price": "unknown",
+     "url": "https://splice.com/sounds/packs/four4/electronic-body-movements/samples",
+     "verified": false
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "Studio Brootle sells its EBM Ableton rack pack for $18 sale / $35 regular on Shopify",
+     "url": "https://studiobrootle.myshopify.com/products/studio-brootle-16-ebm-industrial-and-ebm-techno-racks-ableton-live-preset-pack",
+     "verified": true
+    },
+    {
+     "claim": "Studio Brootle EBM and IDM Ableton preset packs launched starting from $28 USD with a 60% coupon code",
+     "url": "https://rekkerd.org/studio-brootle-launches-ebm-idm-preset-packs-for-ableton-live/",
+     "verified": true
+    },
+    {
+     "claim": "Cage Audio sells EBM Massive patches for $49 on Gumroad",
+     "url": "https://cageaudio.gumroad.com/l/BGEHs",
+     "verified": true
+    },
+    {
+     "claim": "Cage Audio sells Spire Industrial/EBM presets for $6.99 (from $13.99) on Gumroad",
+     "url": "https://cageaudio.gumroad.com/l/buxua",
+     "verified": true
+    },
+    {
+     "claim": "Loopmasters sells multiple paid EBM packs ($11.95-$33.45)",
+     "url": "https://www.loopmasters.com/genres/176-Industrial-Techno/products/16367-Mechanical-EBM",
+     "verified": true
+    },
+    {
+     "claim": "No review counts, sales numbers or revenue posts for EBM packs were found; payment proof is limited to listed prices",
+     "url": "",
+     "verified": false
+    }
+   ],
+   "cost_usd": 0.6298,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Acid/303 line tools with project files",
+  "pain": "Producers chase the classic 303 acid sound across free and paid emulations, struggle with level and power loss in Phoscyon, and want project files and stab sources.",
+  "who_pays": "Acid techno, electro and trance producers using Ableton stock or third-party 303 emulations.",
+  "evidence_ids": [
+   138,
+   141,
+   143,
+   145,
+   148,
+   149,
+   151,
+   152
+  ],
+  "pay_signal": "Users try Phoscyon demos and wait for sales. They praise tutorials that give away project files and ask where to get specific sounds.",
+  "product_idea": "Build it: a Max for Live acid pattern generator with 303-style accent and slide logic. It would include gain-staging and distortion chain racks for stock Operator and Wavetable, plus example projects. Use it: Phoscyon or ABL3 for his own work.",
+  "build_weeks": 3,
+  "fit_for_us": 4,
+  "known_competitors": "AudioRealism ABL3, D16 Phoscyon 2, Dolphin (free), TS-404, various M4L acid sequencers",
+  "check_next": "List existing M4L acid sequencers on maxforlive.com and Gumroad with prices and reviews. Find what they lack, such as accent/slide realism and stock-device racks.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Free M4L acid generators (Sting/Iftah, Aicd) plus several cheap paid ones (303quencer, Bassik AI, TRoss 303), free and paid Operator/Wavetable 303 racks, and many €8-$24 acid project templates already cover every part of the idea.",
+   "competitors": [
+    {
+     "name": "Sting (Skinnerbox/Iftah) M4L acid generator",
+     "price": "free",
+     "url": "https://www.ableton.com/en/blog/sting-free-acid-pattern-generator-skinnerbox/",
+     "verified": true
+    },
+    {
+     "name": "Iftah Sting 2",
+     "price": "unknown",
+     "url": "https://synthanatomy.com/2025/12/iftah-sting-2-an-expressive-acid-line-generator-for-ableton-max-for-live-and-push.html",
+     "verified": false
+    },
+    {
+     "name": "Aicd acid pattern generator (M4L)",
+     "price": "free",
+     "url": "https://github.com/mganss/Aicd",
+     "verified": true
+    },
+    {
+     "name": "Bassik AI [Acid Model] by 510k Arts",
+     "price": "unknown",
+     "url": "https://isotonikstudios.com/product/bassik-ai-acid-model/",
+     "verified": false
+    },
+    {
+     "name": "Ableton 303quencer v3.0",
+     "price": "from $14.99",
+     "url": "https://akihikomatsumoto.sellfy.store/p/ableton-303quencer/",
+     "verified": true
+    },
+    {
+     "name": "TRoss 303 (M4L)",
+     "price": "unknown",
+     "url": "https://www.matrixsynth.com/2026/11/tross-303-acid-bass-synthesizer-for.html",
+     "verified": false
+    },
+    {
+     "name": "KAMINO ACID MAX",
+     "price": "unknown",
+     "url": "https://www.matrixsynth.com/2026/11/kamino-acid-max.html",
+     "verified": false
+    },
+    {
+     "name": "ACID//RAVE Synth (M4L)",
+     "price": "unknown (free demo)",
+     "url": "https://maxforlive.com/library/device/16512/acidrave-synth-demo",
+     "verified": false
+    },
+    {
+     "name": "H.A.P.P.Y Daze Ableton Acid 303 Racks (Operator/Wavetable)",
+     "price": "unknown",
+     "url": "https://outerverse.fm/products/happy-daze-ableton-acid-303-racks",
+     "verified": false
+    },
+    {
+     "name": "CFA-Sound WARP Acid Bass Rack",
+     "price": "free",
+     "url": "https://www.kvraudio.com/forum/viewtopic.php?t=630403",
+     "verified": true
+    },
+    {
+     "name": "D16 Phoscyon 2",
+     "price": "$119 (sales to $49-$59)",
+     "url": "https://www.sweetwater.com/store/detail/Phoscyon2--d16-group-phoscyon-2-bass-line-synthesizer-plug-in-instrument",
+     "verified": true
+    },
+    {
+     "name": "AudioRealism Bass Line 3 (ABL3)",
+     "price": "$95",
+     "url": "https://www.kvraudio.com/marketplace/audiorealism-bass-line-3-abl3-by-audiorealism",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "303quencer M4L acid sequencer sells from $14.99",
+     "url": "https://akihikomatsumoto.sellfy.store/p/ableton-303quencer/",
+     "verified": true
+    },
+    {
+     "claim": "Phoscyon 2 lists at $119 and is discounted to $59 at Plugin Boutique",
+     "url": "https://weraveyou.com/2026/10/d16-group-phoscyon-2",
+     "verified": true
+    },
+    {
+     "claim": "ABL3 sells at $95 full price",
+     "url": "https://musicsoftwaredeals.com/price-history/bass-line-3-abl3-by-audiorealism/",
+     "verified": true
+    },
+    {
+     "claim": "Sinee Acid Techno Micro Template sells for EUR 7.90 (regular EUR 9.90)",
+     "url": "https://sinee.de/en/acid-techno-micro-template/MT001/",
+     "verified": true
+    },
+    {
+     "claim": "Industrial Acid Techno Ableton template sells for $24",
+     "url": "https://riemannkollektion.com/products/industrial-acid-techno-ableton-live-template-by-sinee",
+     "verified": true
+    },
+    {
+     "claim": "Acid Techno Ableton template sells for EUR 14.99",
+     "url": "https://www.myloops.net/product/acid-techno-ableton-template",
+     "verified": true
+    },
+    {
+     "claim": "Acid Rave pack with full Ableton project file sells for $10 (regular $25)",
+     "url": "https://iqsounds.com/products/acid-rave",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.5302,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "All-in-one Max for Live meter with key detection",
+  "pain": "Users buy metering devices but want key detection in the same tool and a slimmer UI. The only key-finder M4L device has a bad interface.",
+  "who_pays": "Ableton users who already buy paid M4L utilities.",
+  "evidence_ids": [
+   174,
+   177,
+   179
+  ],
+  "pay_signal": "One user bought Swiss Army Meter a few days earlier, another says 'gonna buy it'. Both ask for an integrated key finder and a slim mode.",
+  "product_idea": "Build it: a slim Max for Live analyzer showing key/scale detection, LUFS, correlation and a low-end mono check, compact enough to sit on every track. It should be checked for Push 3 standalone compatibility.",
+  "build_weeks": 4,
+  "fit_for_us": 4,
+  "known_competitors": "Noir Labs Swiss Army Meter, JB KeyFinder, Mixed In Key, iZotope Insight",
+  "check_next": "Try JB KeyFinder and Swiss Army Meter. Check whether Max's built-in analysis can do reliable key detection within a one-person build.",
+  "crowding": {
+   "verdict": "open",
+   "reason": "No Max for Live device found that combines key detection with LUFS/correlation metering in a slim UI; meters ($9-$10) and key finders ($4+) sell separately, but the price ceiling is low and Noir Labs could add a key module.",
+   "competitors": [
+    {
+     "name": "Noir Labs Swiss Army Meter (no key detection)",
+     "price": "$10",
+     "url": "https://noirlabs.co/products/swiss-army-meter",
+     "verified": true
+    },
+    {
+     "name": "JB KeyFinder (M4L key detection, UI criticized)",
+     "price": "$4+",
+     "url": "https://jbfx.gumroad.com/l/keyfinder",
+     "verified": true
+    },
+    {
+     "name": "DIFF Devices DJKEY (M4L key detection)",
+     "price": "unknown",
+     "url": "https://payhip.com/b/CyBsT",
+     "verified": false
+    },
+    {
+     "name": "Keyfinder for Live (Beat Lab, needs free KeyFinder app)",
+     "price": "unknown",
+     "url": "https://beatlabacademy.com/keyfinder-for-live/",
+     "verified": false
+    },
+    {
+     "name": "Master Meter Plus (M4L meter, no key)",
+     "price": "$9",
+     "url": "https://store.tejay21.com/b/mastermeterplus?gi=fbb7b93d87eb3e9008231da754bfa9789a9a7f8f",
+     "verified": true
+    },
+    {
+     "name": "Akihiko Matsumoto Ableton Loud Meter (no key)",
+     "price": "$9.99",
+     "url": "https://akihikomatsumoto.sellfy.store/p/ableton-loud-meter/",
+     "verified": true
+    },
+    {
+     "name": "Mixed In Key 12",
+     "price": "$58 list, $40 sale",
+     "url": "https://mixedinkey.com/shop/",
+     "verified": true
+    },
+    {
+     "name": "Waves Key Detector",
+     "price": "$29.99",
+     "url": "https://www.kvraudio.com/marketplace/key-detector-by-waves",
+     "verified": true
+    },
+    {
+     "name": "KeyBloom by touski",
+     "price": "$14.99 list",
+     "url": "https://www.kvraudio.com/marketplace/keybloom---key-detection-plugin-vst3-au-by-touski",
+     "verified": true
+    },
+    {
+     "name": "iZotope Insight 2 (metering suite)",
+     "price": "$199 list, $149 sale",
+     "url": "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/4688-Insight-2",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "Swiss Army Meter sells for $10 and is listed as a commercial (paid) M4L device with 17 user comments",
+     "url": "https://max4.live/device/9055/swiss-army-meter/",
+     "verified": true
+    },
+    {
+     "claim": "JB KeyFinder sells for $4+ with a 5.0 rating from 3 ratings; a review praises accuracy but calls the UI confusing",
+     "url": "https://jbfx.gumroad.com/l/keyfinder",
+     "verified": true
+    },
+    {
+     "claim": "Master Meter Plus M4L metering device sells for $9",
+     "url": "https://store.tejay21.com/b/mastermeterplus?gi=fbb7b93d87eb3e9008231da754bfa9789a9a7f8f",
+     "verified": true
+    },
+    {
+     "claim": "Ableton Loud Meter M4L device sells from $9.99",
+     "url": "https://akihikomatsumoto.sellfy.store/p/ableton-loud-meter/",
+     "verified": true
+    },
+    {
+     "claim": "Forum users bought or planned to buy Swiss Army Meter and asked for an integrated key finder and a slim mode",
+     "url": "unknown",
+     "verified": false
+    }
+   ],
+   "cost_usd": 0.5809,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Club-ready low end and mastering checks for hardware producers",
+  "pain": "Hardware producers bouncing to a DAW are unsure about club mastering and whether they should cut lows on bass and kick. They suspect their low-mid is weak.",
+  "who_pays": "Self-mastering techno and EBM producers working with hardware plus a DAW.",
+  "evidence_ids": [
+   120,
+   161,
+   163
+  ],
+  "pay_signal": "Viewers ask explicitly for club-mastering videos. They already pay for hardware and tutorials, and they doubt their own decisions.",
+  "product_idea": "Both. Build it: a web tool or Max for Live device that compares a bounced track's low-end, kick/bass overlap and loudness to reference dark disco and techno club tracks, with plain-language advice. Use it: Mastering The Mix REFERENCE/LEVELS for his own masters.",
+  "build_weeks": 4,
+  "fit_for_us": 4,
+  "known_competitors": "Mastering The Mix REFERENCE and BASSROOM, iZotope Tonal Balance Control, ADPTR Metric AB",
+  "check_next": "Check BASSROOM and Tonal Balance prices and complaints. Decide if a genre-specific reference profile set (dark disco/EBM) is a differentiator.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "REFERENCE 3, Tonal Balance Control 2, Metric AB and BASSROOM already do reference/low-end comparison at accepted prices, and free web checkers (RoEx Mix Check Studio) plus genre-aware AI tools (TrackScore.AI, 60 electronic genres) cover the plain-language web angle.",
+   "competitors": [
+    {
+     "name": "Mastering The Mix REFERENCE 3",
+     "price": "£59 / $78 / €68.95 one-time ($79 per Bedroom Producers Blog), 15-day trial",
+     "url": "https://bedroomproducersblog.com/2026/04/07/mastering-the-mix-reference-3/",
+     "verified": true
+    },
+    {
+     "name": "Mastering The Mix BASSROOM",
+     "price": "$67.00",
+     "url": "https://www.kvraudio.com/product/bassroom-by-mastering-the-mix",
+     "verified": true
+    },
+    {
+     "name": "iZotope Tonal Balance Control 2",
+     "price": "$199.00 regular (seen on sale for $30)",
+     "url": "https://www.pluginboutique.com/product/2-Effects/50-Mastering-/6383-Tonal-Balance-Control-2",
+     "verified": true
+    },
+    {
+     "name": "ADPTR Audio Metric AB",
+     "price": "$39.99 on sale at Plugin Alliance (full price listed as $279 on tracker)",
+     "url": "https://musicsoftwaredeals.com/price-history/metric-ab-by-adptr-audio/",
+     "verified": true
+    },
+    {
+     "name": "RoEx Mix Check Studio",
+     "price": "free",
+     "url": "https://mixcheckstudio.roexaudio.com/",
+     "verified": true
+    },
+    {
+     "name": "TrackScore.AI",
+     "price": "first analysis free; $2.99/analysis; subs $9.99-$39.99/mo",
+     "url": "https://tracksensei.com/best-ai-mix-feedback-tools",
+     "verified": true
+    },
+    {
+     "name": "EchoJay",
+     "price": "Free tier; Pro $9.99/mo; Studio $19.99/mo",
+     "url": "https://www.echojay.ai/",
+     "verified": true
+    },
+    {
+     "name": "MixingGPT",
+     "price": "Free; $9 / $19 / $49 per month",
+     "url": "https://mixinggpt.com/blog/best-ai-mixing-plugins-2026",
+     "verified": true
+    },
+    {
+     "name": "MixMaster Pro reference comparison",
+     "price": "unknown",
+     "url": "https://mixmasterpro.io/capabilities/reference-track-comparison",
+     "verified": false
+    },
+    {
+     "name": "Tembrica Mix Reference Analyzer",
+     "price": "unknown",
+     "url": "https://tembrica.com/en/mix-analyzer",
+     "verified": false
+    },
+    {
+     "name": "Mastering The Mix FUSER (kick/bass masking)",
+     "price": "unknown",
+     "url": "https://www.masteringthemix.com/products/fuser",
+     "verified": false
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "REFERENCE 3 sells at $79 one-time with a 15-day free trial and 50% upgrade price for previous owners",
+     "url": "https://bedroomproducersblog.com/2026/04/07/mastering-the-mix-reference-3/",
+     "verified": true
+    },
+    {
+     "claim": "Review recommends REFERENCE at £59 one-time to anyone mixing without a mastering engineer",
+     "url": "https://blog.dubspot.com/plugins/reference",
+     "verified": true
+    },
+    {
+     "claim": "BASSROOM sold at $67.00 on KVR marketplace",
+     "url": "https://www.kvraudio.com/marketplace/bassroom-by-mastering-the-mix",
+     "verified": true
+    },
+    {
+     "claim": "Tonal Balance Control 2 sold at $199.00 by retailer",
+     "url": "https://vintageking.com/izotope-tonal-balance-control-2",
+     "verified": true
+    },
+    {
+     "claim": "TrackScore.AI charges $2.99 per analysis and $9.99-$39.99/mo subscriptions for electronic-genre mix analysis",
+     "url": "https://tracksensei.com/best-ai-mix-feedback-tools",
+     "verified": true
+    },
+    {
+     "claim": "No revenue posts or sales figures found for any of these tools; payment proof is limited to public pricing and reviews",
+     "url": "",
+     "verified": false
+    }
+   ],
+   "cost_usd": 0.8519,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Reliable MIDI clock and transport sync between apps and hardware",
+  "pain": "Hosted apps and sequencers do not reset to step 1 on play. MIDI clock input is missing or fails to track tempo, and syncing a start/stop grid feels basic but broken.",
+  "who_pays": "iOS and hybrid hardware users running AUM, Koala, DM10 and external synths.",
+  "evidence_ids": [
+   3,
+   25,
+   29,
+   31
+  ],
+  "pay_signal": "Users paid for AUM and Koala and left 1–2 star reviews specifically over clock and transport sync.",
+  "product_idea": "Build it, though a niche: a small Max for Live or desktop clock utility that sends a hard reset/SPP on start and shows clock jitter and drift per device. Use it: dedicated hardware clock boxes for his own studio.",
+  "build_weeks": 3,
+  "fit_for_us": 2,
+  "known_competitors": "E-RM multiclock, Squarp Hapax, MIDI Clock apps on iOS, Ableton Link",
+  "check_next": "Check whether his own hardware rig has sync drift issues. Read multiclock reviews for price tolerance.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Hardware clocks (E-RM, Midronome), free Ableton Link, cheap iOS bridges (MIDI Link Sync, Link to MIDI, Midiflow) and free jitter testers already cover clock, transport and measurement; remaining pain is internal to AUM.",
+   "competitors": [
+    {
+     "name": "E-RM Multiclock",
+     "price": "€449 (€519 with USB)",
+     "url": "https://www.attackmagazine.com/reviews/gear-software/e-rm-multiclock/",
+     "verified": true
+    },
+    {
+     "name": "Midronome MIDI Master Clock",
+     "price": "about $145 on Kickstarter; current new price unknown",
+     "url": "https://www.synthtopia.com/content/2022/10/13/midronome-midi-master-clock-available-via-kickstarter-project-already-blowing-past-funding-goal/",
+     "verified": true
+    },
+    {
+     "name": "E-RM midiclock+",
+     "price": "unknown",
+     "url": "https://www.e-rm.de/midiclock/",
+     "verified": false
+    },
+    {
+     "name": "Ableton Link",
+     "price": "free (open source)",
+     "url": "https://www.ableton.com/en/link/",
+     "verified": true
+    },
+    {
+     "name": "MIDI Link Sync",
+     "price": "$0.99 (launched free)",
+     "url": "https://apptopia.com/ios/app/1071048493/about",
+     "verified": true
+    },
+    {
+     "name": "Link to MIDI",
+     "price": "unknown",
+     "url": "https://apps.apple.com/us/app/link-to-midi/id1066216595",
+     "verified": false
+    },
+    {
+     "name": "Midiflow",
+     "price": "unknown",
+     "url": "https://apps.apple.com/us/app/midiflow/id879915554",
+     "verified": false
+    },
+    {
+     "name": "MidiSizer MidiClock tester",
+     "price": "unknown",
+     "url": "https://midisizer.com/midigal/midiclock-tester/",
+     "verified": false
+    },
+    {
+     "name": "midi-bpm-receiver (open source)",
+     "price": "free",
+     "url": "https://github.com/lord-carlos/midi-bpm-receiver",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "E-RM Multiclock sells at €449/€519 new",
+     "url": "https://www.attackmagazine.com/reviews/gear-software/e-rm-multiclock/",
+     "verified": true
+    },
+    {
+     "claim": "Midronome funded on Kickstarter past its goal at about $145 per unit",
+     "url": "https://www.synthtopia.com/content/2022/10/13/midronome-midi-master-clock-available-via-kickstarter-project-already-blowing-past-funding-goal/",
+     "verified": true
+    },
+    {
+     "claim": "Used Midronome units resell for about $200-250",
+     "url": "https://www.ebay.com/itm/178149414314",
+     "verified": true
+    },
+    {
+     "claim": "MIDI Link Sync is a paid iOS app at $0.99",
+     "url": "https://apptopia.com/ios/app/1071048493/about",
+     "verified": true
+    },
+    {
+     "claim": "AUM buyer review complains it cannot sync to external MIDI clock after purchase (star rating not seen)",
+     "url": "https://apps.apple.com/cz/app/aum-audio-mixer/id1055636344",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.4756,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Plugin state snapshots and stuck-note protection",
+  "pain": "Plugins reset parameters to default on playback or reload, and notes get stuck inside instruments, killing the workflow in Ableton and other DAWs.",
+  "who_pays": "Producers using paid virtual instruments (Moog Model D/15) and hosts like AUM inside DAWs.",
+  "evidence_ids": [
+   38,
+   65,
+   70,
+   72,
+   74
+  ],
+  "pay_signal": "Users describe 'a fairly expensive VI' and 'own hundreds of virtual instruments'. They complain loudly after paying.",
+  "product_idea": "Build it: a Max for Live 'safety' device that stores and recalls a plugin's parameter snapshot per scene. It would also offer a one-click all-notes-off and stuck-note detector.",
+  "build_weeks": 2,
+  "fit_for_us": 3,
+  "known_competitors": "Ableton rack macro snapshots (Live 12 variations), various free MIDI panic M4L devices",
+  "check_next": "Test whether Live 12 macro variations already solve recall. Search maxforlive.com for existing stuck-note killers.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Free built-in Macro Variations, the Iftah Performance Pack included with Live 12 Suite, several paid or free snapshot devices (killihu Presets, K-Devices TIP, Session Snapshots, DeviceSnapshotManager) and many free MIDI panic devices already cover this; the reload-reset pain is a plugin-state bug that a Max for Live device can't fix, and the AUM/Model D pain is on iOS.",
+   "competitors": [
+    {
+     "name": "Ableton Live 12 Rack Macro Variations (built-in)",
+     "price": "included with Live (not on a page I saw)",
+     "url": "https://edu.garnishmusicproduction.com/ableton-racks-in-depth/",
+     "verified": false
+    },
+    {
+     "name": "Presets by killihu (Isotonik Studios)",
+     "price": "unknown",
+     "url": "https://isotonikstudios.com/product/presets-by-killihu/",
+     "verified": false
+    },
+    {
+     "name": "K-Devices TIP",
+     "price": "€19.00",
+     "url": "https://k-devices.com/products/tip/",
+     "verified": true
+    },
+    {
+     "name": "Performance Pack by Iftah (Variations)",
+     "price": "included with Live 12 Suite",
+     "url": "https://www.ableton.com/en/packs/performance-pack/",
+     "verified": true
+    },
+    {
+     "name": "Session Snapshots for Ableton Live (schoolofsound)",
+     "price": "unknown",
+     "url": "https://maxforlive.com/library/device/2055/session-snapshots-for-ableton-live",
+     "verified": false
+    },
+    {
+     "name": "DeviceSnapshotManager (ChipPanFire)",
+     "price": "free (previously €1.50)",
+     "url": "https://www.maxforlive.com/library/device/1018/devicesnapshotmanager",
+     "verified": true
+    },
+    {
+     "name": "Sustain Notes Pack / Fix Sustain and Stuck hanging notes (abletondrummer)",
+     "price": "unknown",
+     "url": "https://blog.abletondrummer.com/how-to-fix-sustain-in-ableton-live/",
+     "verified": false
+    },
+    {
+     "name": "Free Max for Live MIDI panic devices (various)",
+     "price": "free",
+     "url": "https://forum.ableton.com/viewtopic.php?f=3&t=60506",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "K-Devices sells TIP, a Max for Live device with 64 all-parameter snapshot slots, for €19.00",
+     "url": "https://k-devices.com/products/tip/",
+     "verified": true
+    },
+    {
+     "claim": "DeviceSnapshotManager was sold for €1.50 and later made free",
+     "url": "https://cycling74.com/forums/devicesnapshotmanager-realtime-device-presets",
+     "verified": true
+    },
+    {
+     "claim": "Isotonik sells Max for Live devices at roughly £8 to £52 (for example Comp 76 at £20), which shows a paid Max for Live market in general but not for this exact need",
+     "url": "https://isotonikstudios.com/product-category/maxforlive/",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.586,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Ready-made Elektron kits and working patch libraries",
+  "pain": "Users ask where to get kits for swapping and resampling. Downloaded patches do not open, and navigating presets is a headache.",
+  "who_pays": "Elektron and iOS synth owners who want fast starting points.",
+  "evidence_ids": [
+   107,
+   52,
+   71
+  ],
+  "pay_signal": "One buyer bought an app specifically to use downloaded patches. Another complains the vendor sells new preset packs but never fixes navigation.",
+  "product_idea": "Build it: Digitakt 2 and Tonverk kit and sample packs in a dark disco/EBM style (drums, bass one-shots, stabs), sold on Gumroad with a clear install guide.",
+  "build_weeks": 2,
+  "fit_for_us": 4,
+  "known_competitors": "Elektron sound packs, Samples From Mars, various Gumroad Digitakt packs",
+  "check_next": "Check the number and pricing of dark-genre Digitakt 2 packs on Gumroad and Elektronauts. Make sure the install friction he would remove is real.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Elektron's own $12 Digitakt II packs plus many paid and free indie packs (Samples From Mars, ELECTRONISOUNDS, Gumroad sellers) already fill this; an install guide and EBM style are weak differentiators.",
+   "competitors": [
+    {
+     "name": "Elektron official Sound Packs (e.g. HexCells for Digitakt II)",
+     "price": "$12 (most Digitakt II packs); some free",
+     "url": "https://www.elektron.se/product/hexcells",
+     "verified": true
+    },
+    {
+     "name": "Samples From Mars - 2323 (sold via Elektron)",
+     "price": "$35",
+     "url": "https://www.elektron.se/product/2323",
+     "verified": true
+    },
+    {
+     "name": "Samples From Mars full catalogue sale",
+     "price": "about $49-50 on sale",
+     "url": "https://www.elektronauts.com/t/samples-from-mars-black-friday/183905",
+     "verified": true
+    },
+    {
+     "name": "ELECTRONISOUNDS Digitakt 7-pack Bundle #2",
+     "price": "$50 sale (normally $139.99)",
+     "url": "https://www.electronisounds.com/digitakt-series-two/digitaktbundle2",
+     "verified": true
+    },
+    {
+     "name": "Mutlu Karakose - Elektron Digitakt Techno Pack I (Gumroad)",
+     "price": "$16.46+",
+     "url": "https://mutlukarakose.gumroad.com/",
+     "verified": true
+    },
+    {
+     "name": "Substan - DigiSphere II Digitakt II Sound Pack (Gumroad)",
+     "price": "$16.89+",
+     "url": "https://substan.gumroad.com/l/digisphere2?layout=profile&recommended_by=search",
+     "verified": true
+    },
+    {
+     "name": "Isotonik Studios Mega Pack for Digitakt",
+     "price": "unknown",
+     "url": "https://isotonikstudios.com/product/mega-pack/",
+     "verified": false
+    },
+    {
+     "name": "MOA8ITWEDDING Digitakt Sample Pack 1",
+     "price": "EUR 34.99",
+     "url": "https://moa8itwedding.com/product-category/digitakt-sample-packs/",
+     "verified": true
+    },
+    {
+     "name": "Fourfloor Dark Techno Sample Pack for Digitakt",
+     "price": "unknown",
+     "url": "https://fourfloor.net/product/dark-techno-sample-pack-complete/",
+     "verified": false
+    },
+    {
+     "name": "OFFWORLD TAPES Tonverk preset pack",
+     "price": "$32 + VAT",
+     "url": "https://www.elektronauts.com/t/tonverk-sound-packs-more/238404/108",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "Elektron sells Digitakt II sound packs, mostly at $12, in its official shop",
+     "url": "https://www.elektron.se/shop/soundpacks",
+     "verified": true
+    },
+    {
+     "claim": "Forum user says they paid $99 for the Samples From Mars big set",
+     "url": "https://www.elektronauts.com/t/samples-from-mars-worth-it-if-you-dont-need-synths-drum-machines/208224",
+     "verified": true
+    },
+    {
+     "claim": "Mutlu Karakose Digitakt Techno Pack I sells at $16.46+ with 5.0 rating from 12 ratings on Gumroad",
+     "url": "https://mutlukarakose.gumroad.com/",
+     "verified": true
+    },
+    {
+     "claim": "Dave Mech Mastering Digitakt course bundle sells for EUR 109 with 27 ratings",
+     "url": "https://davemech.gumroad.com/l/zihwp",
+     "verified": true
+    },
+    {
+     "claim": "Substan sells DigiSphere II Digitakt II pack for $18.50 on Patreon",
+     "url": "https://www.patreon.com/substan/shop/digisphere-ii-elektron-digitakt-ii-sound-600850",
+     "verified": true
+    },
+    {
+     "claim": "SUSTENANCE looping sample pack for Digitakt II sold at USD 9.99",
+     "url": "https://www.elektronauts.com/t/sustenance-seamlessly-looping-sample-pack-for-dt-ii/213629",
+     "verified": true
+    },
+    {
+     "claim": "kimurataro MD EFM Sample Pack for Digitakt sells at $10+ with 4 ratings",
+     "url": "https://kimurataro.gumroad.com/l/MDEFM",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.5406,
+   "web_searches": 8
+  }
+ },
+ {
+  "name": "Mobile sketch to DAW handoff",
+  "pain": "Ideas start on phones (train, walk), but capture apps lack MIDI and AU support, voice memo import and step entry. Sync is unreliable, so moving sketches into the main studio is painful.",
+  "who_pays": "Producers with a main DAW or MPC who sketch on iPhone or iPad.",
+  "evidence_ids": [
+   9,
+   11,
+   13,
+   14,
+   22,
+   24,
+   25
+  ],
+  "pay_signal": "Users paid for Ableton Note and Koala. They own Ableton Suite and MPCs, and complain specifically about missing MIDI, voice memo support and step entry.",
+  "product_idea": "Use it: Koala or Note for sketches. Build it, but harder: a lightweight web or iOS idea pad (voice memo plus a step grid) that exports clean MIDI and stems into an Ableton set template.",
+  "build_weeks": 6,
+  "fit_for_us": 2,
+  "known_competitors": "Ableton Note, Koala Sampler, BeatMaker, Loopy Pro, Voice Memos",
+  "check_next": "Check whether Ableton Note has since added MIDI out or voice memo import. Look for unmet requests in the Note subreddit before committing.",
+  "crowding": {
+   "verdict": "crowded",
+   "reason": "Ableton Note ($6.99, native Live sync) and Koala Sampler ($4.99, 4.8★/1.6K ratings, exports Ableton Live Sets with stems) already do the phone-to-Ableton handoff cheaply, and Loopy Pro and BeatMaker cover AUv3; the only clear gap left is Note's missing MIDI import/export.",
+   "competitors": [
+    {
+     "name": "Ableton Note",
+     "price": "$6.99 (US App Store, in-app purchases)",
+     "url": "https://appstoreprice.org/en/apps/1633243177",
+     "verified": true
+    },
+    {
+     "name": "Koala Sampler",
+     "price": "$4.99 + in-app purchases",
+     "url": "https://apps.apple.com/us/app/koala-sampler/id1449584007",
+     "verified": true
+    },
+    {
+     "name": "Loopy Pro",
+     "price": "$29.99 one-time unlock, optional $14.99 upgrades",
+     "url": "https://loopypro.com/pricing/",
+     "verified": true
+    },
+    {
+     "name": "BeatMaker 3",
+     "price": "USD 24.99 (non-US storefront; US price not seen)",
+     "url": "https://apps.apple.com/mg/app/beatmaker-3/id1060317024",
+     "verified": true
+    }
+   ],
+   "pay_proof": [
+    {
+     "claim": "Ableton Note at $6.99 peaked at #23 on App Store Top Paid, 4.2 stars from 701 ratings",
+     "url": "https://trendoday.com/app-store/app/1633243177-ableton-note",
+     "verified": true
+    },
+    {
+     "claim": "Koala Sampler at $4.99 has 1.6K ratings averaging 4.8 and ranks #5 in Music, with paid add-ons (Mixer, AUv3 plugin, Samurai Edition)",
+     "url": "https://apps.apple.com/us/app/koala-sampler/id1449584007",
+     "verified": true
+    },
+    {
+     "claim": "Loopy Pro sells a $29.99 one-time unlock and has 1K ratings averaging 4.8",
+     "url": "https://apps.apple.com/us/app/loopy-pro-looper-daw-sampler/id1492670451",
+     "verified": true
+    },
+    {
+     "claim": "KVR user review of Loopy Pro ($29.99) says the price is amazing",
+     "url": "https://www.kvraudio.com/product/loopy-pro-by-a-tasty-pixel/reviews",
+     "verified": true
+    },
+    {
+     "claim": "Ableton Note cannot import or export MIDI clips and cannot host AUv3, which confirms part of the described pain",
+     "url": "https://help.ableton.com/hc/en-us/articles/6240279343772-Note-FAQ",
+     "verified": true
+    }
+   ],
+   "cost_usd": 0.5328,
+   "web_searches": 8
+  }
+ }
+]

@@ -416,7 +416,7 @@
 </main>
 <div class="guitarsec">
   <details class="card altcard" id="altCard" open>
-    <summary>Second guitar · <span id="altName">F B♭ E♭ A♭ C C</span> <span class="gtune">alternate tuning · click to open</span></summary>
+    <summary>Second guitar · <span id="altName">F B♭ E♭ A♭ C C</span> <span class="gtune">pick the tuning · click to open</span></summary>
     <div class="lbl">Tuning</div>
     <select id="altTuneSel" class="altsel"></select>
     <div class="lbl">Arpeggio</div>
@@ -1216,7 +1216,8 @@
   // tunings for the second guitar; `strings` run low to high, the remembered pick survives reloads
   const ALT_TUNINGS=[
     {key:'fbb', label:'F B♭ E♭ A♭ C C', strings:[['F',5],['B♭',10],['E♭',3],['A♭',8],['C',0],['C',0]]},
-    {key:'dropc', label:'Drop C · C G C F A D', strings:[['C',0],['G',7],['C',0],['F',5],['A',9],['D',2]]}
+    {key:'dropc', label:'Drop C · C G C F A D', strings:[['C',0],['G',7],['C',0],['F',5],['A',9],['D',2]]},
+    {key:'std', label:'Standard · E A D G B E', strings:[['E',4],['A',9],['D',2],['G',7],['B',11],['E',4]]}
   ];
   let ALT_TUNING, ALT_TUNE, ALT_LOW, ALT_HIGH;
   function setAltTuning(key){

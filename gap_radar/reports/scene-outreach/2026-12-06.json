@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Book Club Radio",
+  "insight": "A YouTube DJ channel that also runs filmed parties. Its sets cover dark dance, post-punk, gothic dance, EBM and new wave, often with themed events such as a vampire party or Dracula's Castle. Viewers mention Brooklyn/NYC regulars and an SF event, and fans from Berlin, Toronto and the southern hemisphere wish it came to them. Fans call it a favourite or even the best DJ channel and keep it on rotation while working.",
+  "examples": [
+   "Fan has watched for years and names Jojo as favourite DJ on the channel",
+   "Berlin viewer says the city would love this kind of party",
+   "Compared to a 1990s Miami Bass-era scene with world-class DJs",
+   "Viewer from the opposite hemisphere has FOMO about the parties",
+   "Called a current favourite video; makes slow work days better",
+   "Channel says high-quality mix downloads are on its Patreon"
+  ],
+  "evidence_ids": [
+   52,
+   64,
+   66,
+   72,
+   75,
+   97,
+   102,
+   109,
+   132,
+   135,
+   144,
+   149,
+   150,
+   152,
+   160,
+   161
+  ],
+  "use": "Attend the filmed parties. Mix downloads are offered via the channel's Patreon (patreon.com/BookClubRadio). For submissions, check the outlet's own page.",
+  "strength": 5
+ },
+ {
+  "name": "Tinzo + Jojo",
+  "insight": "A DJ duo that runs a touring dark dance / post-punk / new wave party (the 'Dark Library tour'). Posts mention stops in LA, San Francisco, Montreal and Paris. Fans travel to the parties and ask for more cities, such as Toulouse.",
+  "examples": [
+   "Fan flew in from Dallas for the SF party",
+   "Montreal show attendee praises Jojo's set and attitude",
+   "Belgian 64-year-old regrets missing the Paris Nov 14 date",
+   "SF attendees ask them to come back to the bay",
+   "Request to bring the party to Toulouse"
+  ],
+  "evidence_ids": [
+   48,
+   67,
+   77,
+   82,
+   85,
+   87,
+   88,
+   91,
+   93,
+   95,
+   100,
+   101,
+   104
+  ],
+  "use": "Attend the parties; the posts list tour dates at tinzoandjojo.com. For demos or pitches, check the outlet's own page.",
+  "strength": 4
+ },
+ {
+  "name": "Márian (dark disco, ebm, italo disco mix series)",
+  "insight": "A YouTube creator posting long numbered dark disco / EBM / italo disco mixes; mix XV is mentioned. Fans play each new upload start to finish and share it with friends.",
+  "examples": [
+   "New Marian mix is instant play",
+   "Fan has shown the mixes to many friends",
+   "Listener uses the mixes as work background",
+   "Viewers ask for track IDs"
+  ],
+  "evidence_ids": [
+   0,
+   3,
+   5,
+   6,
+   10,
+   11
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "Detriti Records",
+  "insight": "An EBM / goth underground label that fans trust as a reference sound. Xander's YouTube set is billed as 'Detriti Records Vibes', and listeners say the label never disappoints. The set works as an EBM entry point and sends people to Bandcamp.",
+  "examples": [
+   "Comment says Detriti never lets you down",
+   "Viewer jokes the set will cost $100 on Bandcamp",
+   "Newcomer used the set as a first EBM listen",
+   "Listener tired of loosely industrial-influenced charts found the real style here"
+  ],
+  "evidence_ids": [
+   169,
+   170,
+   173,
+   183,
+   184
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "Midnight Goth radio (VAMPIRA'S playlist / 12 HOURS DARKWAVE radio streams)",
+  "insight": "Long YouTube darkwave / post-punk / coldwave / goth radio streams labelled 'NO AI MUSIC'. Fans value them specifically because they are human-made amid a flood of AI playlists. Listeners from Liverpool and Mexico are mentioned.",
+  "examples": [
+   "Relief at finally finding real human-made music",
+   "Complaint that AI playlists are everywhere on YouTube",
+   "Called a most favourite channel",
+   "Viewer suggests a track for the playlist in the comments",
+   "Complaint about too many ads in the stream"
+  ],
+  "evidence_ids": [
+   114,
+   118,
+   120,
+   121,
+   128,
+   129,
+   130
+  ],
+  "use": "One viewer suggested a song for the playlist in the comments; otherwise check the outlet's own page.",
+  "strength": 3
+ },
+ {
+  "name": "NTS",
+  "insight": "Radio station YouTube uploads ('THE NTS GUIDE TO…' series and guest selections). The Nabihah Iqbal post-punk / new wave / no wave set was praised for careful, eclectic curation and deep cuts such as Mercenarias and Wipers. Fans call the uploads repeat bangers.",
+  "examples": [
+   "Nabihah Iqbal set praised as exquisitely curated",
+   "Brazilian fans celebrate Mercenarias being included",
+   "Another banger mix from the series",
+   "Listeners debate omissions in a genre guide"
+  ],
+  "evidence_ids": [
+   219,
+   226,
+   227,
+   230,
+   234,
+   238,
+   239
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "YouTube recommendations (algorithm)",
+  "insight": "Several fans say they found dark EBM / coldwave sets by chance through YouTube's homepage or recommended feed, then subscribed. This is a discovery channel rather than a curated outlet.",
+  "examples": [
+   "Set appeared in recommendations; viewer loves the dark synth mood",
+   "Stumbled on it in the recommended feed",
+   "Praise for YouTube's algorithm, plus a new subscription",
+   "Dark EBM / coldwave EP showed up on a homepage",
+   "Channel found because it kept being recommended next to theirs"
+  ],
+  "evidence_ids": [
+   147,
+   179,
+   181,
+   182,
+   215,
+   259
+  ],
+  "use": "check the outlet's own page",
+  "strength": 2
+ },
+ {
+  "name": "bandcamp",
+  "insight": "Named as the place fans buy the music they hear in these mixes, including Bandcamp-exclusive releases.",
+  "examples": [
+   "Joke that a Detriti-style set will cost $100 on Bandcamp",
+   "Request to upload a Bandcamp-exclusive album"
+  ],
+  "evidence_ids": [
+   170,
+   225
+  ],
+  "use": "check the outlet's own page",
+  "strength": 2
+ },
+ {
+  "name": "B/A producciones",
+  "insight": "A promoter/producer named as inviting DJ Maggie Rollins for her coldwave & EBM mix; the commenter praises her bookings. Only one post names it.",
+  "examples": [
+   "Commenter says it is always a hit when B/A producciones invites Maggie Rollins"
+  ],
+  "evidence_ids": [
+   252
+  ],
+  "use": "check the outlet's own page",
+  "strength": 1
+ },
+ {
+  "name": "bunker club",
+  "insight": "A club where a commenter met NTS selector Nabihah Iqbal working the door. Only one post names it; no location is given.",
+  "examples": [
+   "Fan met Nabihah several times on the door at bunker club"
+  ],
+  "evidence_ids": [
+   228
+  ],
+  "use": "check the outlet's own page",
+  "strength": 1
+ }
+]

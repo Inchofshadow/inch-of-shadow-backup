@@ -94,6 +94,7 @@ side by side 3 days, nothing turned off. Tests: `tests/test_daily_brief.py` (12)
 ## Proposed from the brief
 Written by stats/daily_brief.py when the same 🔴 line shows two days running. Each line is a proposal for the
 System chat to turn into a ticket (or to dismiss).
+- 2026-12-05 · proposed ⚙️ System ticket · SC challenge · scene_intelligence/sc_session_report_20261205.md · red on 12-04 and 12-05
 
 ## Batch 3 restore (2026-11-06, Amir: "Go, Batch 3")
 Re-applied as patches from the 11-05 commits: S1 31a4fb2 (scoreboard rows), L2 079489a (daily brief; task recreated as system-daily-brief-2, 20:00, Auto mode), L3 69c324b (code hunks + metric/updated regenerated on both boards for all 143 tickets), L4 b291cd3 (schedule lists + launchd drafts). L1 restored from memory.rollback-2026-11-06 (slim index 23 KB, 6 merged files, old-memory pointer, parent CLAUDE.md, settings deny 7 / ask 7; backups .bak-2026-11-06-pre-L1). The gap_radar schedule test fails on a data file the Income chat set (cap 70): not ours, flagged to Income. Next: wave 2 (S2, S11, M12, S10) then RM 2.0 (M10, M11, M7).

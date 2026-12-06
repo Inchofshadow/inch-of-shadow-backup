@@ -23,6 +23,35 @@ https://claude.ai/artifact/Wo64V4cka7EyJLWZ2GGLx6, collection `picks`, out_dir
 PLAIN NUMBERED LIST (no table; 11-22 lesson: tables get cut off). Dry run
 shown to Amir 11-23 (15 names, 0 held).
 
+**SWEEP 3 (Amir 11-30 "A and B / both"; picks 11-30 = 3; run day "Tomorrow,
+Tue 1 Dec").** One run, Tue 2026-12-01, 16:00-22:00 (not a session day). No
+scheduled task: Amir starts it himself in the sweep 3 chat (single trigger).
+`ig_sweep.py` switches to sweep 3 files on `SWEEP3_DATES`: page
+`plans/ig-sweep-3-page/index.html`, state/runs/picks under
+`plans/ig-sweep-3-2026-12/`; sweep 1 + 2 results stay excluded. Read this BODY
+with: command 6 = ArtifactData `list` on
+https://claude.ai/artifact/Lcxmgqej4BuEYSKZgmgTCN, collection `picks`, out_dir
+`plans/ig-sweep-3-2026-12/picks_live/<today>`; plan file
+`plans/ig-sweep-3-2026-12/runs/run-<today>.json`; step 1d = ONE PLAIN NUMBERED
+LIST. Dry run 11-30: 3 names (club_der_visionaere, annahaletadj,
+anylanerecordings), 0 held. A new date = a one-line SWEEP3_DATES edit.
+
+**SWEEP 3 MUTUALS (Amir 11-30 late: 101 marks on the mutuals-by-year page, "Yes,
+from tomorrow", 30 per run).** Runs Tue 12-01, Thu 12-03, Sat 12-05 (added 12-03 by Amir, an engine session day; 12-01 was missed), Sun 12-06, Tue 12-08
+(the non-session days). The names are in
+`plans/ig-sweep-3-2026-12/mutual_unfollows.json` (100; figure_section he
+unfollowed himself). They DO follow Amir, and he chose them knowing that. In the
+plan file they have group `mutual` and `"mutual": true`. For these names ONLY,
+STEP 3 changes:
+- 3.3 (reciprocator guard): "Follows you" is EXPECTED. Do not abort.
+- 3.5: after Unfollow the button reads "Follow Back" (or "Follow") = DONE: log
+  `ig_unfollow`. Do NOT click "Follow Back". No re-follow.
+For every name without `"mutual": true` the BODY applies unchanged (guard +
+instant re-follow). All other protections still hold mutuals: HTN send list
+until 12-21, tracker keep_following / followed_back, personal network,
+protected, blocked. A later Keep = Amir's word in chat, remove the name from
+mutual_unfollows.json, then `plan --rebuild` before the first click.
+
 The regular session playbook (`docs/cowork-task-ig.md`) is NOT used for a
 sweep run: no likes, no follows, no vets, no plan-only engine call, no
 close_loops. Its Chrome, scope, popup and click rules apply here unchanged.

@@ -327,6 +327,10 @@ def run_discovery(tracker: dict) -> list:
             "sc_url":      url,
             "permalink":   permalink,
             "followers":   c.get("followers", 0),
+            "followings":  c.get("followings"),
+            "seed_id":     c.get("seed_id"),
+            "seed_name":   c.get("seed_name"),
+            "seed_kind":   c.get("seed_kind"),
             # Carried through so a candidate reused from an older file can be
             # re-validated against the track/recency filters without an API
             # call (added 2026-07-10).

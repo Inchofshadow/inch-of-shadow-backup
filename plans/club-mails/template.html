@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club Mails Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet desk, letters laid out for a red pen
+   IDEA: a stack of letters, each with a margin for his notes
+   PICTURE: the letters themselves, full text, the unsure line marked
+   COLOUR and TYPE: platinum #D6D1C8 on warm black #0F0D0C, Marcellus titles, Inter body
+   LAYOUT: one column, letter left, notes right above 900px */
+:root{color-scheme:light dark;--bg:light-dark(#efece6,#0F0D0C);--paper:light-dark(#ffffff,#1a1715);--ink:light-dark(#1b1816,#D6D1C8);--mute:light-dark(#6d665f,#9a938a);--line:light-dark(#ddd7ce,#2e2925);--mark:light-dark(#f6e3b4,#4a3a17);--ok:light-dark(#2f6b3a,#7fc28b);--no:light-dark(#a3321e,#e2806c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,46px)/1.05 Marcellus,serif;margin:0 0 8px;text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 6px;max-width:68ch}
+.status{font-size:13px;color:var(--mute)}
+.mail{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,28px);margin:22px 0}
+.mail h2{font:400 26px/1.1 Marcellus,serif;margin:0 0 10px}
+.meta{font-size:14px;color:var(--mute);margin:0 0 12px}.meta b{color:var(--ink);font-weight:500}
+.body{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15.5px;border-top:1px solid var(--line);padding-top:12px}
+.q{background:var(--mark);border-radius:4px;padding:0 3px}
+.side h3{font:600 13px/1.3 Inter,sans-serif;margin:0 0 8px;color:var(--mute)}
+.flags{margin:0 0 14px;padding-left:18px;font-size:14.5px}
+textarea{width:100%;min-height:170px;font:16px/1.5 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical}
+textarea:focus,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+button.on.ok{background:var(--ok);border-color:var(--ok);color:#fff}button.on.no{background:var(--no);border-color:var(--no);color:#fff}
+.saved{font-size:13px;color:var(--mute);margin-top:8px;min-height:1.2em}
+@media(max-width:900px){.mail{grid-template-columns:1fr}}
+</style></head><body>
+<div class="band">
+<h1>Club mails, your notes</h1>
+<p class="lead">5 emails to clubs on your own list, version 10. Lines in yellow are the ones I'm not sure about. Write a note under each mail and tap a button; it saves by itself and I read it from here. Nothing is sent.</p>
+<p class="status" id="st">Connecting to saved notes…</p>
+<div id="list"></div>
+</div>
+<script>
+{
+const MAILS=/*DATA*/[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mark=b=>esc(b).split('\n').map(l=>/^I've been to/.test(l)?'<span class="q">'+l+'</span>':l).join('\n');
+const list=document.getElementById('list'),st=document.getElementById('st');
+list.innerHTML=MAILS.map((m,i)=>`<article class="mail" id="m-${m.id}">
+<div><h2>${i+1}. ${esc(m.name)}</h2>
+<p class="meta">To <b>${esc(m.to)}</b><br>Subject <b>${esc(m.subject)}</b></p>
+<div class="body">${mark(m.body)}</div></div>
+<div class="side"><h3>To check</h3><ul class="flags">${m.flags.map(f=>'<li>'+esc(f)+'</li>').join('')}</ul>
+<h3>Your notes</h3><textarea data-id="${m.id}" placeholder="Change this line to…, I've been there, cut this…"></textarea>
+<div class="btns"><button class="ok" data-id="${m.id}" data-v="ok">Looks good</button><button class="no" data-id="${m.id}" data-v="change">Needs changes</button><button class="no" data-id="${m.id}" data-v="hold">Hold, don't send</button></div>
+<div class="saved" data-s="${m.id}"></div></div></article>`).join('');
+const state={};let db=null;
+const show=id=>{const s=state[id]||{};document.querySelectorAll(`button[data-id="${id}"]`).forEach(b=>b.classList.toggle('on',b.dataset.v===s.verdict));const t=document.querySelector(`textarea[data-id="${id}"]`);if(t&&document.activeElement!==t&&s.note!==undefined)t.value=s.note};
+const save=async(id,patch)=>{state[id]={...(state[id]||{}),...patch};show(id);const el=document.querySelector(`[data-s="${id}"]`);if(!db){el.textContent='Not saved: no connection to notes.';return}
+el.textContent='Saving…';try{await db.collection('notes').doc(id).set({note:state[id].note||'',verdict:state[id].verdict||'',at:Date.now()});el.textContent='Saved'}catch(e){el.textContent='Not saved, try again'}};
+const timers={};
+list.addEventListener('input',e=>{const t=e.target;if(t.tagName!=='TEXTAREA')return;clearTimeout(timers[t.dataset.id]);timers[t.dataset.id]=setTimeout(()=>save(t.dataset.id,{note:t.value}),900)});
+list.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;const cur=(state[id]||{}).verdict;const t=document.querySelector(`textarea[data-id="${id}"]`);save(id,{verdict:cur===b.dataset.v?'':b.dataset.v,note:t.value})});
+const to=setTimeout(()=>{if(!db)st.textContent='Saved notes are not reachable here. Open the page on claude.ai to save.'},10000);
+(async()=>{try{db=await (window.claude&&window.claude.use?window.claude.use('db'):null)}catch(e){db=null}
+if(!db){clearTimeout(to);st.textContent='Saved notes are not reachable here. Open the page on claude.ai to save.';return}
+db.collection('notes').onSnapshot(snap=>{clearTimeout(to);st.textContent='Notes save as you type.';(snap.docs||snap).forEach(d=>{const v=d.data?d.data():d;state[d.id]={note:v.note,verdict:v.verdict};show(d.id)})},()=>{clearTimeout(to);st.textContent='Could not load saved notes.'})})();
+}
+</script></body></html>

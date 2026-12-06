@@ -1,0 +1,80 @@
+/Library/Application Support/Audio Modeling
+/Library/Audio/Plug-Ins/Components/SWAM Alto Trombone.component
+/Library/Audio/Plug-Ins/Components/SWAM Bass Trombone.component
+/Library/Audio/Plug-Ins/Components/SWAM Bass Tuba.component
+/Library/Audio/Plug-Ins/Components/SWAM Cello 3.component
+/Library/Audio/Plug-Ins/Components/SWAM Double Bass 3.component
+/Library/Audio/Plug-Ins/Components/SWAM Double Bass Trombone.component
+/Library/Audio/Plug-Ins/Components/SWAM Euphonium.component
+/Library/Audio/Plug-Ins/Components/SWAM Flugelhorn Eb.component
+/Library/Audio/Plug-Ins/Components/SWAM Flugelhorn.component
+/Library/Audio/Plug-Ins/Components/SWAM French Horn Bb.component
+/Library/Audio/Plug-Ins/Components/SWAM French Horn F.component
+/Library/Audio/Plug-Ins/Components/SWAM Piccolo Trumpet.component
+/Library/Audio/Plug-Ins/Components/SWAM Tenor Bass Trombone.component
+/Library/Audio/Plug-Ins/Components/SWAM Tenor Trombone.component
+/Library/Audio/Plug-Ins/Components/SWAM Trumpet C.component
+/Library/Audio/Plug-Ins/Components/SWAM Trumpet.component
+/Library/Audio/Plug-Ins/Components/SWAM Tuba Eb.component
+/Library/Audio/Plug-Ins/Components/SWAM VariFlute.component
+/Library/Audio/Plug-Ins/Components/SWAM Viola 3.component
+/Library/Audio/Plug-Ins/Components/SWAM Violin 3.component
+/Library/Audio/Plug-Ins/VST3/SWAM Alto Trombone.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Bass Trombone.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Bass Tuba.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Cello 3.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Double Bass 3.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Double Bass Trombone.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Euphonium.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Flugelhorn Eb.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Flugelhorn.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM French Horn Bb.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM French Horn F.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Piccolo Trumpet.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Tenor Bass Trombone.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Tenor Trombone.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Trumpet C.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Trumpet.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Tuba Eb.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM VariFlute.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Viola 3.vst3
+/Library/Audio/Plug-Ins/VST3/SWAM Violin 3.vst3
+/Library/Preferences/com.native-instruments.SWAM Alto Flute 3.plist
+/Library/Preferences/com.native-instruments.SWAM Alto Sax 3.plist
+/Library/Preferences/com.native-instruments.SWAM Alto Trombone.plist
+/Library/Preferences/com.native-instruments.SWAM Baritone Sax 3.plist
+/Library/Preferences/com.native-instruments.SWAM Bass Clarinet 3.plist
+/Library/Preferences/com.native-instruments.SWAM Bass Flute 3.plist
+/Library/Preferences/com.native-instruments.SWAM Bass Trombone.plist
+/Library/Preferences/com.native-instruments.SWAM Bass Tuba.plist
+/Library/Preferences/com.native-instruments.SWAM Bassoon 3.plist
+/Library/Preferences/com.native-instruments.SWAM Cello 3.plist
+/Library/Preferences/com.native-instruments.SWAM Cello Section.plist
+/Library/Preferences/com.native-instruments.SWAM Clarinet 3.plist
+/Library/Preferences/com.native-instruments.SWAM Contrabassoon 3.plist
+/Library/Preferences/com.native-instruments.SWAM Double Bass 3.plist
+/Library/Preferences/com.native-instruments.SWAM Double Bass Section.plist
+/Library/Preferences/com.native-instruments.SWAM Double Bass Trombone.plist
+/Library/Preferences/com.native-instruments.SWAM English Horn 3.plist
+/Library/Preferences/com.native-instruments.SWAM Euphonium.plist
+/Library/Preferences/com.native-instruments.SWAM Flugelhorn Eb.plist
+/Library/Preferences/com.native-instruments.SWAM Flugelhorn.plist
+/Library/Preferences/com.native-instruments.SWAM Flute 3.plist
+/Library/Preferences/com.native-instruments.SWAM French Horn Bb.plist
+/Library/Preferences/com.native-instruments.SWAM French Horn F.plist
+/Library/Preferences/com.native-instruments.SWAM Oboe 3.plist
+/Library/Preferences/com.native-instruments.SWAM Piccolo 3.plist
+/Library/Preferences/com.native-instruments.SWAM Piccolo Trumpet.plist
+/Library/Preferences/com.native-instruments.SWAM Soprano Sax 3.plist
+/Library/Preferences/com.native-instruments.SWAM Tenor Bass Trombone.plist
+/Library/Preferences/com.native-instruments.SWAM Tenor Sax 3.plist
+/Library/Preferences/com.native-instruments.SWAM Tenor Trombone.plist
+/Library/Preferences/com.native-instruments.SWAM Trumpet C.plist
+/Library/Preferences/com.native-instruments.SWAM Trumpet.plist
+/Library/Preferences/com.native-instruments.SWAM Tuba Eb.plist
+/Library/Preferences/com.native-instruments.SWAM VariFlute.plist
+/Library/Preferences/com.native-instruments.SWAM Viola 3.plist
+/Library/Preferences/com.native-instruments.SWAM Viola Section.plist
+/Library/Preferences/com.native-instruments.SWAM Violin 3.plist
+/Library/Preferences/com.native-instruments.SWAM Violin Section.plist
+/Users/Shared/Audio Modeling

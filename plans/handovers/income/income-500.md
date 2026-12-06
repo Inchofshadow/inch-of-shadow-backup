@@ -263,3 +263,22 @@ Best monthly lane = Claude Code skills; none reaches 500/month alone on the 11-0
 - IG digital products: Stan says only 14% of creators earn from digital products; median Stan creator under $300/month (third-party estimate).
 - Verdict given: real but slow, not passive; our best form = Offer 7 (media machine with Amir as the human) + one own product. Waiting on Amir's pick.
 - 11-28, Amir: "you got it completely wrong". Any product, not only his own skills ("even just like shoes"); income as soon as possible. Fast paths checked ($0, web): TikTok Shop affiliate DE (500 followers in Germany, 18+, age check; first order weeks; commission set by the seller, ~10-25% quoted, unverified); YouTube Shopping affiliate DE (live 2026-09-03, 10 retailers, needs YPP = slow); Amazon PartnerNet (no follower minimum for links, 3 sales in 180 days, 1-8%). Pick given: TikTok Shop affiliate on a new niche account. Waiting on Amir.
+
+## Faceless AI YouTube + GitHub repos check (💶 parent, 2026-12-05, $0: web search + public GitHub API)
+- YouTube's own policy page (support.google.com/youtube/answer/1311392, read 12-05): AI is not banned. Not monetized: "mass-produced, generic, repetitive, or manipulative" content, incl. AI made "with generic or unoriginal templates"; AI personas as experts on health/legal/finance/politics. Judged per channel (reviewers sample top + newest videos).
+- Repos (GitHub API 12-05): kaomei/stickman-video-director 9,994 stars, MIT, active (pushed 12-04), 10 open issues = real tool. cporter202/automate-faceless-content 3,374 (a guide/list, not checked inside). hassancs91/claude-faceless-shorts-creator 429 (Remotion + ElevenLabs). yashaiguy-dev/faceless-youtube-agents 41, dead since 04-30. Most others 2-13 stars. Code not read or run; stars prove interest, not income.
+- Income proof: none found. Only blog/vendor claims; one self-report of $895 from 12 videos in ~2 years. Nov 16-23 demonetization wave = creator self-reports only.
+- Verdict given: the tools are real, the "runs all day and pays" claim is not shown; exactly the templated output these repos make is what the policy demonetizes. We already own a stronger video machine (HyperFrames). Waiting on Amir.
+
+## Income ideas round 2 (side chat, 2026-12-06, $0: web search only)
+- File: plans/income-ideas-round2-2026-12.md. 14 new candidates checked and ranked (speed, money, hours, cost, risk, proof, crowd).
+- Top: 1 expert network calls (GLG/AlphaSights/Guidepoint/Third Bridge; 9; expert fee $200-500 per call, one first-hand report $250/h x 2-3 h/month)
+  · 2 bank account bonuses stacked (9, one-off; ~872 EUR on offer in Dec 2026, deadlines 12-15 to 2027-02-14)
+  · 3 paid B2B research studies (Respondent, 9) · 4 clipping pay-per-view (Content Rewards, 7) · 5 tariff affiliate + own commission (7) · 6 ElevenLabs voice library (7).
+- Weak, in the notes: crowdtesting, Prolific, refer-a-friend, Flippa buy (~11-13k EUR capital for 500/month), VG Wort (12.55 EUR/text/year), TikTok Creator Rewards, Adobe Stock AI, Algora bounties.
+- Not checked yet: crypto affiliate programs (MiCA), print on demand, domain flipping, high-CPA SaaS affiliates.
+- Shown to Amir: idea 1 only. Nothing signed up for, bought, built or sent. No downloads kept.
+
+### Ticket updates (round 2, 12-06)
+- New 💶 Income ticket: "Income ideas round 2" · status done · who claude · note "plans/income-ideas-round2-2026-12.md".
+- Proposed 💶 Income ticket: "Expert network profiles" · bucket next · who amir · next_step "Amir: yes/no; if yes Claude drafts the topic lines from the CV, Amir signs up himself (GLG first)".
