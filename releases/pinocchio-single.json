@@ -2,7 +2,7 @@
   "schema_version": 1,
   "slug": "pinocchio-single",
   "created_at": "2026-09-13T21:59:03",
-  "updated_at": "2026-11-23T20:55:21",
+  "updated_at": "2026-12-12T19:11:42",
   "metadata": {
     "title": "Half the Night",
     "artist": "Inch of Shadow",
@@ -30,7 +30,7 @@
     "notes": "2026-10-08: lead switched to Misty Night (title not official yet); Pinocchio is track 2. Slug kept as pinocchio-single. | 2026-11-10: Symphonic draft 3697587 created (all metadata, cover, 2 tracks, ISRCs, date 2026-12-04, worldwide, all partners). Audio upload + Submit by Amir. | 2026-11-10 Amir picked clip starts: Half the Night 2:59 (into the drop), Pinocchio 4:48 (into the drop). Not yet set in the Symphonic draft (it still shows 1:15 / 1:48). Symphonic ticket PAUSED by Amir 11-10. | 2026-11-11 SUBMITTED by Amir: UPC 708208624645, release date moved Dec 4 -> Fri 2026-12-11 (Symphonic end-of-year cut-off: Dec 4 needed submit by Nov 6; Dec 5-29 by Nov 20). Clips set 2:59 / 4:48 (Amir, after listening). Credits on both tracks: Composer, Producer, Synthesizer, Mixing Engineer, Mastering Engineer = Amir Miller. Cover Art AI Use = Some, audio AI = None. Partners: all EXCEPT SoundCloud (Amir: self-uploads stay the only SC copies; a delivered copy would be a separate track; can be added later via release availability edit). Beatport For Starter INCLUDED (reverses 'NO Beatport'; $10/mo separate subscription, label shows 'Symphonic Starter', edits don't reach Beatport).",
     "soundcloud_private": {
       "half_the_night": "https://soundcloud.com/inch-of-shadow/half-the-night",
-      "status": "2026-11-11 RE-UPLOADED CLEAN (Amir: no label, no date before release, for label pitches). Both tracks PRIVATE: cover, genre Dark Disco, tags (no label tag), approved description without the label line, composer + ISRC, downloads on, clips HTN 2:59 / Pinocchio 4:48 (Amir). No record label, no release date, no P-line. Playlist 'Half the Night' PRIVATE, type Playlist (EP type forces a date), same text + cover. Old 11-10 uploads + old EP deleted by Amir; their secret links are dead. Bandcamp links added 2026-11-13: buy link ?campaign=sc-buy + description line 'Bandcamp: ...?campaign=sc-desc' on both tracks + playlist (checked on the pages).",
+      "status": "2026-12-11 14:24 Amplify ACTIVE on both tracks (banner 'Amplify Active. Track is being recommended to new listeners'; Pinocchio fired from mobile, Half the Night from desktop, both work). | 2026-12-11 14:05 PUBLIC (both tracks, Amir's clicks). Restored by Claude 14:06-14:12 on both tracks: tag Indigo Children Records, record label, release date 2026-12-11, P-line 2026 Indigo Children Records, first line 'Half the Night EP · out 11 December 2026 · Indigo Children Records ICR-003', line 'Spotify / all stores: https://hypeddit.com/odz3sy'. Playlist: EP type, date, tag, label, same lines, Public, saved by Amir 14:11 (oEmbed 200). Downloads turned OFF on both tracks 14:17 (Amir: 'Yes, turn off'; before = on since 11-11 for label pitches). No UPC field on SC. | before: 2026-11-11 RE-UPLOADED CLEAN (Amir: no label, no date before release, for label pitches). Both tracks PRIVATE: cover, genre Dark Disco, tags (no label tag), approved description without the label line, composer + ISRC, downloads on, clips HTN 2:59 / Pinocchio 4:48 (Amir). No record label, no release date, no P-line. Playlist 'Half the Night' PRIVATE, type Playlist (EP type forces a date), same text + cover. Old 11-10 uploads + old EP deleted by Amir; their secret links are dead. Bandcamp links added 2026-11-13: buy link ?campaign=sc-buy + description line 'Bandcamp: ...?campaign=sc-desc' on both tracks + playlist (checked on the pages).",
       "pinocchio": "https://soundcloud.com/inch-of-shadow/pinocchio",
       "ep_playlist": "https://soundcloud.com/inch-of-shadow/sets/half-the-night",
       "secret_links": {
@@ -117,17 +117,20 @@
     }
   ],
   "platform_links": {
-    "spotify": "",
-    "apple_music": "",
-    "beatport": "",
+    "spotify": "https://open.spotify.com/album/3nQ67UqQQxy1nIChWgj3KL",
+    "apple_music": "https://music.apple.com/album/half-the-night-single/6834051903",
+    "beatport": "https://www.beatport.com/release/half-the-night/7713759",
     "traxsource": "",
     "bandcamp": "https://inchofshadow.bandcamp.com/album/half-the-night",
-    "soundcloud": "",
+    "soundcloud": "https://soundcloud.com/inch-of-shadow/sets/half-the-night",
     "audius": "",
     "catalog": "",
-    "youtube_music": "",
-    "deezer": "",
-    "tidal": ""
+    "youtube_music": "https://music.youtube.com/playlist?list=OLAK5uy_kShBhtyDxBKFe2rMK5CxbJBMp0iJ4iSJ0",
+    "deezer": "https://www.deezer.com/album/1145414461",
+    "tidal": "https://tidal.com/album/578598301",
+    "smart_link": "https://hypeddit.com/odz3sy",
+    "instagram_reel": "https://www.instagram.com/inch_of_shadow/reel/Dgu2lRug4wJ/",
+    "youtube": "https://www.youtube.com/watch?v=VSlozAR-xcU"
   },
   "platform_tags": {
     "spotify": {
@@ -331,19 +334,19 @@
       "id": "presave_links",
       "label": "Pre-save links live",
       "category": "promotion",
-      "done": false,
-      "done_date": "",
-      "due_date": "2026-11-30",
-      "notes": "CTA = FOLLOW on Spotify + pre-save. Hypeddit via SymphonicMS > Marketing, same as The Deceiver."
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "2026-12-11",
+      "notes": "2026-12-08 Amir: no pre-save. Smart link built in the night Thu 12-10 to Fri 12-11 (~00:00, from the clean Spotify URL), store links completed 09:20. Hypeddit via SymphonicMS > Marketing > Client Offerings > Access Offering (existing account, free). Bandcamp link = ?campaign=smartlink. Tick when the link is live. 12-11 ~01:40: smart link LIVE https://hypeddit.com/odz3sy (Amir clicked Create). Links now: Spotify + Bandcamp (?campaign=smartlink). Genre Indie Dance / Nu Disco. Auto-matched Apple/iTunes/Deezer/SoundCloud were wrong and removed. To add 09:20: Apple Music, Beatport, SoundCloud, YouTube + audio preview. | 12-11 14:13 (Claude, Amir signed in): added Apple Music (music.apple.com/album/half-the-night-single/6834051903), SoundCloud EP (sets/half-the-night), YouTube Music album. Saved, checked on the public page. Still to add: YouTube video after the 18:00 premiere, Beatport when listed. Audio preview not set. | 12-11 15:10: IG bio first link = hypeddit.com/odz3sy (Amir, phone; checked on the web). Bio line 'Listen: Half the Night EP 👇'. Linktree second, still shows the Farewell headline. | 12-11 15:17: smart link title = 'Half the Night EP' (was 'Half the Night'), Amir's yes. | 15:23: + YouTube (watch?v=VSlozAR-xcU). Smart link now has 6: Spotify, Bandcamp, Apple Music, SoundCloud, YouTube Music, YouTube. | 15:46: Linktree updated (top link + headline = Half the Night EP, smart link)."
     },
     {
       "id": "promo_assets",
       "label": "Promo assets prepared",
       "category": "promotion",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-10",
       "due_date": "",
-      "notes": ""
+      "notes": "12-08: SC header live; Spotify header live (owl moon, flipped, verified on open.spotify.com); YouTube banner E loaded but NOT published (channel still shows roses). Tick when YouTube is live. | 12-10 check: YouTube still roses (not published). | 12-10: YouTube banner E LIVE (verified). All 3 banners live."
     },
     {
       "id": "blog_premiere_pitch",
@@ -379,7 +382,7 @@
       "done": false,
       "done_date": "",
       "due_date": "2026-12-21",
-      "notes": "2026-11-10 Amir (Booking chat): DJs get it AFTER release, public link, 38 DJs Mon 12-07 to Mon 12-14, max 5 IG a day. Before release only 11 show/radio hosts on the private SC link (3 days, max 3 IG a day). Drafts: plans/handovers/booking/htn-dj-promo.md; need his approval in the EP chat. Labels stay earliest. | 2026-11-11: release moved to Dec 11, so the DJ wave moves +7 days (12-14..12-21) unless the DJ promo chat sets other days."
+      "notes": "2026-11-10 Amir (Booking chat): DJs get it AFTER release, public link, 38 DJs Mon 12-07 to Mon 12-14, max 5 IG a day. Before release only 11 show/radio hosts on the private SC link (3 days, max 3 IG a day). Drafts: plans/handovers/booking/htn-dj-promo.md; need his approval in the EP chat. Labels stay earliest. | 2026-11-11: release moved to Dec 11, so the DJ wave moves +7 days (12-14..12-21) unless the DJ promo chat sets other days.\n12-11 17:25-17:32: 4 SoundCloud show-host DMs sent by the SoundCloud chat, texts approved by Amir (Dynamic D, DJ Gerhardt, GANGHAUS, Hypnotic Groove). 12-11 ~17:35: 13 Instagram drafts pasted unsent (8 friends, 5 show hosts), Amir sends. Bulk DJ wave not sent yet.\n12-11 evening: Amir sent 12 Instagram DMs (8 friends incl. Pilatus on Spotify link; show hosts Christophe, yeshe gao, Curses, Heinrich). Kat Richmond dropped. 📅 12 Dec: Belaria + Blank Wave producers (Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo). | 12-12: 6 IG DMs sent by Amir (Belaria + Blank Wave producers Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo). | 12-12 SoundCloud: Jouan Reid sent 18:59 by the SoundCloud chat (Amir's yes); Vox Sinistra + Tassilo Vanhöfen sent by Amir; Innershades dropped (SC refused the send). SC part of the DJ wave done (Quadratschulz + Pagliara excluded). Open on SC: 3 replies set aside by Amir (TheTallMan, Curioxas, erhan__music)."
     },
     {
       "id": "platform_links",
@@ -388,7 +391,7 @@
       "done": false,
       "done_date": "",
       "due_date": "2026-12-16",
-      "notes": ""
+      "notes": "12-11 00:5x: Spotify live (album 3nQ67UqQQxy1nIChWgj3KL, shows as Single, P-line Indigo Children Records). Tracks: HTN 20jmbtcnHUTZ5Sbbo1VQZ2, Pinocchio 5ay3cDN20mUKdUw4U4tz28. YouTube: HTN VSlozAR-xcU, Pinocchio N-iMDe2pgbY. | 12-11 ~02:30 checked live: Apple Music DE (6834051903), Deezer, Tidal, YouTube Music. NOT yet listed: Beatport (artist page shows up to The Deceiver). Not checkable by tool: Amazon. Traxsource not seen. SoundCloud + Bandcamp flip at 09:00. | 12-11 14:10: Bandcamp released (page shows Buy), SoundCloud tracks public, Apple Music US live. Beatport + Traxsource still not listed. | 14:11 SoundCloud EP sets/half-the-night public (oEmbed 200). | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15.\n12-12: Beatport listed and added to the smart link (7 links). Traxsource pending (site down 12-12 noon)."
     },
     {
       "id": "spotify_check",
@@ -424,7 +427,7 @@
       "done": false,
       "done_date": "",
       "due_date": "2026-12-25",
-      "notes": ""
+      "notes": "12-11 ~01:15: Artist Pick set to Half the Night, message \"New EP: Half the Night and Pinocchio\", background image off. Was: The Deceiver, \"The Deceiver. OUT NOW\", Deceiver background, expiry 2027-01-07. S4A message limit = 38 chars."
     },
     {
       "id": "stats_review",
@@ -448,10 +451,10 @@
       "id": "fmt_canvas",
       "label": "Spotify Canvas, vertical 3-8s loop",
       "category": "formats",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-10",
       "due_date": "",
-      "notes": ""
+      "notes": "12-11: BOTH tracks (Half the Night + Pinocchio) = cleaned owl Canvas videos/htn-ep/renders/canvas-half-the-night-clean_spotify.mp4 (Amir pick), verified playing in S4A Manage Canvas preview. Old no-owl Canvas removed from track 1."
     },
     {
       "id": "fmt_process_reel",
@@ -466,10 +469,10 @@
       "id": "fmt_release_reel_hooks",
       "label": "Release reel with 2-3 tested hooks",
       "category": "formats",
-      "done": false,
+      "done": true,
       "done_date": "",
       "due_date": "",
-      "notes": ""
+      "notes": "12-11: 7 hooks tested as trial reels. Skip rate: C 72.4, A2 85.4, B1 85.5, D 86.0, E 90.9, G 94.7, F 100. Amir picked C (Pinocchio acid hook, Half the Night title card) for the grid at 15:00. Tick when posted. | POSTED 2026-12-11 14:54 (Amir, Share to everyone on trial C): https://www.instagram.com/inch_of_shadow/reel/Dgu2lRug4wJ/ . Checked 14:56 on the web: first in the Reels grid, 123 views at share, cover = last frame. Caption approved + line 'Mixed and mastered at @ambertone.studios, Berlin.', location Berlin, audio 'Pinocchio - Inch of Shadow'."
     },
     {
       "id": "fmt_shorts",
@@ -484,64 +487,64 @@
       "id": "fmt_story_set",
       "label": "Release-day story set (3 frames + link)",
       "category": "formats",
-      "done": false,
+      "done": true,
       "done_date": "",
       "due_date": "",
-      "notes": ""
+      "notes": "12-11: OUT NOW story = OWL version (Amir's pick, Videos chat), after reel C at 15:00, Hypeddit link sticker, OUT NOW highlight. Plus app story shares from Spotify + SoundCloud. Tick when posted. | POSTED 12-11 about 15:15 (Amir): owl OUT NOW story, link sticker 'Listen' -> hypeddit.com/odz3sy, added to the OUT NOW highlight. Web check 15:19: OUT NOW highlight is first in the row with the owl-on-moon cover (The Deceiver cover gone). The story itself was not opened from the web. | 12-12: day-2 story = release reel shared to story (own Pinocchio audio, no IG Music). Plan: Half the Night story with IG Music sticker + Hypeddit link if the track is in the library."
     },
     {
       "id": "yt_render",
       "label": "YouTube: main video rendered in 4K",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-08",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-08: both tracks, 3840x2160, store cover, audio bit-identical to the masters (24-bit PCM). youtube/renders/12 + 13 (.mov for upload, .mkv kept) + 1080p .mov fallback for the Premiere limit."
     },
     {
       "id": "yt_uploaded",
       "label": "YouTube: file dragged into Studio (Amir)",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-11",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-11: Amir uploaded both 4K files as private. Half the Night VSlozAR-xcU, Pinocchio N-iMDe2pgbY."
     },
     {
       "id": "yt_metadata",
       "label": "YouTube: title, description, tags, playlists applied",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-11",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-11: yt_apply on 12+13: title, D2 (Listen line dropped, no smart link yet; Amir 12-10), 12 tags, made-for-kids false, playlist Half the Night EP (PLSL6vmqAtYvk, public) + Full Catalog. 12-11: 'Written and produced by Inch of Shadow.' removed on Amir's word; credit line now 'Mixed and mastered by Inch of Shadow at Ambertone Studios, Berlin.'"
     },
     {
       "id": "yt_thumbnail",
       "label": "YouTube: plain cover thumbnail uploaded",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-11",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-11: plain cover frames set on both."
     },
     {
       "id": "yt_premiere",
       "label": "YouTube: scheduled + Set as Premiere (Amir)",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-11",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-11 00:2x: set by Claude in Chrome (Amir's ask). 4K file accepted as Premiere. Half the Night 18:00 Berlin, Pinocchio 18:15 (15-min slots only). API readback: public watch pages, scheduledStartTime 18:00 / 18:15. | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15."
     },
     {
       "id": "yt_end_screen",
       "label": "YouTube: end screen imported (Amir)",
       "category": "youtube",
-      "done": false,
-      "done_date": "",
+      "done": true,
+      "done_date": "2026-12-11",
       "due_date": "",
-      "notes": ""
+      "notes": "2026-12-11 ~00:25: imported from The Cure on both (Subscribe + Best for viewer, last 20 s), by Claude in Chrome on Amir's ask; reopened HTN to confirm."
     },
     {
       "id": "yt_channel_day",
@@ -568,7 +571,7 @@
       "done": true,
       "done_date": "2026-11-13",
       "due_date": "",
-      "notes": ""
+      "notes": " | 12-11 15:40: YouTube descriptions of both videos now carry 'Listen: https://hypeddit.com/odz3sy' above the Bandcamp line (yt_apply --apply 12 13, Amir's yes; checked on the live pages). | 12-11 ~15:47: release-day follower message SENT by Amir (approved 8 Dec text, 56 followers)."
     }
   ],
   "timeline": [
@@ -640,7 +643,7 @@
       "weeks_before": 1,
       "date": "2026-11-30",
       "category": "promotion",
-      "done": false
+      "done": true
     },
     {
       "id": "early_links",
@@ -680,7 +683,8 @@
       "weeks_before": 0,
       "date": "2026-12-14",
       "category": "post_release",
-      "done": false
+      "done": false,
+      "notes": "12-11 17:25-17:32: 4 SoundCloud show-host DMs sent by the SoundCloud chat, texts approved by Amir (Dynamic D, DJ Gerhardt, GANGHAUS, Hypnotic Groove). 12-11 ~17:35: 13 Instagram drafts pasted unsent (8 friends, 5 show hosts), Amir sends. Bulk DJ wave not sent yet.\n12-11 evening: Amir sent 12 Instagram DMs (8 friends incl. Pilatus on Spotify link; show hosts Christophe, yeshe gao, Curses, Heinrich). Kat Richmond dropped. 📅 12 Dec: Belaria + Blank Wave producers (Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo). | 12-12 SoundCloud: Jouan Reid sent 18:59 by the SoundCloud chat (Amir's yes); Vox Sinistra + Tassilo Vanhöfen sent by Amir; Innershades dropped (SC refused the send). SC part of the DJ wave done (Quadratschulz + Pagliara excluded). Open on SC: 3 replies set aside by Amir (TheTallMan, Curioxas, erhan__music)."
     },
     {
       "id": "spotify_check",
@@ -700,7 +704,8 @@
       "weeks_before": 0,
       "date": "2026-12-16",
       "category": "post_release",
-      "done": false
+      "done": false,
+      "notes": " | 14:11 SoundCloud EP sets/half-the-night public (oEmbed 200). | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15.\n12-12: Beatport listed and added to the smart link (7 links). Traxsource pending (site down 12-12 noon)."
     },
     {
       "id": "dj_followup",

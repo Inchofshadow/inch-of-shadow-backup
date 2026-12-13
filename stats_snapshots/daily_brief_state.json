@@ -1,47 +1,58 @@
 {
   "reds": {
-    "2026-11-28": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2030KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-29": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2057KB > 1500KB · schedule the archival job"
-    ],
-    "2026-11-30": [
-      "IG session scored 6/10 · docs/reports/loop-close-ig-2026-11-30.md",
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2069KB > 1500KB · schedule the archival job"
-    ],
-    "2026-12-01": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2092KB > 1500KB · schedule the archival job"
-    ],
-    "2026-12-02": [
-      "IG session halted (popup or safety stop) · docs/reports/loop-close-ig-2026-12-02.md",
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2105KB > 1500KB · schedule the archival job"
-    ],
-    "2026-12-03": [
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2126KB > 1500KB · schedule the archival job"
-    ],
-    "2026-12-04": [
-      "IG session scored 7/10 · docs/reports/loop-close-ig-2026-12-04.md",
-      "SC challenge · scene_intelligence/sc_session_report_20261204.md",
-      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
-      "engagement_log.json at 2150KB > 1500KB · schedule the archival job"
-    ],
     "2026-12-05": [
       "SC challenge · scene_intelligence/sc_session_report_20261205.md",
       "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
       "engagement_log.json at 2179KB > 1500KB · schedule the archival job"
+    ],
+    "2026-12-06": [
+      "SC: no session logged · scene_intelligence/sc_session_report_20261206.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2206KB > 1500KB · schedule the archival job"
+    ],
+    "2026-12-07": [
+      "IG session day, nothing logged · check the 15:00 session",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2219KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-06: 1 failed, 1719 passed in 39.26s) · python3 -m pytest -q tests/ -p no:cacheprovider"
+    ],
+    "2026-12-08": [
+      "IG session has no score · docs/reports/loop-close-ig-2026-12-08.md",
+      "SC challenge · scene_intelligence/sc_session_report_20261208.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2241KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-07: 1 failed, 1723 passed in 36.07s) · python3 -m pytest -q tests/ -p no:cacheprovider"
+    ],
+    "2026-12-09": [
+      "IG session day, nothing logged · check the 15:00 session",
+      "SC challenge · scene_intelligence/sc_session_report_20261209.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2266KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-08: 1 failed, 1735 passed in 35.58s) · python3 -m pytest -q tests/ -p no:cacheprovider"
+    ],
+    "2026-12-10": [
+      "IG session has no score · docs/reports/loop-close-ig-2026-12-10.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2290KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-09: 1 failed, 1735 passed in 39.30s) · python3 -m pytest -q tests/ -p no:cacheprovider"
+    ],
+    "2026-12-11": [
+      "SC challenge · scene_intelligence/sc_session_report_20261211.md",
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2328KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-10: 1 failed, 1735 passed in 43.69s) · python3 -m pytest -q tests/ -p no:cacheprovider"
+    ],
+    "2026-12-12": [
+      "🎬 Socials 2 · YouTube login renewal · Login expired ~2026-10-28",
+      "engagement_log.json at 2369KB > 1500KB · schedule the archival job",
+      "Test suite red 2 nights (12-11: 1 failed, 1735 passed in 39.82s) · python3 -m pytest -q tests/ -p no:cacheprovider"
     ]
   },
   "proposed": {
     "🎬 Socials # · YouTube login renewal · Login expired ~#-#-#": "2026-11-06",
     "engagement_log.json at #KB > #KB · schedule the archival job": "2026-11-06",
-    "SC challenge · scene_intelligence/sc_session_report_#.md": "2026-12-05"
+    "SC challenge · scene_intelligence/sc_session_report_#.md": "2026-12-05",
+    "Test suite red # nights (#-#: # failed, # passed in #.#s) · python# -m pytest -q tests/ -p no:cacheprovider": "2026-12-08"
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

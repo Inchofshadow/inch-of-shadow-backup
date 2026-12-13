@@ -10,8 +10,10 @@ vendor, [OUR DATA] our own logs, [JUDGEMENT] reasoning, not evidence. Where a fa
 the nine source files it says "not in our research". Nothing here was researched fresh.
 
 Public status (`docs/brand/positioning.md`, PUBLIC STATUS): the songs are not public. No song name,
-no lyric and no release date appears in this guide or in any public copy before Amir calls the
-switch. The first single's date is open.
+no lyric and no release date appears in this guide, or in any public copy before the 8 dated weeks
+of the first song. The switch is release day of the first song (Amir, 2026-12-08). What goes public
+inside the 8 weeks (teaser, pre-save) follows his call 15 in the six-month plan. The first single's
+date is open.
 
 ---
 
@@ -186,8 +188,10 @@ on Spotify and the email list [platform plan, short answer].
 
 ## 7. Press, radio, curators per single
 
-The songs ladder from `research-pitch-2026-11-05.md` section 5 and change 5. Pitches cannot go out
-before the positioning switch (`positioning.md` PUBLIC STATUS), so the switch date sets the press clock.
+The songs ladder from `research-pitch-2026-11-05.md` section 5 and change 5. The switch is release
+day of the first song (Amir, 2026-12-08; `positioning.md` PUBLIC STATUS). Pitches are private and go
+out before it, inside the 8 dated weeks, each text approved by Amir first. The release date sets the
+press clock.
 
 | Route | When | Cost | Tag |
 |---|---|---|---|

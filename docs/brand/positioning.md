@@ -14,8 +14,9 @@ INTERNAL is ever published.
 ## PUBLIC STATUS (read before pulling anything)
 
 As of 2026-09-20 the songs are NOT public. Everything released is the electronic lane,
-and `proof.md` says: do not announce the songs era in copy. The bio and pitch language
-switch comes about 2 months before the first song (career strategy, section 0, point 6).
+and `proof.md` says: do not announce the songs era in copy. The switch is release day of
+the first song: that day the bios and the public profile change (Amir, 2026-12-08; until
+then the plan was about 2 months before the first song, career strategy, section 0, point 6).
 
 - Until that switch: public copy (bios, captions, YouTube and SoundCloud descriptions,
   electronic-lane pitches) uses the applied bios in `artist_profile.json` and the facts
@@ -23,7 +24,12 @@ switch comes about 2 months before the first song (career strategy, section 0, p
   are safe to use in public.
 - This file is already the source for briefs, visual work, the control panel, and any
   songs-era copy being prepared ahead of time.
-- When Amir calls the switch, delete this block and note the date at the bottom.
+- Private pitches for the first song (press, curators, the Spotify pitch) may use this file
+  before the switch, inside the 8 dated weeks before release. Each text is approved by Amir
+  first. The teaser and the pre-save in those weeks follow his call 15 in the six-month plan
+  (`plans/strategy/six-months-2026-12.md`, open on 2026-12-08).
+- On release day of the first song, with Amir's yes, delete this block and note the date at
+  the bottom.
 
 ---
 

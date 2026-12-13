@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inch of Shadow Tickets</title>
+<meta name="claude:search" content="The open work tickets of Inch of Shadow on one page, grouped by area or by owner. Filter by area, bucket and owner, then tap a ticket to read why it exists, the next step, what done means and its newest notes. A read-only ticket board, task list and work queue in an ivory ledger look.">
+<!-- Built by tools/tickets_page.py from plans/tickets.json and plans/control-panel/tickets.json.
+     Edit this template, never the built index.html. The page is a view: nothing is edited on it. -->
+<style>
+/*__FONTS__*/
+:root {
+    /* The Release Manager's ledger look (Moonrise): ivory ground, hairlines, midnight ink, one room per area.
+       Layout: summary first, then one column of rooms; every ticket is a row that opens in place. */
+    color-scheme: light;
+    --ground: #F2EEE6;
+    --room: #FCFAF6;
+    --card: #F5F2F8;
+    --line: #D3CCDD;
+    --ink: #1A1622;
+    --dim: #4D4660;
+    --accent: #3B3160;
+    --accent-wash: rgba(74, 63, 120, 0.10);
+    --on-accent: #FCFAF6;
+    --overdue: #8E2A30;
+    --warning: #735712;
+    --mood-release: #7A5A1E;
+    --mood-socials: #54477A;
+    --mood-booking: #6E4F2E;
+    --mood-income: #3F6446;
+    --mood-studio: #8A4652;
+    --mood-system: #4A4540;
+    --font-heading: 'Marcellus', Georgia, serif;
+    --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --text-xs: 13px;
+    --text-sm: 14px;
+    --radius: 6px;
+    --radius-xl: 16px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 var(--font-main); }
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.page { max-width: 860px; margin: 0 auto; padding: 22px 16px 60px; display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+h1 { font: 400 28px/1.15 var(--font-heading); margin: 0; text-wrap: balance; word-spacing: .12em; }
+.sub { margin: 6px 0 0; font-size: var(--text-sm); color: var(--dim); max-width: 65ch; }
+.stamp { margin: 8px 0 0; font-size: var(--text-xs); color: var(--dim); }
+.stamp strong { color: var(--ink); font-weight: 600; }
+.stale { margin: 8px 0 0; padding: 8px 12px; border: 1px solid var(--overdue); border-radius: var(--radius); color: var(--overdue); font-size: var(--text-sm); background: var(--room); }
+
+.label { font-size: var(--text-xs); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+
+/* Counts: one line, the detail is in the table below */
+.sumline { margin: 10px 0 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 2px 14px; font-variant-numeric: tabular-nums; }
+.sumline b { font: 400 20px/1.2 var(--font-heading); }
+.sumline .accent b { color: var(--accent); }
+
+/* Area by bucket */
+.matrix { background: var(--room); border: 1px solid var(--line); border-radius: var(--radius-xl); padding: 6px 4px 8px; }
+.matrix table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; table-layout: fixed; }
+.matrix th, .matrix td { padding: 5px 2px; text-align: center; font-size: var(--text-sm); border-top: 1px solid var(--line); }
+.matrix thead th { border-top: none; font-weight: 500; color: var(--dim); font-size: var(--text-xs); }
+.matrix th:first-child, .matrix td:first-child { text-align: left; width: 38%; padding-left: 10px; }
+.matrix td.zero { color: var(--line); }
+.matrix td.sum, .matrix th.sum { font-weight: 600; }
+.matrix td.amir { color: var(--accent); font-weight: 600; }
+.matrix tfoot td { font-weight: 600; }
+.matrix .areabtn { background: none; border: none; padding: 2px 0; cursor: pointer; text-align: left; font-family: var(--font-heading); font-size: 16px; color: var(--room-ink, var(--ink)); white-space: nowrap; }
+.matrix tr.on td { background: var(--accent-wash); }
+.legend { margin: 8px 10px 2px; font-size: var(--text-xs); color: var(--dim); }
+
+/* View switch and filters: the board's chips */
+.bar { display: grid; gap: 10px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; min-width: 0; }
+.chips .label { min-width: 52px; flex: none; }
+.chips.oneline { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+.chips.oneline::-webkit-scrollbar { display: none; }
+.chips.oneline .chip { flex: none; }
+.chip { border: 1px solid var(--line); background: var(--room); color: var(--dim); font-size: var(--text-xs); padding: 6px 11px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.chip.on { border-color: var(--accent); color: var(--accent); background: var(--accent-wash); font-weight: 600; }
+.views .chip { font-size: var(--text-sm); padding: 7px 14px; text-decoration: none; }
+.views .chip.on { background: var(--accent); color: var(--on-accent); }
+.showing { font-size: var(--text-xs); color: var(--dim); display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.linkbtn { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: var(--text-xs); }
+
+/* Rooms and rows */
+.tower { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+.room { background: var(--room); border: 1px solid color-mix(in srgb, var(--room-ink, var(--dim)) 28%, var(--line)); border-radius: var(--radius-xl); overflow: hidden; }
+.room-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 14px 14px 10px; flex-wrap: wrap; }
+.room-name { font: 400 22px/1.15 var(--font-heading); color: var(--room-ink, var(--ink)); margin: 0; word-spacing: .2em; }
+.room-count { font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--room-ink, var(--dim)) 60%, var(--dim)); white-space: nowrap; }
+.room-note { padding: 0 14px 8px; font-size: var(--text-xs); color: var(--dim); margin-top: -6px; }
+.group { padding: 0 10px 8px; display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); }
+.group:last-child { padding-bottom: 12px; }
+.group-head { width: 100%; background: none; border: none; border-top: 1px solid color-mix(in srgb, var(--room-ink, var(--dim)) 16%, var(--room)); padding: 9px 4px 3px; display: flex; gap: 8px; align-items: baseline; cursor: pointer; text-align: left; }
+.group-head .n { font-size: var(--text-sm); color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.group-head .hint { font-size: var(--text-xs); color: var(--dim); }
+.group-head .chev { margin-left: auto; color: var(--dim); font-size: var(--text-sm); }
+.group-head[aria-expanded="true"] .chev { transform: rotate(90deg); }
+
+.tcard { width: 100%; background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--line); border-radius: var(--radius); padding: 9px 10px; display: grid; gap: 3px; cursor: pointer; text-align: left; grid-template-columns: minmax(0, 1fr); }
+.tcard.b-now { border-left-color: var(--accent); }
+.tcard.b-next { border-left-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.tcard.b-parked { border-left-style: dashed; }
+.tcard[aria-expanded="true"] { border-color: var(--accent); border-bottom-left-radius: 0; border-bottom-right-radius: 0; background: var(--room); }
+.tcard .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tcard .tid { font-size: var(--text-xs); letter-spacing: .03em; color: var(--dim); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; min-width: 0; }
+.who { border-radius: 99px; padding: 0 8px; font-weight: 500; color: var(--room-ink, var(--dim)); background: color-mix(in srgb, var(--room-ink, var(--dim)) 14%, var(--room)); white-space: nowrap; }
+.who.w-amir { color: var(--on-accent); background: var(--room-ink, var(--accent)); }
+.tcard .ttitle { font-size: 15px; font-weight: 500; line-height: 1.3; color: var(--room-ink, var(--ink)); overflow-wrap: anywhere; }
+.tcard .dep { font-size: var(--text-xs); color: var(--dim); display: flex; gap: 4px 12px; flex-wrap: wrap; }
+.tcard .more { font-size: var(--text-xs); color: var(--accent); }
+.tcard[aria-expanded="true"] .more { display: none; }
+.dep .over { color: var(--overdue); font-weight: 600; }
+.pill { font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; white-space: nowrap; flex: none; }
+.pill.st-proposed { background: var(--accent-wash); color: var(--accent); }
+.pill.st-approved, .pill.st-in-progress { background: var(--accent); color: var(--on-accent); }
+.pill.st-blocked { background: var(--overdue); color: var(--on-accent); }
+.pill.st-waiting { background: var(--card); color: var(--dim); border: 1px solid var(--line); }
+
+.tdetail { background: var(--room); border: 1px solid var(--accent); border-top: none; border-radius: 0 0 var(--radius) var(--radius); padding: 12px 12px 14px; display: grid; gap: 10px; margin-top: -6px; grid-template-columns: minmax(0, 1fr); }
+.tdetail h3 { font: 400 17px/1.3 var(--font-heading); margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.field { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; font-size: var(--text-sm); }
+.field .k { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); padding-top: 2px; }
+.field .v { color: var(--ink); overflow-wrap: anywhere; max-width: 65ch; }
+.field .v ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.field .v .quiet { color: var(--dim); font-size: var(--text-xs); }
+.empty { border: 1px dashed var(--line); border-radius: var(--radius); padding: 14px; font-size: var(--text-sm); color: var(--dim); text-align: center; }
+
+.room-release { --room-ink: var(--mood-release); }
+.room-socials { --room-ink: var(--mood-socials); }
+.room-booking { --room-ink: var(--mood-booking); }
+.room-income  { --room-ink: var(--mood-income); }
+.room-studio  { --room-ink: var(--mood-studio); }
+.room-system  { --room-ink: var(--mood-system); }
+
+.foot { font-size: var(--text-xs); color: var(--dim); max-width: 65ch; }
+
+@media (max-width: 520px) {
+    h1 { font-size: 24px; }
+    .matrix .areabtn { font-size: 15px; }
+    .field { grid-template-columns: 72px minmax(0, 1fr); gap: 8px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div class="page">
+    <header>
+        <h1>Inch of Shadow Tickets</h1>
+        <p class="sumline" id="sumline"></p>
+        <p class="stamp" id="stamp"></p>
+        <p class="stale" id="stale" hidden></p>
+    </header>
+
+    <section class="matrix" aria-label="Open tickets per area and bucket">
+        <table id="matrix"></table>
+        <p class="legend">🔥 now · ⏭️ next · 🔁 routine · 🅿️ parked · 🙋 on Amir. Tap an area to see only that area.</p>
+    </section>
+
+    <section class="bar" aria-label="View and filters">
+        <div class="chips views" id="views">
+            <a class="chip" href="#areas" data-view="areas">By area</a>
+            <a class="chip" href="#owners" data-view="owners">Who takes care</a>
+        </div>
+        <div class="chips oneline" id="f-bucket"><span class="label">Bucket</span></div>
+        <div class="chips oneline" id="f-who"><span class="label">Who</span></div>
+        <div class="showing"><span id="showing"></span><button class="linkbtn" id="clear" hidden>Clear filters</button><button class="linkbtn" id="openall">Open all groups</button></div>
+    </section>
+
+    <main class="tower" id="list"></main>
+
+    <p class="foot" id="foot"></p>
+</div>
+
+<script id="ticket-data" type="application/json">__DATA__</script>
+<script>
+(function () {
+    'use strict';
+    var D = JSON.parse(document.getElementById('ticket-data').textContent);
+    var T = D.tickets;
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    var BUCKETS = [['now', '🔥', 'now'], ['next', '⏭️', 'next'], ['routine', '🔁', 'routine'], ['parked', '🅿️', 'parked']];
+    var WHO = [['amir', '🙋', 'Amir', 'Amir decides'], ['claude', '🎃', 'Claude', 'Claude goes'], ['auto', '🤖', 'auto', 'Runs by itself']];
+    var AREA = {};
+    D.areas.forEach(function (a) { AREA[a.key] = a; });
+
+    function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text !== undefined && text !== null) e.textContent = text;
+        return e;
+    }
+    function pick(list, key) { for (var i = 0; i < list.length; i++) if (list[i][0] === key) return list[i]; return null; }
+    function todayIso() {
+        var d = new Date();
+        return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    }
+    function dayMonth(iso) { return parseInt(iso.slice(8, 10), 10) + ' ' + MONTHS[parseInt(iso.slice(5, 7), 10) - 1]; }
+    var TODAY = todayIso();
+
+    /* ---------- state ---------- */
+    var state = { view: 'areas', area: '', bucket: '', who: '' };
+    var KEY = 'ios-tickets-filters';
+    try {
+        var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+        ['area', 'bucket', 'who'].forEach(function (k) { if (typeof saved[k] === 'string') state[k] = saved[k]; });
+    } catch (e) { /* storage is a convenience only */ }
+    if (state.area && !AREA[state.area]) state.area = '';
+    function save() {
+        try { localStorage.setItem(KEY, JSON.stringify({ area: state.area, bucket: state.bucket, who: state.who })); } catch (e) { /* ignore */ }
+    }
+    var open = {};
+
+    function matches(t) {
+        return (!state.area || t.area === state.area) && (!state.bucket || t.bucket === state.bucket) && (!state.who || t.who === state.who);
+    }
+
+    /* ---------- header ---------- */
+    (function stamp() {
+        var s = document.getElementById('stamp');
+        var b = new Date(D.built_at);
+        s.appendChild(document.createTextNode('Data from '));
+        var when = isNaN(b) ? D.built_at : DAYS[b.getDay()] + ' ' + b.getDate() + ' ' + MONTHS[b.getMonth()] + ' ' + b.getFullYear() + ', ' + ('0' + b.getHours()).slice(-2) + ':' + ('0' + b.getMinutes()).slice(-2);
+        s.appendChild(el('strong', '', when));
+        s.appendChild(document.createTextNode('. Board file dated ' + (D.board_updated || 'unknown') + (D.cp_updated ? ', Control Panel board ' + D.cp_updated : '') + '.'));
+        if (!isNaN(b)) {
+            var age = Math.floor((Date.now() - b.getTime()) / 86400000);
+            if (age >= 3) {
+                var st = document.getElementById('stale');
+                st.textContent = '⚠️ This copy is ' + age + ' days old. Ask the ⚙️ System chat to republish the tickets page.';
+                st.hidden = false;
+            }
+        }
+        document.getElementById('foot').textContent = 'Every open ticket of both boards. This page is a view: the boards live in the project files and nothing is edited here. Email addresses, phone numbers and keys are cut from this page on purpose. Each ticket shows its ' + D.notes_kept + ' newest notes. The full history stays in the board files.';
+    })();
+
+    function kpis() {
+        var box = document.getElementById('sumline');
+        box.textContent = '';
+        function bit(cls, n, text) {
+            var sp = el('span', cls);
+            sp.appendChild(el('b', '', n));
+            sp.appendChild(document.createTextNode(' ' + text));
+            box.appendChild(sp);
+        }
+        var now = T.filter(function (t) { return t.bucket === 'now'; }).length;
+        var amir = T.filter(function (t) { return t.who === 'amir'; }).length;
+        var upcoming = T.filter(function (t) { return t.due && t.due >= TODAY; }).sort(function (a, b) { return a.due < b.due ? -1 : 1; })[0];
+        bit('', String(T.length), 'open');
+        bit('accent', String(now), '🔥 now');
+        bit('accent', String(amir), '🙋 on Amir');
+        if (upcoming) bit('', '📅 ' + dayMonth(upcoming.due), upcoming.shown);
+    }
+
+    function matrix() {
+        var tb = document.getElementById('matrix');
+        tb.textContent = '';
+        var thead = el('thead'), hr = el('tr');
+        hr.appendChild(el('th', '', 'Area'));
+        BUCKETS.forEach(function (b) { var th = el('th', '', b[1]); th.title = b[2]; th.setAttribute('aria-label', b[2]); hr.appendChild(th); });
+        hr.appendChild(el('th', 'sum', 'Open'));
+        var ta = el('th', '', '🙋'); ta.setAttribute('aria-label', 'on Amir'); hr.appendChild(ta);
+        thead.appendChild(hr); tb.appendChild(thead);
+        var body = el('tbody');
+        var totals = [0, 0, 0, 0, 0, 0];
+        D.areas.forEach(function (a) {
+            var mine = T.filter(function (t) { return t.area === a.key; });
+            var tr = el('tr', 'room-' + a.key.toLowerCase() + (state.area === a.key ? ' on' : ''));
+            var td = el('td');
+            var btn = el('button', 'areabtn', a.name);
+            btn.type = 'button';
+            btn.setAttribute('aria-pressed', state.area === a.key ? 'true' : 'false');
+            btn.addEventListener('click', function () { state.area = state.area === a.key ? '' : a.key; apply(); });
+            td.appendChild(btn); tr.appendChild(td);
+            BUCKETS.forEach(function (b, i) {
+                var n = mine.filter(function (t) { return t.bucket === b[0]; }).length;
+                totals[i] += n;
+                tr.appendChild(el('td', n ? '' : 'zero', String(n)));
+            });
+            totals[4] += mine.length;
+            tr.appendChild(el('td', 'sum', String(mine.length)));
+            var na = mine.filter(function (t) { return t.who === 'amir'; }).length;
+            totals[5] += na;
+            tr.appendChild(el('td', na ? 'amir' : 'zero', String(na)));
+            body.appendChild(tr);
+        });
+        tb.appendChild(body);
+        var foot = el('tfoot'), fr = el('tr');
+        fr.appendChild(el('td', '', 'All areas'));
+        totals.forEach(function (n, i) { fr.appendChild(el('td', i === 5 ? 'amir' : '', String(n))); });
+        foot.appendChild(fr); tb.appendChild(foot);
+    }
+
+    /* ---------- filters ---------- */
+    function chipRow(id, key, options) {
+        var box = document.getElementById(id);
+        while (box.children.length > 1) box.removeChild(box.lastChild);
+        options.forEach(function (o) {
+            var b = el('button', 'chip' + (state[key] === o[0] ? ' on' : ''), o[1]);
+            b.type = 'button';
+            b.setAttribute('aria-pressed', state[key] === o[0] ? 'true' : 'false');
+            b.addEventListener('click', function () { state[key] = o[0]; apply(); });
+            box.appendChild(b);
+        });
+    }
+    function filters() {
+        chipRow('f-bucket', 'bucket', [['', 'All']].concat(BUCKETS.map(function (b) { return [b[0], b[1] + ' ' + b[2]]; })));
+        chipRow('f-who', 'who', [['', 'All']].concat(WHO.map(function (w) { return [w[0], w[1] + ' ' + w[2]]; })));
+        document.querySelectorAll('#views .chip').forEach(function (c) {
+            c.classList.toggle('on', c.dataset.view === state.view);
+            if (c.dataset.view === state.view) c.setAttribute('aria-current', 'page'); else c.removeAttribute('aria-current');
+        });
+    }
+
+    /* ---------- rows ---------- */
+    function dateBit(t) {
+        if (!t.due) return null;
+        if (t.due.slice(0, 10) < TODAY) return el('span', 'over', '⚠️ overdue since ' + dayMonth(t.due));
+        return el('span', '', '📅 ' + dayMonth(t.due));
+    }
+    function field(k, v) {
+        var f = el('div', 'field');
+        f.appendChild(el('div', 'k', k));
+        var val = el('div', 'v');
+        if (typeof v === 'string') val.textContent = v; else val.appendChild(v);
+        f.appendChild(val);
+        return f;
+    }
+    function detail(t) {
+        var d = el('div', 'tdetail');
+        d.id = 'd-' + t.id;
+        d.appendChild(el('h3', '', t.title));
+        if (t.why) d.appendChild(field('Why', t.why));
+        if (t.helps) d.appendChild(field('How it helps', t.helps));
+        if (t.next) d.appendChild(field('Next step', t.next));
+        if (t.done) d.appendChild(field('Done means', t.done));
+        if (t.waits) d.appendChild(field('Waits on', t.waits));
+        if (t.due) d.appendChild(field('Due', t.due));
+        var w = pick(WHO, t.who);
+        d.appendChild(field('Who', (w ? w[1] + ' ' + w[3] : t.who) + (t.chrome ? ' · 🌐 work in his Chrome' : '')));
+        var chat = el('div');
+        var a = AREA[t.area];
+        chat.appendChild(el('div', '', (a ? a.name.split(' ')[0] + ' ' : '') + t.chat + ' (the area’s parent chat)'));
+        var rp = t.report;
+        if (rp && rp.chat && rp.chat.toLowerCase() !== 'parent') chat.appendChild(el('div', '', 'Held by the side chat: ' + rp.chat));
+        t.handovers.forEach(function (h) { chat.appendChild(el('div', 'quiet', 'Named in the handover: ' + h.title + ' (' + h.file + ')')); });
+        d.appendChild(field('Chat', chat));
+        if (rp) {
+            var said = el('div');
+            if (rp.older) said.appendChild(el('div', 'quiet', 'This report is older than the board\u2019s last update (' + t.updated + '), so the board may already include it.'));
+            said.appendChild(el('div', '', rp.still_right ? 'The board is still right.' : 'Changed since the board: ' + (rp.change || 'no detail given')));
+            if (rp.still_right && rp.change) said.appendChild(el('div', '', rp.change));
+            said.appendChild(el('div', 'quiet', 'Reported by the chat' + (rp.at ? ' on ' + rp.at : '') + '. The board changes when the ⚙️ System chat merges it.'));
+            d.appendChild(field('Chat says', said));
+        }
+        if (t.notes.length) {
+            var box = el('div'), ul = el('ul');
+            t.notes.forEach(function (n) { ul.appendChild(el('li', '', n)); });
+            box.appendChild(ul);
+            if (t.older_notes) box.appendChild(el('div', 'quiet', '+ ' + t.older_notes + ' older ' + (t.older_notes === 1 ? 'note' : 'notes') + ' in the board file'));
+            d.appendChild(field('Notes', box));
+        }
+        var meta = 'Updated ' + (t.updated || 'unknown') + (t.board === 'control-panel' ? ' · Control Panel board' : '');
+        d.appendChild(field('Board', meta));
+        return d;
+    }
+    function row(t, showBucket) {
+        var wrap = el('div', 'room-' + t.area.toLowerCase());
+        var b = el('button', 'tcard b-' + t.bucket);
+        b.type = 'button';
+        var isOpen = !!open[t.id];
+        b.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        b.setAttribute('aria-controls', 'd-' + t.id);
+        var r = el('span', 'row');
+        var tid = el('span', 'tid');
+        tid.appendChild(el('span', '', t.shown));
+        var w = pick(WHO, t.who);
+        tid.appendChild(el('span', 'who w-' + t.who, w ? w[1] + ' ' + w[2] : t.who));
+        r.appendChild(tid);
+        r.appendChild(el('span', 'pill st-' + t.status, t.status));
+        b.appendChild(r);
+        b.appendChild(el('span', 'ttitle', t.label || t.title));
+        var dep = el('span', 'dep');
+        var bk = pick(BUCKETS, t.bucket);
+        if (showBucket && bk) dep.appendChild(el('span', '', bk[1] + ' ' + bk[2]));
+        var db = dateBit(t); if (db) dep.appendChild(db);
+        if (t.chrome) dep.appendChild(el('span', '', '🌐 Chrome'));
+        if (t.board === 'control-panel') dep.appendChild(el('span', '', 'Control Panel board'));
+        if (t.report && t.report.chat && t.report.chat.toLowerCase() !== 'parent') dep.appendChild(el('span', '', '💬 ' + t.report.chat));
+        if (t.report && !t.report.still_right && !t.report.older) dep.appendChild(el('span', 'over', 'chat reports a change'));
+        dep.appendChild(el('span', 'more', 'more info ›'));
+        b.appendChild(dep);
+        wrap.appendChild(b);
+        var det = null;
+        if (isOpen) { det = detail(t); wrap.appendChild(det); }
+        b.addEventListener('click', function () {
+            if (open[t.id]) { delete open[t.id]; if (det) { wrap.removeChild(det); det = null; } b.setAttribute('aria-expanded', 'false'); }
+            else { open[t.id] = true; det = detail(t); wrap.appendChild(det); b.setAttribute('aria-expanded', 'true'); }
+        });
+        return wrap;
+    }
+    var groupOpen = {}, allOpen = false;
+    function group(key, title, tickets, showBucket, openByDefault) {
+        var g = el('div', 'group');
+        var isOpen = allOpen || (key in groupOpen ? groupOpen[key] : openByDefault);
+        var h = el('button', 'group-head');
+        h.type = 'button';
+        h.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        h.appendChild(el('span', 'label', title));
+        h.appendChild(el('span', 'n', String(tickets.length)));
+        var fire = tickets.filter(function (t) { return t.bucket === 'now'; }).length;
+        if (showBucket && fire) h.appendChild(el('span', 'hint', fire + ' 🔥'));
+        h.appendChild(el('span', 'chev', '›'));
+        g.appendChild(h);
+        var rows = null;
+        function fill() { rows = []; tickets.forEach(function (t) { var r = row(t, showBucket); rows.push(r); g.appendChild(r); }); }
+        if (isOpen) fill();
+        h.addEventListener('click', function () {
+            isOpen = !isOpen;
+            groupOpen[key] = isOpen;
+            h.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            if (isOpen) fill(); else if (rows) { rows.forEach(function (r) { g.removeChild(r); }); rows = null; }
+        });
+        return g;
+    }
+    function room(cls, name, count, note) {
+        var s = el('section', 'room ' + cls);
+        var h = el('div', 'room-head');
+        h.appendChild(el('h2', 'room-name', name));
+        h.appendChild(el('span', 'room-count', count));
+        s.appendChild(h);
+        if (note) s.appendChild(el('p', 'room-note', note));
+        return s;
+    }
+
+    function listAreas(shown) {
+        var out = document.createDocumentFragment();
+        D.areas.forEach(function (a) {
+            var mine = shown.filter(function (t) { return t.area === a.key; });
+            if (!mine.length) return;
+            var s = room('room-' + a.key.toLowerCase(), a.name, mine.length + ' open', 'Parent chat: ' + a.name.split(' ')[0] + ' ' + a.chat);
+            var groups = BUCKETS.map(function (b) { return [b, mine.filter(function (t) { return t.bucket === b[0]; })]; })
+                .filter(function (x) { return x[1].length; });
+            groups.forEach(function (x) {
+                s.appendChild(group('a|' + a.key + '|' + x[0][0], x[0][1] + ' ' + x[0][2], x[1], false, x[0][0] === 'now' || groups.length === 1));
+            });
+            out.appendChild(s);
+        });
+        return out;
+    }
+    function listOwners(shown) {
+        var out = document.createDocumentFragment();
+        WHO.forEach(function (w) {
+            var mine = shown.filter(function (t) { return t.who === w[0]; });
+            if (!mine.length) return;
+            var s = room('', w[1] + ' ' + w[3], mine.length + ' open', '');
+            var groups = D.areas.map(function (a) { return [a, mine.filter(function (t) { return t.area === a.key; })]; })
+                .filter(function (x) { return x[1].length; });
+            groups.forEach(function (x) {
+                s.appendChild(group('o|' + w[0] + '|' + x[0].key, x[0].name.split(' ')[0] + ' ' + x[0].chat + ' chat', x[1], true, groups.length === 1));
+            });
+            out.appendChild(s);
+        });
+        return out;
+    }
+
+    function render() {
+        var list = document.getElementById('list');
+        var shown = T.filter(matches);
+        list.textContent = '';
+        if (!shown.length) list.appendChild(el('div', 'empty', 'No open ticket matches these filters.'));
+        else list.appendChild(state.view === 'owners' ? listOwners(shown) : listAreas(shown));
+        var filtered = !!(state.area || state.bucket || state.who);
+        var areaName = state.area && AREA[state.area] ? AREA[state.area].name + ': ' : '';
+        document.getElementById('showing').textContent = filtered ? areaName + shown.length + ' of ' + T.length + ' open tickets' : 'All ' + T.length + ' open tickets. Tap a group to open it, tap a ticket for more info.';
+        document.getElementById('clear').hidden = !filtered;
+        document.getElementById('openall').textContent = allOpen ? 'Close groups' : 'Open all groups';
+    }
+    function apply() { save(); kpis(); matrix(); filters(); render(); }
+
+    document.getElementById('clear').addEventListener('click', function () { state.area = state.bucket = state.who = ''; apply(); });
+    document.getElementById('openall').addEventListener('click', function () { allOpen = !allOpen; groupOpen = {}; render(); });
+    function route() {
+        state.view = location.hash === '#owners' ? 'owners' : 'areas';
+        filters(); render();
+    }
+    window.addEventListener('hashchange', route);
+    state.view = location.hash === '#owners' ? 'owners' : 'areas';
+    apply();
+})();
+</script>
+</body>
+</html>

@@ -366,3 +366,17 @@ Other clean presets checked by model name, left on model 1.
 Open:
 - Bass Deftones x2: SansAmp PSA-1 tone 86870 holds only guitar Marshall-style models, no bass setting. Not changed.
 - Model picks = my reading of the model names, not documented settings. Nothing checked by ear. Input/output levels not set.
+
+## Research queue + big run (2026-12-11)
+- Amir built a queue of 18 bands/players in `tone-library/research-queue.md`, then said "run".
+- Results: `tone-library/queue-batch-2026-12-11.md` (rigs, trust marks, TONE3000 ids, summary of what a preset can be built from, sources). Search script (read-only): `tone-library/search_queue_gear.py`.
+- Preset-ready with documented gear: DIIV, My Bloody Valentine, Sonic Youth (Ranaldo + Moore), Fontaines D.C. (Curley), Cocteau Twins HOLV era, Troy Van Leeuwen 2013, Opeth Damnation clean, Steven Wilson studio clean.
+- Thin: Slowdive, Editors, Velvet Underground, The Horrors, Interpol, Beach Fossils. No amp found: Depeche Mode albums, The Soft Moon, Pale Blue Eyes, Warren Ellis.
+- Bands close to Fontaines D.C. listed (names only), not in the queue.
+- Nothing downloaded, no preset built.
+- Last round 12-11: The Murder Capital, Just Mustard, shame, SPRINTS, Gurriers, Dry Cleaning (queue 19-24), results appended to `queue-batch-2026-12-11.md`. Preset-ready: The Murder Capital (Roper), Just Mustard (Kalyon), shame (both), Dry Cleaning. Script `search_round2_gear.py` (read-only).
+
+## Midwest emo + American Football (2026-12-11)
+- Amir asked for the 2026 "Midwest goth emo" sound. Search found the Midwest emo revival but no goth crossover scene; darkest link = American Football LP4 (2026). Amir: "Use American Football".
+- Rigs (Premier Guitar Rig Rundown 2023, no LP4 gear list exists) + TONE3000 ids in `tone-library/midwest-goth-emo-2026-12-11.md`. Five preset ideas: Kinsella clean / push, Holmes clean / snarl, LP1 Holmes (Valvestate, trust B).
+- Nothing downloaded, no preset built.

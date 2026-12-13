@@ -1,0 +1,297 @@
+[
+ {
+  "name": "Stacked 'Dark Techno / EBM / Industrial' title formula",
+  "insight": "The most repeated naming pattern in the set. Mix uploads chain 3–4 genre labels with slashes, and listeners echo those exact strings back in 'Thx for this:' comments. Seen across several Aim To Head uploads and other YouTube EBM/techno mixes. Mood and scene add-ons ride along with the core labels: Dark Clubbing, Techno Goth Vibes, Berlin Rave, Underground Club, Cyberpunk. Listeners praise heavy bass and a rave-dance feel.",
+  "examples": [
+   "Dark Techno / EBM / Industrial Bass",
+   "Dark Clubbing Mix",
+   "Industrial Bass Music",
+   "Techno Goth Vibes",
+   "Industrial Techno",
+   "BERLIN RAVE SESSION",
+   "Underground Club Mix",
+   "Cyberpunk Music",
+   "Neo-Trance"
+  ],
+  "evidence_ids": [
+   78,
+   80,
+   87,
+   88,
+   100,
+   103,
+   112,
+   113,
+   265,
+   307,
+   308
+  ],
+  "use": "Titles and descriptions on YouTube and SoundCloud, written as a slash-stacked string: Dark Techno / EBM / Industrial. Beatport and Bandcamp tags: EBM, Dark Techno, Industrial Techno. 'Berlin' works as a scene word in bio and titles. Flag: one mix uses 'Neo-Trance' in this formula; never copy it, since trance is excluded for him. 'Industrial Bass' and 'Cyberpunk' lean toward a gaming/bass crowd, so use them sparingly.",
+  "strength": 5
+ },
+ {
+  "name": "'Dark disco' is ambiguous: a pop song owns the search",
+  "insight": "A 'dark disco mix' search returns mostly comments on Jerry Heil's Eurovision-adjacent pop video 'Dark Disco'. That audience is Ukrainian, Eurovision and pop fans, not club listeners. The club meaning only shows up when the term is paired with EBM, italo disco or indie dance. One raver with two decades of clubbing says he had never heard the term.",
+  "examples": [
+   "Dark Disco",
+   "dark disco, ebm, italo disco mix",
+   "Dark Disco and Indie Dance",
+   "дарк диско"
+  ],
+  "evidence_ids": [
+   0,
+   5,
+   14,
+   17,
+   21,
+   34,
+   35,
+   41,
+   75,
+   76
+  ],
+  "use": "Never use 'dark disco' alone in titles. Always pair it with EBM, indie dance or electro, e.g. 'dark disco / EBM'. Beatport has an Indie Dance genre, so 'indie dance' is the useful co-tag there. On SoundCloud and Bandcamp, tag both 'dark disco' and 'EBM' so the pop crowd is filtered out.",
+  "strength": 5
+ },
+ {
+  "name": "Darkwave / Coldwave / Post-Punk 'goth mix' cluster with melancholic and cinematic mood words",
+  "insight": "Playlist titles stack darkwave, coldwave, post-punk, gothic and Synthwave. Uploaders add explicit mood tags such as Melancholic, Cinematic and Baritone Ritual. Commenters describe the feel as dark and sad but groovy, dark and cozy, depressing, atmospheric, and 'perfect mood'. They also ask for more 'dark synth wave'.",
+  "examples": [
+   "Post-Punk / Darkwave / Coldwave Goth Mix",
+   "DARK WAVE | Goth, Synthwave, Coldwave",
+   "Melancholic",
+   "Cinematic Darkwave & Minimal Wave",
+   "Baritone Ritual",
+   "dark synth wave",
+   "#darksynthwave",
+   "dark, sad and groovy",
+   "dark and cozy",
+   "Aura bzw Atmosphäre"
+  ],
+  "evidence_ids": [
+   121,
+   128,
+   130,
+   136,
+   138,
+   148,
+   150,
+   155,
+   162,
+   192,
+   215,
+   324,
+   339
+  ],
+  "use": "'Melancholic', 'cinematic' and 'atmospheric' belong in titles, descriptions and bio copy; they match his edge exactly. Use Darkwave and Coldwave as SoundCloud and Bandcamp tags. Write 'Synthwave' and 'Darksynth/dark synthwave', never 'Synth'. Post-punk and goth playlists are guitar-band heavy, so 'post-punk' fits the 2026 vocal songs better than the instrumental club tracks.",
+  "strength": 5
+ },
+ {
+  "name": "Goth and vampire scene vocabulary",
+  "insight": "Comments on Book Club Radio sets and goth playlists repeatedly use playful scene identity words: vampire music, goth set, elder goth, baby bat, gothy, batcave feel, Goth clubbing days, Goth kid TikTok. Uploaders also use vampire and Dracula framing in set titles.",
+  "examples": [
+   "vampire music",
+   "Vampire Party",
+   "goth set",
+   "elder goth",
+   "baby bat heart",
+   "gothy",
+   "batcave feel",
+   "Goth clubbing days",
+   "Goth kid TikTok",
+   "Techno Goth"
+  ],
+  "evidence_ids": [
+   62,
+   100,
+   145,
+   185,
+   186,
+   191,
+   210,
+   216,
+   225,
+   230,
+   234,
+   243
+  ],
+  "use": "Bio copy, social captions and release descriptions; 'vampire music' and 'techno goth' are good hooks for TikTok and YouTube Shorts. Most of these are not storefront genre tags; 'goth' and 'gothic' can work as secondary SoundCloud and Bandcamp tags.",
+  "strength": 4
+ },
+ {
+  "name": "'Dark Dance' as an umbrella term, paired with New Wave nostalgia",
+  "insight": "Several set titles use 'Dark Dance' as a genre umbrella next to Darkwave, EBM, Synthpop and New Wave. Listeners spontaneously describe sets as 'dark electronic dance' or 'dark dance'. Older listeners connect it to 80s Belgian and US club nights, using phrases like 'Dark- New Wave' and 'Wave und New Romantics'.",
+  "examples": [
+   "Dark Dance & New Wave Mix",
+   "Dark Dance, Darkwave, EBM, Synthpop, Postpunk, Industrial",
+   "Gothic Dance & EBM",
+   "dark electronic dance set",
+   "Dark dance, deep vibes",
+   "Dark- New Wave",
+   "Wave und New Romantics"
+  ],
+  "evidence_ids": [
+   46,
+   50,
+   51,
+   158,
+   194,
+   196,
+   217,
+   225,
+   238,
+   329,
+   449
+  ],
+  "use": "'Dark dance' matches his own 'dark dance wave' framing. Use it in bio, titles and SoundCloud tags. 'New wave' should appear only as an influence line in bio copy, e.g. 'rooted in 80s new wave'. Never use it as a tag, because it pulls a retro-pop nostalgia crowd.",
+  "strength": 4
+ },
+ {
+  "name": "Acid techno vocabulary",
+  "insight": "Acid uploads use 'Acid Techno' as the main label, with qualifiers like Modern, Hard, Raw and bpm. Listeners say 'acid' as shorthand and ask for 'more like this' acid tracks. They praise sets as hypnotic, powerful and emotional, and as gym or drive fuel.",
+  "examples": [
+   "ACID TECHNO",
+   "Modern Acid Techno",
+   "Acid Hard Techno",
+   "Raw Hard Techno",
+   "Distorted Acid Industrial",
+   "acid will never die",
+   "Acid Sets",
+   "hypnotic, emotional"
+  ],
+  "evidence_ids": [
+   112,
+   250,
+   251,
+   259,
+   263,
+   270,
+   291,
+   305,
+   307,
+   311,
+   314,
+   319,
+   322
+  ],
+  "use": "Use 'acid' or 'acid techno' as a SoundCloud and Bandcamp tag and in track titles or descriptions where a 303 line is present. Flag: 'Hard Techno' and '150-160 bpm' framing pulls a hard-rave crowd that misses his melancholic side. Prefer 'acid electro' or 'acid / EBM' pairings.",
+  "strength": 4
+ },
+ {
+  "name": "Comparison artists: EBM, industrial and dark-club side",
+  "insight": "Listeners name the artists they cheer for in dark club and EBM sets. Skinny Puppy and Lords of Acid are named several times, along with Nitzer Ebb, Thrill Kill Cult, Ministry, Crystal Castles and Front 242-era classics. Newer dark-disco and electro names come up too: Kompromat, I-F, Miss Kittin, Red Flag, Dina Summer and Dlina Volny.",
+  "examples": [
+   "Nitzer Ebb",
+   "Skinny Puppy",
+   "Lords of Acid",
+   "Thrill Kill Cult",
+   "early Ministry",
+   "Crystal Castles",
+   "Kompromat",
+   "I-F",
+   "Miss Kittin",
+   "Dina Summer",
+   "Dlina Volny"
+  ],
+  "evidence_ids": [
+   72,
+   196,
+   212,
+   230,
+   233,
+   237,
+   239,
+   240,
+   329
+  ],
+  "use": "For 'for fans of' lines in Bandcamp and SoundCloud descriptions, press text and bio. Kompromat, I-F and Miss Kittin sit closest to dark disco and electro, and are the best fit for him. Skinny Puppy and Lords of Acid pull an older industrial crowd; use them only when a track is harsh.",
+  "strength": 4
+ },
+ {
+  "name": "Comparison artists: darkwave, coldwave and goth side",
+  "insight": "On darkwave and coldwave playlists, commenters anchor the sound with Lebanon Hanover, She Past Away, Twin Tribes, The Cure, Bauhaus, Rammstein and Eisbrecher. They also name VNV Nation and Neurotic Fish, and Type O Negative. Several say German-language vocals suit the darkest darkwave.",
+  "examples": [
+   "Lebanon Hanover",
+   "She Past Away",
+   "Twin Tribes",
+   "The Cure",
+   "Bauhaus",
+   "Ramstein",
+   "Eisbrecher",
+   "NVN nation",
+   "Neurotic Fish",
+   "Type O Negative"
+  ],
+  "evidence_ids": [
+   134,
+   136,
+   140,
+   160,
+   163,
+   170,
+   171,
+   175
+  ],
+  "use": "Relevant for the 2026 vocal songs: 'for fans of Lebanon Hanover / She Past Away' in Bandcamp descriptions and press. Flag: Rammstein and Eisbrecher pull a Neue Deutsche Härte metal crowd. VNV Nation pulls a futurepop crowd. Avoid both unless the track fits.",
+  "strength": 3
+ },
+ {
+  "name": "Track-ID, tracklist and 'where can I buy/stream it' requests",
+  "insight": "This is the most common request type across nearly all mix videos. People ask for the track at a timestamp, a tracklist, or song IDs, and ask for releases on Spotify, Beatport or Bandcamp. Several say they cannot find a track anywhere as a single.",
+  "examples": [
+   "what's name of song",
+   "track in the 1:50",
+   "Do you have a tracklist",
+   "song ID's or ways to buy",
+   "on beatport or bandcamp",
+   "put some of these on spotify",
+   "Kann ihn nirgends einzeln finden",
+   "cual es la cancion del minuto"
+  ],
+  "evidence_ids": [
+   45,
+   94,
+   116,
+   122,
+   123,
+   124,
+   127,
+   177,
+   193,
+   207,
+   250,
+   254,
+   375,
+   378,
+   380,
+   381
+  ],
+  "use": "Make the exact track title plus artist name searchable: consistent title formatting on Beatport, Bandcamp and Spotify, and timestamped tracklists in YouTube descriptions. Pitch tracks to dark-mix YouTube channels, since their viewers go hunting for IDs.",
+  "strength": 4
+ },
+ {
+  "name": "'Dark Italo' rework and dark-deep vocabulary",
+  "insight": "The 'italo dark' searches surface reworks of 80s pop hits labelled 'Dark Italo Disco Rework' and 'Dark Italo Club'. Commenters describe them as dark dance, deep vibes, Dark-Deep-House, bassline and vocoder. The audience skews older and nostalgic, with many remix-of-classics fans.",
+  "examples": [
+   "Dark Italo Disco Rework",
+   "Dark Italo Club Cover Remix",
+   "Dark-Deep-House-Stil",
+   "italo disco",
+   "dark dance, deep vibes",
+   "vocoder"
+  ],
+  "evidence_ids": [
+   34,
+   405,
+   406,
+   425,
+   438,
+   443,
+   448,
+   449,
+   452
+  ],
+  "use": "'Italo' and 'dark italo' can work as secondary SoundCloud and Bandcamp tags for melodic tracks. Flag mismatch: the label mostly attracts pop-cover and nostalgia listeners. Avoid it as a primary tag and in bio unless a track is clearly italo-rooted.",
+  "strength": 3
+ }
+]

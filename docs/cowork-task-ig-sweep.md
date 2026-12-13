@@ -37,7 +37,7 @@ LIST. Dry run 11-30: 3 names (club_der_visionaere, annahaletadj,
 anylanerecordings), 0 held. A new date = a one-line SWEEP3_DATES edit.
 
 **SWEEP 3 MUTUALS (Amir 11-30 late: 101 marks on the mutuals-by-year page, "Yes,
-from tomorrow", 30 per run).** Runs Tue 12-01, Thu 12-03, Sat 12-05 (added 12-03 by Amir, an engine session day; 12-01 was missed), Sun 12-06, Tue 12-08
+from tomorrow", 30 per run).** Runs Tue 12-01, Thu 12-03, Sat 12-05 (added 12-03 by Amir, an engine session day; 12-01 was missed), Sun 12-06, Mon 12-07, Tue 12-08, Wed 12-09 (12-07 + 12-09 added 12-06 by Amir, engine session days; 12-05 and 12-06 were missed)
 (the non-session days). The names are in
 `plans/ig-sweep-3-2026-12/mutual_unfollows.json` (100; figure_section he
 unfollowed himself). They DO follow Amir, and he chose them knowing that. In the
@@ -92,7 +92,7 @@ b. Command 2. It fetches the own follower/following lists through HikerAPI
    A blocked plan is replaced the next time command 2 runs (gate fix 4), as
    long as no click is logged; a good plan is kept.
 c. Command 1 (gates). Exit 3 = STOP and tell Amir the reasons. The gates check:
-   a sweep run date, 16:00-22:00 Berlin, pauses.ig, the session detection
+   a sweep run date, 16:00-23:30 Berlin (22:00 until Amir 2026-12-07), pauses.ig, the session detection
    cooldown, today not already closed, a plan file with names.
 d. SHOW THE BATCH, THEN WAIT (Amir 11-16: "before a sweep I wanna see the
    batch names"). Post the run's names as one plain numbered list (handle, group,
@@ -150,7 +150,7 @@ Log right after each click with command 4; never hand-write the JSONL.
   quote it to Amir. Only Amir resumes.
 - 3 skips in a row with the same IG-side reason, or 5 skips in a row of any
   kind: STOP with `session_halt --reason "safety: <n> skips in a row"`.
-- 22:00 Berlin reached (was 21:00 until Amir 11-21): stop with `session_halt --reason "safety: 22:00 cutoff"`.
+- 23:30 Berlin reached (Amir 2026-12-07; was 22:00 since 11-21): stop with `session_halt --reason "safety: 23:30 cutoff"`.
 - Chrome/connection dies: `session_interrupted --reason "infrastructure: <what>"`.
 
 == STEP 4: CLOSE ==

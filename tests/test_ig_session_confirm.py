@@ -87,7 +87,7 @@ def test_off_day_confirm_is_for_next_action_day(tmp_path):
 
 
 def test_action_day_after_cutoff_rolls_forward():
-    late_sat = datetime(2026, 9, 19, 22, 30, tzinfo=BERLIN)
+    late_sat = datetime(2026, 9, 19, 23, 30, tzinfo=BERLIN)  # cutoff 23:30 (was 22:00 until 2026-12-07)
     assert sc.target_session_day(late_sat).isoformat() == "2026-09-21"  # Monday
     assert sc.target_session_day(FRI).isoformat() == "2026-09-18"        # same day
 

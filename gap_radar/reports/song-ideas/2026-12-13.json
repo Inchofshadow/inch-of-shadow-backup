@@ -1,0 +1,216 @@
+[
+ {
+  "name": "Dancing while still sad",
+  "insight": "Listeners keep saying the music lets them move their body without giving up the sadness. It is euphoria and despair at the same time, often alone in a bedroom or in a club that shuts out the world's pain. The tension is release against no real cure.",
+  "examples": [
+   "goth nerds dancing alone in their rooms",
+   "surprised you can dance and be sad at once",
+   "a dancer who has been dancing the sad away for decades",
+   "the room as a pain-free bubble while the world hurts outside"
+  ],
+  "evidence_ids": [
+   88,
+   205,
+   212,
+   85,
+   83,
+   105,
+   66,
+   204
+  ],
+  "use": "A floor-filler sung from inside a sadness that will not lift: the narrator dances not to heal but to keep company with the hurt until morning.",
+  "strength": 5
+ },
+ {
+  "name": "The song that kept me alive",
+  "insight": "Many people credit these bands with getting them through depression, the darkest years, or the step from an edgy teen into an adult who is still depressed. Some say the music makes them want to keep living. Gratitude mixes with the plain fact of having survived.",
+  "examples": [
+   "found the band in the darkest stretch of life",
+   "a 57-year-old who says it gives the will to go on",
+   "glad to still be around to hear new songs",
+   "music rescuing an ordinary bad day"
+  ],
+  "evidence_ids": [
+   86,
+   105,
+   166,
+   209,
+   213,
+   216,
+   233,
+   50
+  ],
+  "use": "A thank-you song to a voice on a record, from someone who is still here years later. Not saved, just still standing.",
+  "strength": 5
+ },
+ {
+  "name": "Solitude as a self-built cage",
+  "insight": "Listeners describe loneliness in cities and small towns, being an introvert, being the only one they know who likes this music, and modern isolation. Being alone is both chosen and a trap. Someone wonders whether we are better off alone; another says they built their own cage and threw away the key.",
+  "examples": [
+   "lonely childhood in a big city, fled, loneliness returned",
+   "a cage you built and locked yourself",
+   "introverts thankful someone else does the legwork",
+   "a song heard as a manifesto of modern loneliness"
+  ],
+  "evidence_ids": [
+   67,
+   0,
+   87,
+   178,
+   57,
+   86
+  ],
+  "use": "A narrator who keeps moving cities to escape being alone and finds the same empty room in each one. The key is in their own pocket.",
+  "strength": 4
+ },
+ {
+  "name": "Dark commute and stuck routine",
+  "insight": "The songs attach to everyday working life: walking to work before dawn, driving rideshare, retail shifts, sitting at the computer. Listeners feel the pull between wanting to escape and accepting the routine.",
+  "examples": [
+   "walking to work in the dark, one bat overhead, thinking about being alone",
+   "the most 'stuck in a retail job' song ever",
+   "blasting it all shift as a rideshare driver",
+   "enjoying the clash between escape and routine"
+  ],
+  "evidence_ids": [
+   87,
+   73,
+   76,
+   248,
+   247,
+   81
+  ],
+  "use": "A 6 a.m. song: the narrator is headphones-on in a dark street on the way to a job they hate, and the beat is the only private rebellion.",
+  "strength": 4
+ },
+ {
+  "name": "Beautiful ugliness of concrete ruins",
+  "insight": "Brutalist and post-Soviet spaces (fog, housing blocks, mosaics, mining towns) strike people as sad, ugly and atmospheric all at once. To some they are underworld-like, to others pure nostalgia for a lost country.",
+  "examples": [
+   "a place both ugly and beautiful, fit for surreal horror",
+   "fog plus housing blocks plus mosaics coming together",
+   "a Yugoslav kid who sees only nostalgia",
+   "landscapes like a dream of the past slipping away"
+  ],
+  "evidence_ids": [
+   3,
+   15,
+   18,
+   21,
+   11,
+   19,
+   10,
+   23,
+   5
+  ],
+  "use": "Set a song in a decaying tower block or empty metro station at dawn. Let the concrete hold a love or a past that no longer exists.",
+  "strength": 4
+ },
+ {
+  "name": "Nostalgia for a borrowed past",
+  "insight": "Listeners feel thrown back to the 80s. Older fans get their own youth back; younger ones romanticize a decade they never lived. Some describe it as a fever dream or as being lost in an old club, a memory of a memory.",
+  "examples": [
+   "back in 2011 pretending it was 1983",
+   "a fever dream of the band playing at a 1980s college",
+   "older fans feeling heartbeats of their youth",
+   "late-night TV music videos and studying through the night"
+  ],
+  "evidence_ids": [
+   65,
+   137,
+   144,
+   149,
+   57,
+   190,
+   229,
+   251,
+   134
+  ],
+  "use": "Write from someone longing for a night they never actually lived, and admit the memory is invented.",
+  "strength": 4
+ },
+ {
+  "name": "Cold machines with a pulse",
+  "insight": "Listeners describe the analog bass and drums as physical, stalking and menacing: hits to the chest, midnight hypnosis, sleaze. It mixes with erotic danger, giving up control, car-crash imagery, and songs too intimate to let others see on your screen.",
+  "examples": [
+   "a bassline stalking through the dark",
+   "each snare like a strike to the chest",
+   "checking over your shoulder so no one sees the screen",
+   "a man dancing in a dim 80s house corner felt as sensual"
+  ],
+  "evidence_ids": [
+   35,
+   58,
+   119,
+   28,
+   90,
+   39,
+   53,
+   56
+  ],
+  "use": "A night drive where desire and danger blur: hand over the wheel to someone and let the bass act as the threat.",
+  "strength": 4
+ },
+ {
+  "name": "Imagining a dystopian film scene",
+  "insight": "Listeners turn the music into cinema. They see elite kids raving behind walls, sci-fi dystopias, horror sets, Lynchian Americana, or whole video treatments with lace, windows and late-fall nights. The songs feel like soundtracks to a world just outside our own.",
+  "examples": [
+   "rich kids raving in a fortress unaware of the ruined world outside",
+   "scenes straight out of dystopian sci-fi",
+   "Lynchian Americana with existential dread",
+   "a fan scripting a full video of a woman at a window in autumn"
+  ],
+  "evidence_ids": [
+   1,
+   19,
+   3,
+   83,
+   70,
+   272,
+   39
+  ],
+  "use": "A lyric built as a film scene: a party sealed off from a collapsing city, where one dancer glimpses the outside on the screens.",
+  "strength": 3
+ },
+ {
+  "name": "Cold music for bleak weather",
+  "insight": "Coldness is wanted as a mood and a refuge. People say the music stays cold while summer heats up, makes winter bearable, belongs in gloomy winter, or fits rain and a warm bed. The bleak season becomes cozy through the sound.",
+  "examples": [
+   "temperatures rising but the music stays cold",
+   "new songs making winter a little more bearable",
+   "rain, a cozy bed and a new release",
+   "praising a darkwave drop in gloomy winter instead of summer"
+  ],
+  "evidence_ids": [
+   31,
+   204,
+   156,
+   176,
+   87
+  ],
+  "use": "A winter song where the cold outside is the only honest company. Shelter means turning the cold up, not escaping it.",
+  "strength": 3
+ },
+ {
+  "name": "Hypnotic calm and floating",
+  "insight": "Beyond the dancefloor, people use the music to calm down: inner peace, reassurance, daydreaming, floating, wanting it as ASMR. They describe a trance where the beat soothes instead of driving.",
+  "examples": [
+   "a live set on repeat because it is calming",
+   "a serene inner peace from the sound",
+   "something to daydream over again and again",
+   "floating in water and depths while high"
+  ],
+  "evidence_ids": [
+   130,
+   143,
+   234,
+   255,
+   282,
+   283,
+   236,
+   127
+  ],
+  "use": "A slow, whispered track about the minutes after the club. The body is still humming, the mind finally quiet, the city glowing outside.",
+  "strength": 3
+ }
+]

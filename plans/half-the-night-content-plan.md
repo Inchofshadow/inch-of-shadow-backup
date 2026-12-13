@@ -4,6 +4,14 @@ Written 2026-11-10 by the HTN EP content chat. Status: **draft, waits on Amir's 
 Release: Fri 2026-12-11 (Symphonic, submitted 11-11, UPC 708208624645; moved from 12-04 on 11-11, Amir). Store/TikTok clip starts: Half the Night 2:59, Pinocchio 4:48 (= our two drop clips). Lane: light (electronic), `docs/brand/formats.md` objects 2 and 4.
 Paid promotion: not in this plan (D9 lives in its own chat).
 
+## Goals of the trial reels (Amir, 2026-12-08)
+
+1. Bring new followers: trials reach people who do not follow him; the grid then decides if they follow.
+2. Find the music moment strangers stay for (6 moments, 3 per track).
+3. Find the look strangers stay for (cover looks, other paintings, effects).
+4. Only winners go to the grid. Trials are never on the grid or in followers' feeds, so the cover may repeat inside trials.
+Rule: every trial is new (different music moment or different look); never the same file twice (Mosseri stop flag). Pace: 1-3 a day, one we can keep.
+
 ## What gets made
 
 | # | Piece | What it is | Platform | Trial or grid |

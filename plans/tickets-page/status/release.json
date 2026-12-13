@@ -1,0 +1,108 @@
+{
+ "area": "Release",
+ "asked": "2026-12-08",
+ "answered_by": "🎵 Release parent chat (Half the Night EP)",
+ "answered_at": "2026-12-08",
+ "how": "Filled in by this area's parent chat for the master tickets page (System 113). For every ticket set still_right to true or false (are the board's status, who, bucket and next step still right today), chat to 'parent' or to the title of the side chat that holds the ticket, and change to one short line on what is different now (empty when nothing is). Set answered_by and answered_at. Change nothing else: this is a report. Only the System chat writes the boards.",
+ "tickets": [
+  {
+   "ticket": "Release 24",
+   "label": "HTN pitch result",
+   "board_status": "approved",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "On 📅 14 Dec read Spotify for Artists: Playlists editorial section + Release Radar numbers, into the release file outcomes",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 5",
+   "label": "Downtempo grouping",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir decides how The Piper, In My Dream and others group.",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 21",
+   "label": "Vinyl frame mark",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir picks the mark in January; one Symphonic edit batch after Jan 4 (store-rule blocker, Apple 7.4 vinyl risk)",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 3",
+   "label": "Spotify curator list",
+   "board_status": "waiting",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir sends seed artists (3 sizes x 2 lanes), then one refresh pass.",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 4",
+   "label": "Cover-song licensing",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "check Symphonic Starter cover-licensing route before the 2027 plan.",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 6",
+   "label": "Song-era label list",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "draft the label list + demo spec when the songs lane opens.",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 10",
+   "label": "80s cover decision",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir says yes, no, or later; if yes, the Release chat picks the song and the moment",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 11",
+   "label": "Semrush check (SEO)",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir names the moment (e.g. before the first songs single or when an artist site/EPK exists); then Claude prepares the query list and reads the reports",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Release 25",
+   "label": "Pinocchio curator wave",
+   "board_status": "approved",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "From 📅 12 Dec: promotion-expert drafts the curator messages; Amir approves and sends",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  }
+ ]
+}

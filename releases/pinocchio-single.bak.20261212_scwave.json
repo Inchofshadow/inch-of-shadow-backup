@@ -1,0 +1,1167 @@
+{
+  "schema_version": 1,
+  "slug": "pinocchio-single",
+  "created_at": "2026-09-13T21:59:03",
+  "updated_at": "2026-12-12T18:00:59",
+  "metadata": {
+    "title": "Half the Night",
+    "artist": "Inch of Shadow",
+    "release_type": "Single",
+    "copy_release_type": "EP",
+    "release_type_note": "2026-11-21 Amir: \"we use ep\". Our own copy (Bandcamp, SoundCloud, YouTube, socials, pitches) says Half the Night EP. release_type stays Single = the store type per the Symphonic field sheet (2 tracks, 11:37; stores label it Single). Symphonic not re-read live (profile signed out 11-20).",
+    "genre_primary": "Electronic",
+    "genre_secondary": "Dark Disco",
+    "catalog_number": "ICR-003",
+    "copyright": "2026 Indigo Children Records",
+    "copyright_p": "2026 Indigo Children Records",
+    "description": "Half the Night is a restless 303 acid line over electro drums and a bass that never lets go, falling deeper into a dark, rolling trance arp. Pinocchio twists its 303 leads through a minimal groove full of echo and smoke. Hypnotic dark disco for the lost hours, from Berlin.",
+    "language": "en",
+    "explicit": false
+  },
+  "release_date": "2026-12-11",
+  "distribution": {
+    "distributor": "Symphonic",
+    "distributor_id": "3697587",
+    "upc": "708208624645",
+    "status": "approved",
+    "submitted_date": "2026-11-11",
+    "approved_date": "2026-11-12",
+    "live_date": "",
+    "notes": "2026-10-08: lead switched to Misty Night (title not official yet); Pinocchio is track 2. Slug kept as pinocchio-single. | 2026-11-10: Symphonic draft 3697587 created (all metadata, cover, 2 tracks, ISRCs, date 2026-12-04, worldwide, all partners). Audio upload + Submit by Amir. | 2026-11-10 Amir picked clip starts: Half the Night 2:59 (into the drop), Pinocchio 4:48 (into the drop). Not yet set in the Symphonic draft (it still shows 1:15 / 1:48). Symphonic ticket PAUSED by Amir 11-10. | 2026-11-11 SUBMITTED by Amir: UPC 708208624645, release date moved Dec 4 -> Fri 2026-12-11 (Symphonic end-of-year cut-off: Dec 4 needed submit by Nov 6; Dec 5-29 by Nov 20). Clips set 2:59 / 4:48 (Amir, after listening). Credits on both tracks: Composer, Producer, Synthesizer, Mixing Engineer, Mastering Engineer = Amir Miller. Cover Art AI Use = Some, audio AI = None. Partners: all EXCEPT SoundCloud (Amir: self-uploads stay the only SC copies; a delivered copy would be a separate track; can be added later via release availability edit). Beatport For Starter INCLUDED (reverses 'NO Beatport'; $10/mo separate subscription, label shows 'Symphonic Starter', edits don't reach Beatport).",
+    "soundcloud_private": {
+      "half_the_night": "https://soundcloud.com/inch-of-shadow/half-the-night",
+      "status": "2026-12-11 14:24 Amplify ACTIVE on both tracks (banner 'Amplify Active. Track is being recommended to new listeners'; Pinocchio fired from mobile, Half the Night from desktop, both work). | 2026-12-11 14:05 PUBLIC (both tracks, Amir's clicks). Restored by Claude 14:06-14:12 on both tracks: tag Indigo Children Records, record label, release date 2026-12-11, P-line 2026 Indigo Children Records, first line 'Half the Night EP · out 11 December 2026 · Indigo Children Records ICR-003', line 'Spotify / all stores: https://hypeddit.com/odz3sy'. Playlist: EP type, date, tag, label, same lines, Public, saved by Amir 14:11 (oEmbed 200). Downloads turned OFF on both tracks 14:17 (Amir: 'Yes, turn off'; before = on since 11-11 for label pitches). No UPC field on SC. | before: 2026-11-11 RE-UPLOADED CLEAN (Amir: no label, no date before release, for label pitches). Both tracks PRIVATE: cover, genre Dark Disco, tags (no label tag), approved description without the label line, composer + ISRC, downloads on, clips HTN 2:59 / Pinocchio 4:48 (Amir). No record label, no release date, no P-line. Playlist 'Half the Night' PRIVATE, type Playlist (EP type forces a date), same text + cover. Old 11-10 uploads + old EP deleted by Amir; their secret links are dead. Bandcamp links added 2026-11-13: buy link ?campaign=sc-buy + description line 'Bandcamp: ...?campaign=sc-desc' on both tracks + playlist (checked on the pages).",
+      "pinocchio": "https://soundcloud.com/inch-of-shadow/pinocchio",
+      "ep_playlist": "https://soundcloud.com/inch-of-shadow/sets/half-the-night",
+      "secret_links": {
+        "ep": "https://soundcloud.com/inch-of-shadow/sets/half-the-night/s-cqiK2IkEg0T",
+        "half_the_night": "https://soundcloud.com/inch-of-shadow/half-the-night/s-Z3sb19PLMLe",
+        "pinocchio": "https://soundcloud.com/inch-of-shadow/pinocchio/s-F8dQ5K2RjmT"
+      },
+      "clip_starts": {
+        "half_the_night": "2:59",
+        "pinocchio": "4:48"
+      },
+      "restore_on_release_day": [
+        "playlist type -> EP, release date 2026-12-11",
+        "description line: Indigo Children Records · ICR-003 (tracks + EP)",
+        "tag: Indigo Children Records (tracks + EP)",
+        "record label: Indigo Children Records (tracks + EP)",
+        "release date 2026-12-11 + P-line 2026 Indigo Children Records (tracks)",
+        "UPC 708208624645 (tracks + playlist, if SC offers a field)"
+      ],
+      "public_on": "2026-12-11 (moved from Dec 4, Amir 11-11 in the Symphonic chat)"
+    },
+    "approved_note": "Symphonic approval email, reported by Amir in the main EP chat 11-12. Delivery to stores starts now; Beatport takes no edits after delivery.",
+    "bandcamp_live": {
+      "album": "https://inchofshadow.bandcamp.com/album/half-the-night",
+      "tracks": {
+        "half_the_night": "https://inchofshadow.bandcamp.com/track/half-the-night",
+        "pinocchio": "https://inchofshadow.bandcamp.com/track/pinocchio"
+      },
+      "album_id": "2458881269",
+      "edit_url": "https://inchofshadow.bandcamp.com/edit_album?id=2458881269",
+      "status": "PRE-ORDER PUBLISHED PUBLIC 2026-11-13 by Amir (54 followers notified, no personal note). Release date 2026-12-11, UPC 708208624645, instant track Half the Night. Checked on the live page. Bandcamp does NOT auto-release: on Dec 11 choose 'release pre-order now' + Update."
+    }
+  },
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Half the Night",
+      "artist": "Inch of Shadow",
+      "featured_artist": "",
+      "remix_artist": "",
+      "bpm": 127.0,
+      "key": "Fm",
+      "duration": "5:28",
+      "isrc": "QZWDE2693303",
+      "genre_primary": "Electronic",
+      "genre_secondary": "Dark Disco",
+      "credits": {
+        "producer": "Amir Miller",
+        "mixer": "Amir Miller",
+        "mastering": "Amir Miller",
+        "writer": "Amir Miller",
+        "synthesizer": "Amir Miller"
+      },
+      "notes": "Lead track (Amir 2026-10-08). Title \"Half the Night\" chosen by Amir 2026-10-13 (was Misty Night; before that \"127 Jam (working title)\"). Instrumental (Amir 2026-11-03). Sound: 303 acid melody over a dark rolling trance arp, electro drums, dark disco energy, driving rolling bass, full and driven all the way, ominous.",
+      "master_file": "../Inch of Shadow - Half the Night (Indigo Children Records).wav",
+      "master_source_project": "/Users/amir/Desktop/MIXING/Jam 127 F Minor Mix/Half The Night Master Project/Half The Night Master.als",
+      "master_note": "Final master printed 2026-11-10, 24-bit/44.1k stereo, -8.8 LUFS, -0.2 dBTP. Copies: MIXING project folder + ~/Dropbox.",
+      "clip_start": "00:02:59"
+    },
+    {
+      "number": 2,
+      "title": "Pinocchio",
+      "artist": "Inch of Shadow",
+      "featured_artist": "",
+      "remix_artist": "",
+      "bpm": 126.0,
+      "key": "",
+      "duration": "6:09",
+      "isrc": "QZWDE2693308",
+      "genre_primary": "Electronic",
+      "genre_secondary": "Dark Disco",
+      "credits": {
+        "producer": "Amir Miller",
+        "mixer": "Amir Miller",
+        "mastering": "Amir Miller",
+        "writer": "Amir Miller",
+        "synthesizer": "Amir Miller"
+      },
+      "notes": "Track 2 since 2026-10-08 (Amir). Instrumental (Amir 2026-11-03). Sound: two 303 leads, groovy, minimal but full of effects, electro drums, driving rolling bass; older than Half the Night.",
+      "master_file": "../Inch of Shadow - Pinocchio (Indigo Children Records).wav",
+      "master_source_project": "/Users/amir/Desktop/MIXING/A Liar MIX/Liar MIX Project/A Liar New 1.8.4.als",
+      "master_note": "Final master printed 2026-11-10, 24-bit/44.1k stereo, -8.9 LUFS, -0.1 dBTP. Copies: MIXING project folder + ~/Dropbox.",
+      "clip_start": "00:04:48"
+    }
+  ],
+  "platform_links": {
+    "spotify": "https://open.spotify.com/album/3nQ67UqQQxy1nIChWgj3KL",
+    "apple_music": "https://music.apple.com/album/half-the-night-single/6834051903",
+    "beatport": "https://www.beatport.com/release/half-the-night/7713759",
+    "traxsource": "",
+    "bandcamp": "https://inchofshadow.bandcamp.com/album/half-the-night",
+    "soundcloud": "https://soundcloud.com/inch-of-shadow/sets/half-the-night",
+    "audius": "",
+    "catalog": "",
+    "youtube_music": "https://music.youtube.com/playlist?list=OLAK5uy_kShBhtyDxBKFe2rMK5CxbJBMp0iJ4iSJ0",
+    "deezer": "https://www.deezer.com/album/1145414461",
+    "tidal": "https://tidal.com/album/578598301",
+    "smart_link": "https://hypeddit.com/odz3sy",
+    "instagram_reel": "https://www.instagram.com/inch_of_shadow/reel/Dgu2lRug4wJ/",
+    "youtube": "https://www.youtube.com/watch?v=VSlozAR-xcU"
+  },
+  "platform_tags": {
+    "spotify": {
+      "genre": "Electronic",
+      "subgenres": [
+        "Dark Disco"
+      ],
+      "moods": [
+        "ominous",
+        "nocturnal",
+        "hypnotic",
+        "psychedelic",
+        "driving"
+      ],
+      "cultures": [],
+      "pitch_submission": {
+        "submitted": true,
+        "submitted_date": "2026-11-17",
+        "submitted_by": "Amir (S4A, his Chrome); his word 'pitched' in the main EP chat",
+        "pitched_song": "Half the Night",
+        "days_before_release": 24,
+        "hometown": "Berlin, State of Berlin, Germany",
+        "currently_based": "Berlin, State of Berlin, Germany",
+        "genres": [
+          "Indie Dance",
+          "Electro",
+          "Darkwave"
+        ],
+        "song_styles": [
+          "None of these"
+        ],
+        "cultures": [
+          "None of these"
+        ],
+        "pitch_moods": [
+          "Energetic"
+        ],
+        "instruments": [
+          "Synthesizer",
+          "Drum Kit"
+        ],
+        "cover": false,
+        "remix": false,
+        "recorded": "Studio",
+        "instrumental": true,
+        "lyrics_language": "-",
+        "pitch_text": "A red moon, an owl in flight, bare white trees on a dark hill. Half the Night is the sound of that hour: a restless 303 line over electro drums, a rolling bass that never lets go and a dark arpeggio pulling it deeper. 127 BPM of nocturnal dark disco, made, mixed and mastered by me in Berlin, on my own label, Indigo Children Records. Built for late night floors, between electro and darkwave. Release week: Spotify Canvas, a YouTube video, a Bandcamp listening party on Dec 11 and a DJ promo.",
+        "pitch_text_chars": 493,
+        "approval": "Amir, main EP chat 11-17: 'i approve this text but please make fable check before i submit', then 'keep darkwave, use the new line'. Fable gate passed (main chat on Fable). Review screen checked word for word by the main chat.",
+        "genre_note": "No 'Dark Disco' genre in the S4A list (read 11-17). Indie Dance = where dark disco lives (Amir: 'dark disco is inside indie dance'). Darkwave = seed for the songs pivot (Amir: 'the darkwave tag is only about the future with my pivot chnage'). Psychedelic mood left out (psytrance tail from collabs). Never trance/psytrance/techno.",
+        "editorial_targets": "Altar (best fit), metropolis, Electronic Rising. No editorial dark disco or acid playlist exists (checked 11-17).",
+        "research_file": "plans/htn-spotify-pitch-2026-11-17.md",
+        "edits": [
+          "2026-11-17: Drum Kit added to instruments (Amir re-pitched; review screen verified, text and other values unchanged)."
+        ]
+      }
+    },
+    "beatport": {
+      "genre": "",
+      "subgenre": ""
+    },
+    "traxsource": {
+      "genre": ""
+    },
+    "bandcamp": {
+      "tags": [
+        "darkwave",
+        "dark disco",
+        "acid",
+        "electro",
+        "ebm",
+        "italo disco",
+        "berlin"
+      ]
+    },
+    "soundcloud": {
+      "genre": "Dark Disco",
+      "tags": [
+        "electro",
+        "dark disco",
+        "acid",
+        "EBM",
+        "indie dance",
+        "Berlin"
+      ]
+    },
+    "hashtags": [
+      "darkwave",
+      "darkdisco",
+      "acid",
+      "electro",
+      "ebm",
+      "italodisco",
+      "berlin"
+    ],
+    "tag_rules": {
+      "locked": "2026-11-03 (Amir)",
+      "changes": "2026-11-17 Amir: indie dance is ALLOWED again (dark disco sits inside indie dance; he does not know why he ruled it out). SoundCloud tag italo disco -> indie dance. Amir later 11-17: italo disco can stay on Bandcamp, but indie dance is the main genre word now. Darkwave tag on the Spotify pitch = on purpose, to seed the pivot to the songs so the algorithm follows the shift.",
+      "description_words_only": [
+        "dark trance atmosphere",
+        "rolling bass",
+        "303",
+        "house elements"
+      ],
+      "never": [
+        "alternative dance",
+        "trance",
+        "psytrance",
+        "house",
+        "melodic house",
+        "progressive house",
+        "techno",
+        "dark electro"
+      ],
+      "why": "Symphonic has no Darkwave subgenre, so Dark Disco there; darkwave leads in free text (Bandcamp, hashtags, bio) as the bridge to the songs. SoundCloud: electro instead of darkwave (Amir). Full Symphonic list: plans/symphonic-genre-list-2026-11-03.md"
+    }
+  },
+  "checklist": [
+    {
+      "id": "genre_tags",
+      "label": "Genre tags decided",
+      "category": "metadata",
+      "done": true,
+      "done_date": "2026-11-03",
+      "due_date": "2026-10-12",
+      "notes": ""
+    },
+    {
+      "id": "credits_confirmed",
+      "label": "All credits confirmed",
+      "category": "metadata",
+      "done": true,
+      "done_date": "2026-11-11",
+      "due_date": "2026-10-12",
+      "notes": "All roles = Amir Miller on both tracks (set at the Symphonic submit)."
+    },
+    {
+      "id": "isrc_codes",
+      "label": "ISRC codes (from distributor)",
+      "category": "metadata",
+      "done": true,
+      "done_date": "2026-11-11",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "upc_code",
+      "label": "UPC (from distributor)",
+      "category": "metadata",
+      "done": true,
+      "done_date": "2026-11-11",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "account_opened",
+      "label": "Distributor account opened",
+      "category": "distribution",
+      "done": true,
+      "done_date": "",
+      "due_date": "",
+      "notes": "Symphonic account 150405 (Starter), in use since the earlier releases."
+    },
+    {
+      "id": "release_submitted",
+      "label": "Release submitted to Symphonic",
+      "category": "distribution",
+      "done": true,
+      "done_date": "2026-11-11",
+      "due_date": "2026-10-26",
+      "notes": ""
+    },
+    {
+      "id": "distributor_approved",
+      "label": "Distributor approved",
+      "category": "distribution",
+      "done": true,
+      "done_date": "2026-11-12",
+      "due_date": "2026-11-02",
+      "notes": ""
+    },
+    {
+      "id": "bandcamp_setup",
+      "label": "Bandcamp upload + pre-order live",
+      "category": "distribution",
+      "done": true,
+      "done_date": "2026-11-13",
+      "due_date": "2026-11-16",
+      "notes": "Pre-order live 2026-11-13, EUR 4, instant track Half the Night."
+    },
+    {
+      "id": "spotify_pitch",
+      "label": "Spotify editorial pitch submitted",
+      "category": "promotion",
+      "done": true,
+      "done_date": "2026-11-17",
+      "due_date": "2026-11-06",
+      "notes": "Pitched 2026-11-17 (T-24): Half the Night, Indie Dance / Electro / Darkwave, Energetic, Synthesizer + Drum Kit, instrumental. Release Radar for followers (>7 days out). Text in platform_tags.spotify.pitch_submission."
+    },
+    {
+      "id": "presave_links",
+      "label": "Pre-save links live",
+      "category": "promotion",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "2026-12-11",
+      "notes": "2026-12-08 Amir: no pre-save. Smart link built in the night Thu 12-10 to Fri 12-11 (~00:00, from the clean Spotify URL), store links completed 09:20. Hypeddit via SymphonicMS > Marketing > Client Offerings > Access Offering (existing account, free). Bandcamp link = ?campaign=smartlink. Tick when the link is live. 12-11 ~01:40: smart link LIVE https://hypeddit.com/odz3sy (Amir clicked Create). Links now: Spotify + Bandcamp (?campaign=smartlink). Genre Indie Dance / Nu Disco. Auto-matched Apple/iTunes/Deezer/SoundCloud were wrong and removed. To add 09:20: Apple Music, Beatport, SoundCloud, YouTube + audio preview. | 12-11 14:13 (Claude, Amir signed in): added Apple Music (music.apple.com/album/half-the-night-single/6834051903), SoundCloud EP (sets/half-the-night), YouTube Music album. Saved, checked on the public page. Still to add: YouTube video after the 18:00 premiere, Beatport when listed. Audio preview not set. | 12-11 15:10: IG bio first link = hypeddit.com/odz3sy (Amir, phone; checked on the web). Bio line 'Listen: Half the Night EP 👇'. Linktree second, still shows the Farewell headline. | 12-11 15:17: smart link title = 'Half the Night EP' (was 'Half the Night'), Amir's yes. | 15:23: + YouTube (watch?v=VSlozAR-xcU). Smart link now has 6: Spotify, Bandcamp, Apple Music, SoundCloud, YouTube Music, YouTube. | 15:46: Linktree updated (top link + headline = Half the Night EP, smart link)."
+    },
+    {
+      "id": "promo_assets",
+      "label": "Promo assets prepared",
+      "category": "promotion",
+      "done": true,
+      "done_date": "2026-12-10",
+      "due_date": "",
+      "notes": "12-08: SC header live; Spotify header live (owl moon, flipped, verified on open.spotify.com); YouTube banner E loaded but NOT published (channel still shows roses). Tick when YouTube is live. | 12-10 check: YouTube still roses (not published). | 12-10: YouTube banner E LIVE (verified). All 3 banners live."
+    },
+    {
+      "id": "blog_premiere_pitch",
+      "label": "Blog premiere pitches sent",
+      "category": "promotion",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-11-09",
+      "notes": "SKIP (light lane, 2026-09-13): no premiere pitching this release."
+    },
+    {
+      "id": "early_links",
+      "label": "Early links sent to personal contacts",
+      "category": "promotion",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-11-30",
+      "notes": "Warm lane only: SC inbox contacts (attach the track natively), curators who added Farewell/The Deceiver, close friends via smart link. Weekdays for night-scene people."
+    },
+    {
+      "id": "premiere_live",
+      "label": "Blog premiere goes live",
+      "category": "promotion",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-03",
+      "notes": "SKIP (light lane): no premiere."
+    },
+    {
+      "id": "dj_promos_sent",
+      "label": "DJ promos sent (bulk)",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-21",
+      "notes": "2026-11-10 Amir (Booking chat): DJs get it AFTER release, public link, 38 DJs Mon 12-07 to Mon 12-14, max 5 IG a day. Before release only 11 show/radio hosts on the private SC link (3 days, max 3 IG a day). Drafts: plans/handovers/booking/htn-dj-promo.md; need his approval in the EP chat. Labels stay earliest. | 2026-11-11: release moved to Dec 11, so the DJ wave moves +7 days (12-14..12-21) unless the DJ promo chat sets other days.\n12-11 17:25-17:32: 4 SoundCloud show-host DMs sent by the SoundCloud chat, texts approved by Amir (Dynamic D, DJ Gerhardt, GANGHAUS, Hypnotic Groove). 12-11 ~17:35: 13 Instagram drafts pasted unsent (8 friends, 5 show hosts), Amir sends. Bulk DJ wave not sent yet.\n12-11 evening: Amir sent 12 Instagram DMs (8 friends incl. Pilatus on Spotify link; show hosts Christophe, yeshe gao, Curses, Heinrich). Kat Richmond dropped. 📅 12 Dec: Belaria + Blank Wave producers (Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo). | 12-12: 6 IG DMs sent by Amir (Belaria + Blank Wave producers Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo)."
+    },
+    {
+      "id": "platform_links",
+      "label": "All platform links collected",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-16",
+      "notes": "12-11 00:5x: Spotify live (album 3nQ67UqQQxy1nIChWgj3KL, shows as Single, P-line Indigo Children Records). Tracks: HTN 20jmbtcnHUTZ5Sbbo1VQZ2, Pinocchio 5ay3cDN20mUKdUw4U4tz28. YouTube: HTN VSlozAR-xcU, Pinocchio N-iMDe2pgbY. | 12-11 ~02:30 checked live: Apple Music DE (6834051903), Deezer, Tidal, YouTube Music. NOT yet listed: Beatport (artist page shows up to The Deceiver). Not checkable by tool: Amazon. Traxsource not seen. SoundCloud + Bandcamp flip at 09:00. | 12-11 14:10: Bandcamp released (page shows Buy), SoundCloud tracks public, Apple Music US live. Beatport + Traxsource still not listed. | 14:11 SoundCloud EP sets/half-the-night public (oEmbed 200). | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15.\n12-12: Beatport listed and added to the smart link (7 links). Traxsource pending (site down 12-12 noon)."
+    },
+    {
+      "id": "spotify_check",
+      "label": "Spotify saves / retention check",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-14",
+      "notes": "Capture from S4A within 7 days this time (Deceiver was captured at D+63). Screenshot is enough."
+    },
+    {
+      "id": "dj_followup",
+      "label": "DJ promo follow-up",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-22",
+      "notes": "2026-11-10: follow-up after release, with the public links."
+    },
+    {
+      "id": "charts_check",
+      "label": "Charts check (Beatport / Traxsource)",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-23",
+      "notes": "Beatport delivery IS on (Beatport For Starter partner selected at submit 2026-11-11, Amir). Label shows as Symphonic Starter there. Charts check is optional."
+    },
+    {
+      "id": "artist_pick_rotate",
+      "label": "Rotate Spotify Artist Pick",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2026-12-25",
+      "notes": "12-11 ~01:15: Artist Pick set to Half the Night, message \"New EP: Half the Night and Pinocchio\", background image off. Was: The Deceiver, \"The Deceiver. OUT NOW\", Deceiver background, expiry 2027-01-07. S4A message limit = 38 chars."
+    },
+    {
+      "id": "stats_review",
+      "label": "Stats review + update SI scores",
+      "category": "post_release",
+      "done": false,
+      "done_date": "",
+      "due_date": "2027-01-05",
+      "notes": ""
+    },
+    {
+      "id": "fmt_cover",
+      "label": "Cover 4000x4000, final before first submission",
+      "category": "formats",
+      "done": true,
+      "done_date": "2026-11-09",
+      "due_date": "",
+      "notes": "Final cover 3000 px JPG (not 4000) + platform sizes exported."
+    },
+    {
+      "id": "fmt_canvas",
+      "label": "Spotify Canvas, vertical 3-8s loop",
+      "category": "formats",
+      "done": true,
+      "done_date": "2026-12-10",
+      "due_date": "",
+      "notes": "12-11: BOTH tracks (Half the Night + Pinocchio) = cleaned owl Canvas videos/htn-ep/renders/canvas-half-the-night-clean_spotify.mp4 (Amir pick), verified playing in S4A Manage Canvas preview. Old no-owl Canvas removed from track 1."
+    },
+    {
+      "id": "fmt_process_reel",
+      "label": "Process reel (about T-4 days)",
+      "category": "formats",
+      "done": false,
+      "done_date": "",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "fmt_release_reel_hooks",
+      "label": "Release reel with 2-3 tested hooks",
+      "category": "formats",
+      "done": true,
+      "done_date": "",
+      "due_date": "",
+      "notes": "12-11: 7 hooks tested as trial reels. Skip rate: C 72.4, A2 85.4, B1 85.5, D 86.0, E 90.9, G 94.7, F 100. Amir picked C (Pinocchio acid hook, Half the Night title card) for the grid at 15:00. Tick when posted. | POSTED 2026-12-11 14:54 (Amir, Share to everyone on trial C): https://www.instagram.com/inch_of_shadow/reel/Dgu2lRug4wJ/ . Checked 14:56 on the web: first in the Reels grid, 123 views at share, cover = last frame. Caption approved + line 'Mixed and mastered at @ambertone.studios, Berlin.', location Berlin, audio 'Pinocchio - Inch of Shadow'."
+    },
+    {
+      "id": "fmt_shorts",
+      "label": "Both reels posted as YouTube Shorts",
+      "category": "formats",
+      "done": false,
+      "done_date": "",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "fmt_story_set",
+      "label": "Release-day story set (3 frames + link)",
+      "category": "formats",
+      "done": true,
+      "done_date": "",
+      "due_date": "",
+      "notes": "12-11: OUT NOW story = OWL version (Amir's pick, Videos chat), after reel C at 15:00, Hypeddit link sticker, OUT NOW highlight. Plus app story shares from Spotify + SoundCloud. Tick when posted. | POSTED 12-11 about 15:15 (Amir): owl OUT NOW story, link sticker 'Listen' -> hypeddit.com/odz3sy, added to the OUT NOW highlight. Web check 15:19: OUT NOW highlight is first in the row with the owl-on-moon cover (The Deceiver cover gone). The story itself was not opened from the web. | 12-12: day-2 story = release reel shared to story (own Pinocchio audio, no IG Music). Plan: Half the Night story with IG Music sticker + Hypeddit link if the track is in the library."
+    },
+    {
+      "id": "yt_render",
+      "label": "YouTube: main video rendered in 4K",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-08",
+      "due_date": "",
+      "notes": "2026-12-08: both tracks, 3840x2160, store cover, audio bit-identical to the masters (24-bit PCM). youtube/renders/12 + 13 (.mov for upload, .mkv kept) + 1080p .mov fallback for the Premiere limit."
+    },
+    {
+      "id": "yt_uploaded",
+      "label": "YouTube: file dragged into Studio (Amir)",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "",
+      "notes": "2026-12-11: Amir uploaded both 4K files as private. Half the Night VSlozAR-xcU, Pinocchio N-iMDe2pgbY."
+    },
+    {
+      "id": "yt_metadata",
+      "label": "YouTube: title, description, tags, playlists applied",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "",
+      "notes": "2026-12-11: yt_apply on 12+13: title, D2 (Listen line dropped, no smart link yet; Amir 12-10), 12 tags, made-for-kids false, playlist Half the Night EP (PLSL6vmqAtYvk, public) + Full Catalog. 12-11: 'Written and produced by Inch of Shadow.' removed on Amir's word; credit line now 'Mixed and mastered by Inch of Shadow at Ambertone Studios, Berlin.'"
+    },
+    {
+      "id": "yt_thumbnail",
+      "label": "YouTube: plain cover thumbnail uploaded",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "",
+      "notes": "2026-12-11: plain cover frames set on both."
+    },
+    {
+      "id": "yt_premiere",
+      "label": "YouTube: scheduled + Set as Premiere (Amir)",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "",
+      "notes": "2026-12-11 00:2x: set by Claude in Chrome (Amir's ask). 4K file accepted as Premiere. Half the Night 18:00 Berlin, Pinocchio 18:15 (15-min slots only). API readback: public watch pages, scheduledStartTime 18:00 / 18:15. | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15."
+    },
+    {
+      "id": "yt_end_screen",
+      "label": "YouTube: end screen imported (Amir)",
+      "category": "youtube",
+      "done": true,
+      "done_date": "2026-12-11",
+      "due_date": "",
+      "notes": "2026-12-11 ~00:25: imported from The Cure on both (Subscribe + Best for viewer, last 20 s), by Claude in Chrome on Amir's ask; reopened HTN to confirm."
+    },
+    {
+      "id": "yt_channel_day",
+      "label": "YouTube: release day on the channel (Amir)",
+      "category": "youtube",
+      "done": false,
+      "done_date": "",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "yt_shorts_link",
+      "label": "YouTube: each Short links to the full track (Amir)",
+      "category": "youtube",
+      "done": false,
+      "done_date": "",
+      "due_date": "",
+      "notes": ""
+    },
+    {
+      "id": "bandcamp_campaign_links",
+      "label": "Bandcamp linked with campaign links (SC buy link, YouTube, smart link, Linktree)",
+      "category": "post_release",
+      "done": true,
+      "done_date": "2026-11-13",
+      "due_date": "",
+      "notes": " | 12-11 15:40: YouTube descriptions of both videos now carry 'Listen: https://hypeddit.com/odz3sy' above the Bandcamp line (yt_apply --apply 12 13, Amir's yes; checked on the live pages). | 12-11 ~15:47: release-day follower message SENT by Amir (approved 8 Dec text, 56 followers)."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "metadata_filled",
+      "label": "Metadata filled (credits, genre tags)",
+      "short": "Metadata",
+      "days_before": 53,
+      "weeks_before": 7,
+      "date": "2026-10-19",
+      "category": "metadata",
+      "done": true
+    },
+    {
+      "id": "distributor_submit",
+      "label": "Submit to Symphonic",
+      "short": "Submit",
+      "days_before": 39,
+      "weeks_before": 5,
+      "date": "2026-11-02",
+      "category": "distribution",
+      "done": true
+    },
+    {
+      "id": "distributor_approved",
+      "label": "Distributor approved / live on DSPs",
+      "short": "Approved",
+      "days_before": 32,
+      "weeks_before": 4,
+      "date": "2026-11-09",
+      "category": "distribution",
+      "done": true
+    },
+    {
+      "id": "spotify_pitch",
+      "label": "Spotify editorial pitch submitted",
+      "short": "Spotify pitch",
+      "days_before": 28,
+      "weeks_before": 4,
+      "date": "2026-11-13",
+      "category": "promotion",
+      "done": true
+    },
+    {
+      "id": "blog_premiere_pitch",
+      "label": "Pitch blog premieres",
+      "short": "Blog pitch",
+      "days_before": 25,
+      "weeks_before": 3,
+      "date": "2026-11-16",
+      "category": "promotion",
+      "done": false
+    },
+    {
+      "id": "bandcamp_setup",
+      "label": "Bandcamp upload + pre-order live",
+      "short": "Bandcamp",
+      "days_before": 18,
+      "weeks_before": 2,
+      "date": "2026-11-23",
+      "category": "distribution",
+      "done": true
+    },
+    {
+      "id": "presave_promo",
+      "label": "Pre-save links + promo campaign",
+      "short": "Pre-save",
+      "days_before": 11,
+      "weeks_before": 1,
+      "date": "2026-11-30",
+      "category": "promotion",
+      "done": true
+    },
+    {
+      "id": "early_links",
+      "label": "Send early links to personal contacts",
+      "short": "Early links",
+      "days_before": 4,
+      "weeks_before": 0,
+      "date": "2026-12-07",
+      "category": "promotion",
+      "done": false
+    },
+    {
+      "id": "premiere_live",
+      "label": "Blog premiere goes live",
+      "short": "Premiere",
+      "days_before": 1,
+      "weeks_before": 0,
+      "date": "2026-12-10",
+      "category": "promotion",
+      "done": false
+    },
+    {
+      "id": "release_day",
+      "label": "Release day",
+      "short": "RELEASE",
+      "days_before": 0,
+      "weeks_before": 0,
+      "date": "2026-12-11",
+      "category": "release",
+      "done": false
+    },
+    {
+      "id": "dj_promos_sent",
+      "label": "DJ promos sent (bulk)",
+      "short": "DJ promos",
+      "days_before": -3,
+      "weeks_before": 0,
+      "date": "2026-12-14",
+      "category": "post_release",
+      "done": false,
+      "notes": "12-11 17:25-17:32: 4 SoundCloud show-host DMs sent by the SoundCloud chat, texts approved by Amir (Dynamic D, DJ Gerhardt, GANGHAUS, Hypnotic Groove). 12-11 ~17:35: 13 Instagram drafts pasted unsent (8 friends, 5 show hosts), Amir sends. Bulk DJ wave not sent yet.\n12-11 evening: Amir sent 12 Instagram DMs (8 friends incl. Pilatus on Spotify link; show hosts Christophe, yeshe gao, Curses, Heinrich). Kat Richmond dropped. 📅 12 Dec: Belaria + Blank Wave producers (Notausgang, I Promised Mom, Favio Inker, Betty, Italo Brutalo)."
+    },
+    {
+      "id": "spotify_check",
+      "label": "Spotify saves / retention check (72h)",
+      "short": "Spotify check",
+      "days_before": -3,
+      "weeks_before": 0,
+      "date": "2026-12-14",
+      "category": "post_release",
+      "done": false
+    },
+    {
+      "id": "platform_links",
+      "label": "All platform links collected",
+      "short": "Links",
+      "days_before": -5,
+      "weeks_before": 0,
+      "date": "2026-12-16",
+      "category": "post_release",
+      "done": false,
+      "notes": " | 14:11 SoundCloud EP sets/half-the-night public (oEmbed 200). | 12-11 15:21: PREMIERES CANCELLED, both videos published as normal public videos (Amir: 'we can publish YT now', 'when its on IG its officially out'). Done by Claude in Studio: Visibility > Public > Save on both. Checked logged out: public, playable, not upcoming. Before: Premiere 18:00 / 18:15.\n12-12: Beatport listed and added to the smart link (7 links). Traxsource pending (site down 12-12 noon)."
+    },
+    {
+      "id": "dj_followup",
+      "label": "DJ promo follow-up",
+      "short": "DJ follow-up",
+      "days_before": -11,
+      "weeks_before": -1,
+      "date": "2026-12-22",
+      "category": "post_release",
+      "done": false
+    },
+    {
+      "id": "charts_check",
+      "label": "Charts check (Beatport / Traxsource)",
+      "short": "Charts",
+      "days_before": -12,
+      "weeks_before": -1,
+      "date": "2026-12-23",
+      "category": "post_release",
+      "done": false
+    },
+    {
+      "id": "artist_pick_rotate",
+      "label": "Rotate Spotify Artist Pick",
+      "short": "Artist Pick",
+      "days_before": -14,
+      "weeks_before": -2,
+      "date": "2026-12-25",
+      "category": "post_release",
+      "done": false
+    },
+    {
+      "id": "stats_review",
+      "label": "Stats review + update SI contact scores",
+      "short": "Stats review",
+      "days_before": -25,
+      "weeks_before": -3,
+      "date": "2027-01-05",
+      "category": "post_release",
+      "done": false
+    }
+  ],
+  "notes": "CURRENT (2026-11-17): Half the Night EP = Half the Night + Pinocchio, Indigo Children Records ICR-003, UPC 708208624645, release Fri 2026-12-11 (stores list it as a Single with 2 tracks, on purpose). LIGHT LANE: the closing electronic chapter before the songs. STORES: Symphonic to all DSPs incl. Beatport (Beatport For Starter, write-once); SoundCloud = our own uploads only (private until Dec 11 09:00); Bandcamp pre-order live since 11-13. SPOTIFY: pitched 11-17, genres Indie Dance / Electro / Darkwave (Darkwave on purpose, seeds the pivot to the songs). Main genre word = indie dance (Amir 11-17: dark disco sits inside indie dance); italo disco stays on Bandcamp. CAMPAIGN: labels sent 13-17 Nov; show hosts 25-27 Nov (private link); DJ wave after release from Mon 12-14; Pinocchio goes to playlist curators after release (Amir yes 11-17); Bandcamp listening party Dec 11 19:00; Amplify on both tracks. CTA = FOLLOW on Spotify. SKIP: Reddit ladder, Discovery Mode. Vinyl mark parked to 2027-01-05. Day plan: plans/htn-release-day-playbook-2026-12-11.md. | HISTORY (stale, kept for the record): LIGHT LANE (decided 2026-09-13, see plans/strategy v2): the closing electronic chapter before the songs. 2-track acid/italo pair. Date 2026-11-06 may slide one week to 2026-11-13 (Amir). STORES: Symphonic to DSPs, NO Beatport (write-once, files as Techno, irrelevant for the pop phase). Bandcamp + SoundCloud lossless + Amplify (mobile app). Spotify self-pitch with wave-leaning honest tags (Italo Disco / Acid House / Electro), Symphonic genre Electronic with a subgenre other than EBM Techno. CAMPAIGN: 2-3 reels, warm SC inbox contacts, curators who added Farewell/The Deceiver (darkwave/post-punk lists first, per the Spotify neighbourhood plan). CTA everywhere = FOLLOW on Spotify (Release Radar for the first song), not just stream. SKIP: label demos, DJ waves, Reddit ladder, premieres, Discovery Mode. HARD RULE: artwork + metadata 100% final at first submission. Masters: MIXING/DONE/A Liar MIX/EXPORT/Inch of Shadow - Pinocchio Master 1.5 @ 126bpm.wav (verify final version with Amir); 127 Jam in MIXING/Jam 127 F Minor Mix. Track 2 title pending from Amir.",
+  "stage": "plan",
+  "outcomes": {
+    "stats": {},
+    "human": []
+  },
+  "lane": "light",
+  "brand": {
+    "mood": "",
+    "accents": [],
+    "title_font": "Barlow Condensed (title) + Pirata One (name), both OFL",
+    "artwork": "../Releases/Half the Night EP/Artwork & Designs/Half the ngiht EP.jpg",
+    "direction": "2026-10-09 Amir picked 2c: small black 12-inch record centred, art circle = 90% of the record (thin black rim), title + name under it. Mood M4 used in sketches, not confirmed. Art inside the circle not chosen yet. Sketch: artwork/edits/misty-night-direction-2c-sketch.jpg. | 2026-10-13 Amir: cover direction = \"D2\" sketch (round 6, artwork/edits/half-the-night-sketch-round6.jpg) for direction only: warm grey paper, embossed circle with record grooves, his silhouette (out-073) on one horizontal axis with a dithered reflection below, hawk-like ravens crossing from the reflection over his legs and out top right (dithered below the line, solid above), \"inch of shadow\" on the axis, title in wide-spaced serif caps (font not final), small technical text in the corners. Reference: A Perfect Circle \"To Whom It May Concern\". Ravens to be replaced by real ones later (own photos). | 2026-10-14 Amir: elements go AI (inked), composited locally on the D2 layout, no text, no playground filters (he adjusts in the playground later). Picks: ravens = AI final sheet B plus 3 birds from sheet A; swan = black swan B, Amir picked the BLACK swan (B) 2026-10-14; the violet swan is set aside. Out: sun, moon, hourglass, cricket. Exports: artwork/edits/half-the-night-r14-swan-black.png, -swan-violet1.png, -swan-violet2.png (1080 px; r13 had a wrong raven over him, fixed in r14: every bird keeps its draft position and direction, A birds only away from him). AI records: generated_images/imagine/pinocchio-single_20261014-0342*/0343*/0344*.json. | 2026-11-09 FINAL: 90s noir cover, 1a with red owl moon, ivory trees, purple hill; Amir's Canva version with extra grain, 3000x3000 RGB JPG. Decisions: plans/half-the-night-cover-direction-noir.md.",
+    "usage": "2026-10-09 Amir: record cover (2c) = DSPs only (Spotify, Apple Music, all stores via Symphonic). Instagram, other social media and SoundCloud = the art alone, full square, no record. So the art must work full-bleed square AND as the 90% circle.",
+    "playground": {
+      "base": "artwork/edits/half-the-night-r27-reflection-only.png",
+      "title": "HALF THE NIGHT",
+      "name": "inch of shadow",
+      "versions": [
+        {
+          "name": "1",
+          "saved": "2026-10-14 01:54",
+          "state": {
+            "accent": "",
+            "hidden": {
+              "title": {},
+              "name": {
+                "snell-roundhand": 1,
+                "editorial-new": 1,
+                "matthews-thin": 1,
+                "thor": 1,
+                "fraunces": 1,
+                "american-typewriter": 1,
+                "didot": 1,
+                "optima": 1,
+                "gloock": 1,
+                "bodoni-72-bold": 1,
+                "marcellus": 1,
+                "cat-neuzeit": 1,
+                "futura-itc-franklin-gothic-gill-sans-neuzeit-s": 1,
+                "jost-light": 1,
+                "impact": 1,
+                "ocr-b-marvin-visions": 1,
+                "gill-sans": 1,
+                "clarendon-stencil-lettering": 1,
+                "mohave": 1,
+                "switzer": 1,
+                "baskerville-italic": 1
+              },
+              "micro": {}
+            },
+            "lookHidden": {},
+            "pg-look": "riso",
+            "pg-look-amt": "60",
+            "pg-look-scale": "1",
+            "pg-look-blend": "multiply",
+            "pg-mood": "M4",
+            "pg-bri": "100",
+            "pg-con": "115",
+            "pg-grain": "23",
+            "pg-accent-on": "both",
+            "pg-title": "HALF THE NIGHT",
+            "pg-title-show": "mac",
+            "pg-title-font": "f-impact-100",
+            "pg-title-size": "68",
+            "pg-title-track": "6",
+            "pg-title-caps": true,
+            "pg-name": "inch of shadow",
+            "pg-name-show": "mac",
+            "pg-name-font": "f-cat-eckmann-0",
+            "pg-name-size": "49",
+            "pg-name-track": "13",
+            "pg-name-caps": false,
+            "pg-hue": "180",
+            "pg-sat": "250",
+            "pg-sep": "0",
+            "pg-blur": "0",
+            "pg-inv": false,
+            "pg-tint": "#609071",
+            "pg-tint-amt": "60",
+            "pg-tint-mode": "color",
+            "pg-duo-d": "#0f0d0c",
+            "pg-duo-l": "#d6d1c8",
+            "pg-duo-amt": "0",
+            "pg-vig": "0",
+            "pg-micro": false,
+            "pg-micro-show": "all",
+            "pg-micro-font": "f-ocr-b-marvin-visions-0"
+          }
+        },
+        {
+          "name": "2",
+          "saved": "2026-10-14 01:54",
+          "state": {
+            "accent": "",
+            "hidden": {
+              "title": {},
+              "name": {
+                "snell-roundhand": 1,
+                "editorial-new": 1,
+                "matthews-thin": 1,
+                "thor": 1,
+                "fraunces": 1,
+                "american-typewriter": 1,
+                "didot": 1,
+                "optima": 1,
+                "gloock": 1,
+                "bodoni-72-bold": 1,
+                "marcellus": 1,
+                "cat-neuzeit": 1,
+                "futura-itc-franklin-gothic-gill-sans-neuzeit-s": 1,
+                "jost-light": 1,
+                "impact": 1,
+                "ocr-b-marvin-visions": 1,
+                "gill-sans": 1,
+                "clarendon-stencil-lettering": 1,
+                "mohave": 1,
+                "switzer": 1,
+                "baskerville-italic": 1
+              },
+              "micro": {}
+            },
+            "lookHidden": {},
+            "pg-look": "riso",
+            "pg-look-amt": "60",
+            "pg-look-scale": "1",
+            "pg-look-blend": "multiply",
+            "pg-mood": "M4",
+            "pg-bri": "100",
+            "pg-con": "115",
+            "pg-grain": "23",
+            "pg-accent-on": "both",
+            "pg-title": "HALF THE NIGHT",
+            "pg-title-show": "mac",
+            "pg-title-font": "f-impact-100",
+            "pg-title-size": "68",
+            "pg-title-track": "6",
+            "pg-title-caps": true,
+            "pg-name": "inch of shadow",
+            "pg-name-show": "mac",
+            "pg-name-font": "f-cat-eckmann-0",
+            "pg-name-size": "49",
+            "pg-name-track": "13",
+            "pg-name-caps": false,
+            "pg-hue": "180",
+            "pg-sat": "250",
+            "pg-sep": "0",
+            "pg-blur": "0",
+            "pg-inv": false,
+            "pg-tint": "#609071",
+            "pg-tint-amt": "60",
+            "pg-tint-mode": "color",
+            "pg-duo-d": "#0f0d0c",
+            "pg-duo-l": "#d6d1c8",
+            "pg-duo-amt": "100",
+            "pg-vig": "0",
+            "pg-micro": false,
+            "pg-micro-show": "all",
+            "pg-micro-font": "f-ocr-b-marvin-visions-0"
+          }
+        },
+        {
+          "name": "4",
+          "saved": "2026-10-14 14:07",
+          "state": {
+            "accent": "",
+            "hidden": {
+              "title": {},
+              "name": {
+                "snell-roundhand": 1,
+                "editorial-new": 1,
+                "matthews-thin": 1,
+                "thor": 1,
+                "fraunces": 1,
+                "american-typewriter": 1,
+                "didot": 1,
+                "optima": 1,
+                "gloock": 1,
+                "bodoni-72-bold": 1,
+                "marcellus": 1,
+                "cat-neuzeit": 1,
+                "futura-itc-franklin-gothic-gill-sans-neuzeit-s": 1,
+                "jost-light": 1,
+                "impact": 1,
+                "ocr-b-marvin-visions": 1,
+                "gill-sans": 1,
+                "clarendon-stencil-lettering": 1,
+                "mohave": 1,
+                "switzer": 1,
+                "baskerville-italic": 1
+              },
+              "micro": {}
+            },
+            "lookHidden": {},
+            "pg-look": "riso",
+            "pg-look-amt": "60",
+            "pg-look-scale": "1",
+            "pg-look-blend": "multiply",
+            "pg-mood": "A",
+            "pg-bri": "100",
+            "pg-con": "115",
+            "pg-grain": "23",
+            "pg-accent-on": "both",
+            "pg-title": "HALF THE NIGHT",
+            "pg-title-show": "mac",
+            "pg-title-font": "f-impact-100",
+            "pg-title-size": "68",
+            "pg-title-track": "6",
+            "pg-title-caps": true,
+            "pg-name": "inch of shadow",
+            "pg-name-show": "mac",
+            "pg-name-font": "f-unifraktur-cook-0",
+            "pg-name-size": "49",
+            "pg-name-track": "13",
+            "pg-name-caps": false,
+            "pg-hue": "180",
+            "pg-sat": "250",
+            "pg-sep": "0",
+            "pg-blur": "0",
+            "pg-inv": false,
+            "pg-tint": "#609071",
+            "pg-tint-amt": "60",
+            "pg-tint-mode": "color",
+            "pg-duo-d": "#0f0d0c",
+            "pg-duo-l": "#d6d1c8",
+            "pg-duo-amt": "100",
+            "pg-vig": "0",
+            "pg-micro": false,
+            "pg-micro-show": "all",
+            "pg-micro-font": "f-ocr-b-marvin-visions-0"
+          }
+        },
+        {
+          "name": "5 last work Oct 17",
+          "saved": "2026-11-03 20:14",
+          "state": {
+            "accent": "",
+            "hidden": {
+              "title": {},
+              "name": {
+                "snell-roundhand": 1,
+                "editorial-new": 1,
+                "matthews-thin": 1,
+                "thor": 1,
+                "fraunces": 1,
+                "american-typewriter": 1,
+                "didot": 1,
+                "optima": 1,
+                "gloock": 1,
+                "bodoni-72-bold": 1,
+                "marcellus": 1,
+                "cat-neuzeit": 1,
+                "futura-itc-franklin-gothic-gill-sans-neuzeit-s": 1,
+                "jost-light": 1,
+                "impact": 1,
+                "ocr-b-marvin-visions": 1,
+                "gill-sans": 1,
+                "clarendon-stencil-lettering": 1,
+                "mohave": 1,
+                "switzer": 1,
+                "baskerville-italic": 1
+              },
+              "micro": {}
+            },
+            "lookHidden": {},
+            "pg-look": "pixel",
+            "pg-look-amt": "62",
+            "pg-look-scale": "1",
+            "pg-look-blend": "multiply",
+            "pg-mood": "A",
+            "pg-bri": "100",
+            "pg-con": "115",
+            "pg-grain": "23",
+            "pg-accent-on": "both",
+            "pg-title": "HALF THE NIGHT",
+            "pg-title-show": "mac",
+            "pg-title-font": "f-impact-100",
+            "pg-title-size": "68",
+            "pg-title-track": "6",
+            "pg-title-y": "968",
+            "pg-title-caps": true,
+            "pg-name": "inch of shadow",
+            "pg-name-show": "mac",
+            "pg-name-font": "f-unifraktur-cook-0",
+            "pg-name-size": "49",
+            "pg-name-track": "13",
+            "pg-name-caps": false,
+            "pg-hue": "180",
+            "pg-sat": "250",
+            "pg-sep": "22",
+            "pg-blur": "0",
+            "pg-inv": false,
+            "pg-tint": "#a1ddb6",
+            "pg-tint-amt": "81",
+            "pg-tint-mode": "color",
+            "pg-duo-d": "#0f0d0c",
+            "pg-duo-l": "#d6d1c8",
+            "pg-duo-amt": "100",
+            "pg-vig": "0",
+            "pg-acl-on": true,
+            "pg-acl-amt": "100",
+            "pg-acl-recolour": false,
+            "pg-c60": "#d6d1c8",
+            "pg-c30": "#0f0d0c",
+            "pg-c10": "#ce9646",
+            "pg-c-on": false,
+            "pg-c-amt": "100",
+            "pg-g-thirds": true,
+            "pg-g-golden": true,
+            "pg-g-centre": true,
+            "pg-g-safe": false
+          }
+        },
+        {
+          "name": "last no charter",
+          "saved": "2026-11-03 20:36",
+          "state": {
+            "accent": "#6B5E8C",
+            "hidden": {
+              "title": {},
+              "name": {
+                "snell-roundhand": 1,
+                "editorial-new": 1,
+                "matthews-thin": 1,
+                "thor": 1,
+                "fraunces": 1,
+                "american-typewriter": 1,
+                "didot": 1,
+                "optima": 1,
+                "gloock": 1,
+                "bodoni-72-bold": 1,
+                "marcellus": 1,
+                "cat-neuzeit": 1,
+                "futura-itc-franklin-gothic-gill-sans-neuzeit-s": 1,
+                "jost-light": 1,
+                "impact": 1,
+                "ocr-b-marvin-visions": 1,
+                "gill-sans": 1,
+                "clarendon-stencil-lettering": 1,
+                "mohave": 1,
+                "switzer": 1,
+                "baskerville-italic": 1
+              },
+              "micro": {}
+            },
+            "lookHidden": {},
+            "pg-look": "pixel",
+            "pg-look-amt": "58",
+            "pg-look-scale": "1",
+            "pg-look-blend": "multiply",
+            "pg-mood": "A",
+            "pg-bri": "100",
+            "pg-con": "116",
+            "pg-grain": "13",
+            "pg-accent-on": "both",
+            "pg-title": "HALF THE NIGHT",
+            "pg-title-show": "mac",
+            "pg-title-font": "f-impact-100",
+            "pg-title-size": "68",
+            "pg-title-track": "6",
+            "pg-title-y": "949",
+            "pg-title-caps": true,
+            "pg-name": "inch of shadow",
+            "pg-name-show": "mac",
+            "pg-name-font": "f-unifraktur-cook-0",
+            "pg-name-size": "49",
+            "pg-name-track": "13",
+            "pg-name-caps": false,
+            "pg-hue": "180",
+            "pg-sat": "250",
+            "pg-sep": "22",
+            "pg-blur": "0",
+            "pg-inv": false,
+            "pg-tint": "#7c3885",
+            "pg-tint-amt": "42",
+            "pg-tint-mode": "color",
+            "pg-duo-d": "#0f0d0c",
+            "pg-duo-l": "#d6d1c8",
+            "pg-duo-amt": "100",
+            "pg-vig": "0",
+            "pg-c60": "#d6d1c8",
+            "pg-c30": "#0f0d0c",
+            "pg-c10": "#ce9646",
+            "pg-c-on": false,
+            "pg-c-amt": "100",
+            "pg-g-thirds": true,
+            "pg-g-golden": true,
+            "pg-g-centre": true,
+            "pg-g-safe": false
+          }
+        }
+      ],
+      "axis_y": 443
+    }
+  },
+  "paused": {
+    "since": "2026-11-02",
+    "by": "Amir",
+    "note": "Pinocchio was NOT released on 2026-11-06. Paused 2026-11-02; resumed 2026-11-08 as the Half the Night EP with a new release date, 2026-12-04 (Amir)."
+  },
+  "release_date_history": [
+    "2026-11-11 Amir (Symphonic chat): moved 2026-12-04 -> 2026-12-11. Symphonic's end-of-year cut-off for Dec 4 was Nov 6; Dec 5-29 releases need a submit by Nov 20. Bandcamp Friday dropped (saves <1 EUR on all-time BC numbers). Source: Symphonic help article 'End-of-year deadlines and content cut-off 2026' (2026-10-27) https://support.symdistro.com/hc/en-us/articles/360035571331-End-of-year-deadlines-and-content-cut-off-2026"
+  ],
+  "bandcamp_campaign_links": {
+    "sc-buy": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=sc-buy",
+    "sc-inbox": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=sc-inbox",
+    "sc-desc": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=sc-desc",
+    "sc-mix": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=sc-mix",
+    "yt-desc": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=yt-desc",
+    "ig-bio": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=ig-bio",
+    "ig-story": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=ig-story",
+    "smartlink": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=smartlink",
+    "outreach": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=outreach",
+    "bc-friday": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=bc-friday",
+    "press": "https://inchofshadow.bandcamp.com/album/half-the-night?campaign=press"
+  }
+}

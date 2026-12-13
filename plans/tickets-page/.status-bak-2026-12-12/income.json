@@ -1,0 +1,64 @@
+{
+ "area": "Income",
+ "asked": "2026-12-08",
+ "answered_by": "💶 Income parent chat",
+ "answered_at": "2026-12-08",
+ "how": "Filled in by this area's parent chat for the master tickets page (System 113). For every ticket set still_right to true or false (are the board's status, who, bucket and next step still right today), chat to 'parent' or to the title of the side chat that holds the ticket, and change to one short line on what is different now (empty when nothing is). Set answered_by and answered_at. Change nothing else: this is a report. Only the System chat writes the boards.",
+ "tickets": [
+  {
+   "ticket": "Income 5",
+   "label": "Radar weekly run",
+   "board_status": "in-progress",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Read the 11-21 weekly reports for value per profile, then Amir keeps or trims the weekly list",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Income 11",
+   "label": "Radar niche re-run",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir: tuned-keyword re-run (~$7) yes or close",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Income 6",
+   "label": "Reddit API access",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir files the request only if the radar needs Reddit comments",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Income 9",
+   "label": "Festival calls radar",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir: move to 🎧 Booking or keep",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Income 14",
+   "label": "Symphonic label income",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "find real income examples before anything else",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  }
+ ]
+}

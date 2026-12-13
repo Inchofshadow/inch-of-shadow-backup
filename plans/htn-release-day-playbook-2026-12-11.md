@@ -18,9 +18,9 @@ Sources: release file (`distribution`, `checklist`, `timeline`) · `plans/half-t
 | Item | Where | Who | Done-check |
 |---|---|---|---|
 | ✅ done 11-13 · Bandcamp pre-order published | https://inchofshadow.bandcamp.com/edit_album?id=2458881269 | 🙋 🌐 | album page opens without login; URL written to release file `platform_links.bandcamp` |
-| ✅ done · Bandcamp listening party scheduled for Dec 11 19:00 (announced, 54 notified) | release edit page > Listening Party | 🙋 🌐 | party shows on the album page with the Dec 11 time |
+| ❌ CANCELLED 12-08 · ✅ done · Bandcamp listening party scheduled for Dec 11 19:00 (announced, 54 notified) | release edit page > Listening Party | 🙋 🌐 | party shows on the album page with the Dec 11 time |
 | ✅ done 11-13 · `bandcamp_links.py` run for HTN (needs `platform_links.bandcamp` filled first, the script reads it from there) | `python3 bandcamp_links.py pinocchio-single` · then `--write` | 🎃 | `bandcamp_campaign_links` key in the release file has `sc-buy` + `sc-desc` |
-| Smart link / pre-save built (Hypeddit via SymphonicMS > Marketing > Client Offerings) | SymphonicMS | 🙋 + 🎃 🌐 | smart-link URL written to the release file |
+| ⏭️ MOVED 12-08 (Amir): no pre-save; smart link built in the night Thu-Fri, see ~00:00 below | | | |
 | Spotify pitch sent (needs 7+ days: latest ~Dec 2) | Spotify for Artists > upcoming release | 🎃 drafts · 🙋 sends 🌐 | pitch shows "submitted" in S4A |
 | Spotify Canvas uploaded (per track, after the release shows in S4A) + Spotify artist header | S4A; files in `Releases/Half the Night EP/Artwork & Designs/Platform sizes/Banners/` and `videos/htn-ep/renders/` | 🙋 🌐 | Canvas plays on the track in S4A preview |
 | YouTube 4K video uploaded + Premiere scheduled for Dec 11 | YouTube Studio (release file checklist `yt_*`) | 🎃 renders · 🙋 uploads | Premiere card shows the Dec 11 time |
@@ -36,19 +36,22 @@ Sources: release file (`distribution`, `checklist`, `timeline`) · `plans/half-t
 | day | Reel caption approved in the main EP chat (Mosseri checklist run on the plan) | main 🎵 Release EP chat · `docs/brand/mosseri-guide.md` | 🎃 drafts · 🙋 approves | his "yes" quoted in the EP handover |
 | day | Hashtag set for the reel: max 5 in IG's own field, from release file `platform_tags.hashtags` | release file | 🎃 | 5 picked, written next to the caption |
 | day | Story frames + sticker plan ready, text approved in the main EP chat | main EP chat | 🎃 builds · 🙋 approves | files listed in `htn-ep-content.md` |
-| day | Spotify Artist Pick line (140 chars) approved in the main EP chat | main EP chat | 🎃 drafts · 🙋 approves | approved text quoted in the EP handover |
+| day | Spotify Artist Pick line (38 chars max, checked 12-11) approved in the main EP chat | main EP chat | 🎃 drafts · 🙋 approves | approved text quoted in the EP handover |
 | day | Bandcamp release-day follower message approved (old draft in `bc06-nov6-half-the-night.md` needs a rewrite, see ⚠️) | main EP chat | 🎃 drafts · 🙋 approves | approved text quoted in the EP handover |
-| day | Listening-party lines (one per track, his words: `[AMIR]` gaps in `bc06-nov6-half-the-night.md`) | main EP chat | 🙋 | both lines approved |
+| ❌ CANCELLED 12-08 · day | Listening-party lines (one per track, his words: `[AMIR]` gaps in `bc06-nov6-half-the-night.md`) | main EP chat | 🙋 | both lines approved |
 | day | SoundCloud restore pack: the exact field values for both tracks + EP, in one block, ready to paste | this file, section "SC restore pack" below | 🎃 | values match the release file |
 | evening | Delete old IG stories that say "out soon" / pre-save, if any | IG app | 🙋 | none left in his story tray |
 | ~00:00 | Spotify goes live. Quiet steps only: grab the clean Spotify URL (strip `?si=`) | open.spotify.com | 🙋 or 🎃 🌐 | clean URL in release file `platform_links.spotify` |
 | ~00:00 | Pin Spotify Artist Pick with the approved line | S4A > Profile > Artist Pick | 🙋 🌐 | Pick shows on the profile |
-| ~00:00 | Hypeddit: Source -> the Spotify URL | Hypeddit | 🙋 🌐 | smart link page shows the right cover + title |
+| ~00:00 | **Smart link built** (12-08 plan): SymphonicMS > Marketing > Client Offerings > Hypeddit > Access Offering > New Smart Link > Create Smart Link, Source = the clean Spotify URL. Amir signs in to Symphonic; publish = his click | Hypeddit | 🙋 + 🎃 🌐 | smart link page shows the right cover + title; URL in the release file |
 | night | DO NOT: SoundCloud public, Amplify, IG reel/stories, DJ messages | | | |
 
 ---
 
 ## Fri Dec 11: release day
+
+
+> **Timing changed 12-11 (Amir):** nothing flipped at 09:00. Bandcamp release + SoundCloud public go **quietly at 14:00**; Claude holds Chrome about 14:00-14:30 for the SC restore, campaign links and smart link stores, and must be out before the 15:13 Instagram session. Announcement = **15:00**: SC pin + Amplify, release reel, OUT NOW story. Premieres 18:00 / 18:15.
 
 | Time | Step | Where | Who | Done-check |
 |---|---|---|---|---|
@@ -64,13 +67,13 @@ Sources: release file (`distribution`, `checklist`, `timeline`) · `plans/half-t
 | 09:30 | Linktree: HTN + smart link on top, direct track links below | linktr.ee/inchofshadow | 🙋 🌐 | top entry = HTN |
 | 09:30 | IG bio link 1 = smart link (Edit profile = his hands only, rule 10) | IG app | 🙋 | bio shows the smart link |
 | 09:30 | Bandcamp follower message, approved text only (if followers were not already notified at publish) | Bandcamp > Tools > message followers | 🙋 🌐 | sent count noted in `handovers/socials/bandcamp.md` |
-| 09:30 | YouTube: Premiere / video live on the channel; description has the `yt-desc` Bandcamp link | YouTube Studio | 🙋 | video public |
+| 18:00 / 18:15 (set 12-11) | YouTube: Premiere / video live on the channel; description has the `yt-desc` Bandcamp link | YouTube Studio | 🙋 | video public |
 | afternoon | Collect late store links; record all in the release file; restart Release Manager | release file · RM | 🎃 | RM /release page shows the links |
-| 18:15 | Before Share: Mosseri checklist done; location Berlin; tag/collab (@ambertone.studios if used, verified handles only); rename audio to "Half the Night - Inch of Shadow" | IG app | 🙋 | all 3 ticked |
-| 18:30 | **Release reel** on the grid, approved caption only | IG app | 🙋 | reel live |
-| 18:30-18:40 | **Stories** right after the reel (link sticker = smart link or `ig-story` Bandcamp link), approved frames only | IG app | 🙋 | stories live within 10 min of the reel |
-| 18:30-19:30 | Reply window: comments + DMs | IG app | 🙋 | |
-| 19:00 ⚠️ | **Bandcamp listening party** (planned 19:00 = 10:00 Pacific), be there 30 min early with the approved welcome line. Clashes with the reel hour, see ⚠️ | album page | 🙋 | party ran; attendee count noted in the bandcamp handover |
+| 14:45 | Before Share: Mosseri checklist done; location Berlin; tag/collab (@ambertone.studios if used, verified handles only); rename audio to "Half the Night - Inch of Shadow" | IG app | 🙋 | all 3 ticked |
+| 15:00 (moved 12-11, Amir: followers' Friday peak 15:00-18:00) | **Release reel** on the grid, approved caption only | IG app | 🙋 | reel live |
+| 15:00-15:10 | **Stories** right after the reel (link sticker = smart link or `ig-story` Bandcamp link), approved frames only | IG app | 🙋 | stories live within 10 min of the reel |
+| 15:00-16:00 | Reply window: comments + DMs | IG app | 🙋 | |
+| ❌ CANCELLED 12-08 · 19:00 ⚠️ | **Bandcamp listening party** (planned 19:00 = 10:00 Pacific), be there 30 min early with the approved welcome line. Clashes with the reel hour, see ⚠️ | album page | 🙋 | party ran; attendee count noted in the bandcamp handover |
 
 ### SC restore pack (values only, from the release file)
 
@@ -115,7 +118,7 @@ Sources: release file (`distribution`, `checklist`, `timeline`) · `plans/half-t
 ## ⚠️ Conflicts and missing inputs (listed, not fixed)
 
 **Timing**
-- ⚠️ Listening party is ANNOUNCED for 19:00, so it stays. The reel's 18:30-19:30 reply hour clashes: move the reel to 17:30, or accept the overlap. Question to Amir (main EP chat).
+- ❌ CANCELLED 2026-12-08: listening party deleted on Bandcamp (Amir). No clash any more; the reel keeps 18:30.
 - ⚠️ The Bandcamp follower message draft in `plans/bc06-nov6-half-the-night.md` says "It is Bandcamp Friday": wrong for Dec 11 (Bandcamp Friday is Dec 4). It also still has `[AMIR]` gaps.
 - ✅ SETTLED 11-13 (published publicly, followers notified at pre-order). Was: Amir doesn't want followers notified early; the "publish private" option is still unchecked (EP handover, parked uploads chat). If the album stays private, the party cannot be scheduled (it needs a public page).
 - ⚠️ `plans/release-day-playbook.md` A1 says "verify Bandcamp auto-flipped from pre-order to live"; the release file says Bandcamp does NOT auto-release. Release file wins.
@@ -132,12 +135,12 @@ Sources: release file (`distribution`, `checklist`, `timeline`) · `plans/half-t
 - ⚠️ `platform_links`: Bandcamp ✅ set 11-13 (+ campaign links). Still empty: Spotify, Apple, Beatport, SC public, smart link.
 - ⚠️ No smart-link field or URL exists in the release file (smart link not built).
 - ⚠️ SC UPC field: "if SC offers a field" is unverified.
-- ⚠️ SC label line: the restore list adds a separate "Indigo Children Records · ICR-003" line; the SEO pass proposes adding it to the end of a new first line instead, and that first line still waits on his OK. Pick one before Dec 11.
+- ✅ SC label line SETTLED 2026-12-08 (Amir, main EP chat: "Keep the label"): on Dec 11 both tracks get the first line `Half the Night EP · out 11 December 2026 · Indigo Children Records ICR-003`, then a blank line, then the approved description unchanged. This replaces the separate "Indigo Children Records · ICR-003" line on the restore list.
 - ⚠️ SC downloads on/off once public: open (upload pack).
 - ⚠️ Release-file `notes` field is stale: "NO Beatport", "SKIP DJ waves", date 2026-11-06. Beatport IS on, DJ wave IS planned.
 
 **Texts in his voice with no approved version on disk**
-- ⚠️ Reel caption, story frames text, Artist Pick line, Bandcamp release-day message, party welcome + track lines, SC first line. All need his OK in the main EP chat.
+- ⚠️ Reel caption, story frames text, Artist Pick line, Bandcamp release-day message, SC first line (party lines dropped 12-08). All need his OK in the main EP chat.
 - ⚠️ The 38 post-release DJ drafts are not approved (the 11-11 approval covered only the 11 show hosts + 7 label drafts).
 
 **Content / assets**

@@ -27,12 +27,13 @@ only when a tool clearly beats the kept one.
 | Photo shoot | FILMGRAB (the light) | Cosmos (poses, places) | ShotDeck, one month (one exact light) |
 | Reel / music video | FILMGRAB (a film's language) | Cosmos | Directors' Library (how a campaign was shot) |
 | Logo / wordmark | Fonts In Use | Are.na | Letterform Archive |
+| Canvas / visualizer / mood loop (moving footage, added 2026-12-07) | [Pexels Videos](https://www.pexels.com/videos/) (modern, 4K, vertical filter) | [Prelinger Archives](https://archive.org/details/prelinger) (old film, only films with the public domain label) | - |
 
 **Paid, only for a job that needs it:** [ShotDeck](https://shotdeck.com), $12.95 a month: FILMGRAB searchable by light, colour and lens. One month when a shoot needs one exact light.
 
 **Saved for special jobs:** [Directors' Library](https://directorslibrary.com), [Letterform Archive](https://oa.letterformarchive.org), [Library of Congress free to use](https://www.loc.gov/free-to-use/), [Getty Open Content](https://www.getty.edu/projects/open-content-program/), [Magnum Photos](https://www.magnumphotos.com), [Atlas Obscura Berlin](https://www.atlasobscura.com/things-to-do/berlin-germany) (location scouting for a shoot: 173 unusual Berlin places; picked by Amir 2026-10-13 from @fakeplasticbrands' list, R-007).
 
-**Checked and dropped:** Huemint (the colours are decided in the brand), Same Energy (cheaper results than Cosmos), CARI (consumer-design eras, not his world), Savee, Kosmik (shut down May 2026), Godly (now a tech-design feed), AIGA Eye on Design (nothing new since 2022), Archive Design (an empty page), Mograph Encyclopedia (a 7-entry blog).
+**Checked and dropped:** Huemint (the colours are decided in the brand), Same Energy (cheaper results than Cosmos), CARI (consumer-design eras, not his world), Savee, Kosmik (shut down May 2026), Godly (now a tech-design feed), AIGA Eye on Design (nothing new since 2022), Archive Design (an empty page), Mograph Encyclopedia (a 7-entry blog). Moving footage, checked 2026-12-06: Pixabay (same licence type and same job as Pexels), Mixkit (two licences per clip, pushes a paid plan), Coverr (AI clips mixed in), Canva stock video (licensed only inside a Canva design), Open Images (nothing new since 2016), Clip.Cafe and YARN (clips cut from commercial films), MyRetroTVs (plays YouTube videos of old TV), SkylineWebcams (its terms forbid making videos from it), MoeWalls (no licence found). Not verified, so not used: Library of Congress National Screening Room, Videvo, Dareful.
 
 ## Rights, in one line
 
@@ -41,6 +42,13 @@ public domain or rights-free sources (Public Domain Review with its labels, Libr
 Congress free to use, Getty Open Content) may go into published work. A film still is a
 blueprint, never material: no AI turns him into a character inside a still (his face is
 never changed by AI, `frame.md`), and a near-copy of a frame is never published.
+
+Moving footage for published work (added 2026-12-07): Pexels Videos under
+[its licence](https://www.pexels.com/license/) (never a clip raw or only cropped or graded,
+always combined with our music, type or edit) and Prelinger films that carry the public
+domain label ([their rights page](https://www.panix.com/~footage/prelarch.html): 1,876 of
+10,573 films on 2026-12-06, mostly the older standard-definition transfers). For film,
+"PD U.S." alone is not enough.
 
 ## How a reference search runs (Amir does not browse)
 

@@ -49,14 +49,14 @@ The model that works:
 
 Saves are the single most important signal on Spotify and SoundCloud. (YouTube works differently: it ranks on satisfaction-weighted watch time and how clicks hold up, see youtube/PLAYBOOK.md.) A save tells the algorithm "this person wants to hear this again." That triggers compound growth across Discover Weekly, Release Radar, Radio, Daily Mix.
 
-**Benchmarks:**
+**Benchmarks:** [REFUTED 2026-12-12: the numbers below are vendor claims, Spotify publishes none; see research-growth-routes-2026-12.md, Creator tips]
 - Save rate 20%+ = excellent (Spotify pushes aggressively)
 - Save rate 10-20% = good (steady algorithmic lift)
 - Save rate below 5% = algorithm won't self-amplify
 - Repeat-listen ratio above 1.5 = strong signal
 - Heuristic for Discover Weekly trigger: ~2,500 streams + 250 saves in first 1-3 weeks
 
-In 2026, Spotify weights save rate and repeat-listen ratio roughly 3x higher than raw stream volume when deciding what to push into Discover Weekly and Release Radar (Chartlex, 1,200+ campaign data).
+In 2026, Spotify weights save rate and repeat-listen ratio roughly 3x higher than raw stream volume when deciding what to push into Discover Weekly and Release Radar (Chartlex, 1,200+ campaign data). [REFUTED 2026-12-12: no source for a 3x weight; see research-growth-routes-2026-12.md, Creator tips]
 
 Always tell fans explicitly: "Save this track on Spotify" — not just "stream it."
 
@@ -220,7 +220,7 @@ Flag tracks as priority. Spotify boosts them in Radio, Autoplay, Daily Mix in ex
 
 **Eligibility:** ~5,000-25,000 monthly listeners. Available via Symphonic.
 **Results (Spotify official):** 100-200% stream increase, +50% saves, +44% playlist adds, +37% follows.
-**When to activate:** Save rate 10%+ on the track. Test release 2 or 3, not release 1.
+**When to activate:** Save rate 10%+ on the track. Test release 2 or 3, not release 1. [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 
 ### Spotify Marquee (Paid, from Release 2+)
 
@@ -586,7 +586,7 @@ Reddit:
 
 ```
 Instagram: 2-3 Reels per week using the track (different angles)
-Spotify: Check save rate daily. If >15%: activate Meta ads. If <10%: improve content first.
+Spotify: Check save rate daily. If >15%: activate Meta ads. If <10%: improve content first. [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 SoundCloud: Activate repost exchanges (stagger across 3-4 days)
 YouTube: 1-2 more Shorts from the release content session
 Bandcamp: Share press coverage in updates

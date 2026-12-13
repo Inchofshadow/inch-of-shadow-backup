@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Songs Era Plan</title>
+<meta name="claude:search" content="The plan for the songs era of Inch of Shadow from December 2026, kept at a high level. One road with three phases (Transformation with its stages Prepare, Warm and Heat, then First song, then Rhythm). Under each step sit the big decisions taken there, which the reader answers; answers are saved. Then the work in seven lines. Tickets, smaller questions, the release year, the content week and all other detail are folded at the bottom. Also called the transformation plan or the songs era roadmap.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Layout: one short column. A brand band (warm black to platinum) names the three phases; under it the same
+   gradient runs down as a rail, one stop per step, with the decisions of that step inside it. All detail is folded. */
+:root{
+  --bg:#F4F1EC; --surface:#EAE4D9; --ink:#0F0D0C; --muted:#5F5850; --line:#CFC7BA;
+  --accent:#7A5A1E; --accent-soft:#E6D8B8;
+  --shade:#0F0D0C; --light:#D6D1C8;
+  --ok:#2C6A48; --wait:#8A5E00; --now:#9B2C2C; --park:#6A6470;
+  --display:"Marcellus","Cormorant Garamond",Georgia,serif;
+  --body:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F0D0C; --surface:#1B1816; --ink:#D6D1C8; --muted:#9E9A93; --line:#322D29;
+  --accent:#D8C39A; --accent-soft:#3A3122;
+  --ok:#72BF90; --wait:#E0AD3A; --now:#E8746A; --park:#A199A8; --shade:#2A2623; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F0D0C; --surface:#1B1816; --ink:#D6D1C8; --muted:#9E9A93; --line:#322D29;
+  --accent:#D8C39A; --accent-soft:#3A3122;
+  --ok:#72BF90; --wait:#E0AD3A; --now:#E8746A; --park:#A199A8; --shade:#2A2623; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 72px;display:grid;gap:32px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:.01em}
+h2{font-size:clamp(24px,4.4vw,32px);line-height:1.15}
+h3{font-size:20px;line-height:1.25}
+p{margin:0;max-width:66ch}
+a{color:var(--accent)}
+.eyebrow{font:500 12px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:18px;line-height:1.5}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.src{font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
+.stack{display:grid;gap:14px}
+.stack-s{display:grid;gap:8px}
+header.top{display:grid;gap:14px}
+.status{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;font-weight:500;white-space:nowrap;color:var(--muted)}
+.chip.draft{border-color:var(--wait);color:var(--wait)}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -18px;padding:0 18px;overflow-x:auto;white-space:nowrap}
+nav.jump a{display:inline-block;padding:14px 12px 12px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+nav.jump a:first-child{padding-left:0}
+nav.jump a:hover,nav.jump a:focus-visible{color:var(--ink);border-bottom-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.fold{border:1px solid var(--line);border-radius:6px;padding:0 16px;background:var(--surface)}
+.fold>summary{cursor:pointer;padding:14px 0;font:400 19px/1.25 var(--display);list-style-position:outside;margin-left:18px}
+.fold[open]>summary{border-bottom:1px solid var(--line);margin-bottom:14px}
+.fold>.stack{padding-bottom:16px}
+details.more>summary{cursor:pointer;font-size:13px;color:var(--muted);padding:2px 0}
+details.more[open]>summary{margin-bottom:6px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{border:1px solid var(--line);border-radius:6px;padding:10px 8px;display:grid;gap:4px;align-content:start;min-width:0;background:var(--surface)}
+.day .dn{font:400 17px/1 var(--display);color:var(--accent)}
+.day .dt{font-size:13.5px;font-weight:500;overflow-wrap:anywhere}
+.day .dw{font-size:12px;color:var(--muted)}
+@media (max-width:640px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* the road */
+.road{position:relative;padding-left:28px;display:grid;gap:14px}
+.road::before{content:"";position:absolute;left:5px;top:4px;bottom:4px;width:4px;border-radius:2px;background:linear-gradient(180deg,var(--shade) 0%,#3A3531 30%,#8C857C 62%,var(--light) 100%);outline:1px solid var(--line)}
+.ph{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:10px}
+.ph:first-child{padding-top:0}
+.ph .n{font:400 34px/1 var(--display);color:var(--accent)}
+.ph h3{font-size:26px}
+.stop{position:relative;border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;gap:8px;background:var(--surface);min-width:0}
+.stop::before{content:"";position:absolute;left:-28px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.stop.cur{border-color:var(--accent)}
+.stop.cur::before{background:var(--accent);border-color:var(--accent)}
+.stop-h{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap}
+.stop b{font-weight:600;color:var(--ink)}
+.chip.here-chip{border-color:var(--accent);color:var(--accent)}
+.decs{display:grid;gap:6px;padding-top:6px;border-top:1px solid var(--line);margin-top:2px}
+.decs>.eyebrow{padding:6px 0 2px}
+.dec{border-left:3px solid var(--accent);background:var(--bg);border-radius:0 5px 5px 0;padding:0 12px}
+.dec>summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;list-style:none}
+.dec>summary::-webkit-details-marker{display:none}
+.dec>summary::before{content:"+";color:var(--accent);font-weight:600;width:10px;flex:none}
+.dec[open]>summary::before{content:"–"}
+.dec>summary .dq{flex:1 1 120px;min-width:0}
+.dec>summary .tag{flex:0 1 auto;white-space:normal;max-width:100%;margin-left:20px}
+.dec>summary .dq+.tag{margin-left:0}
+.dec>.stack-s,.dec>p{padding:0 0 12px 20px}
+.wk{display:grid;grid-template-columns:150px minmax(0,1fr);gap:2px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.wk:first-child{border-top:0}
+.wk .nm{font:400 19px/1.25 var(--display)}
+.wk .meta{grid-column:2;font-size:13px;color:var(--muted)}
+.fold.outer{background:transparent}
+.fold.outer>summary{font-size:22px}
+.fold.outer>.stack{gap:10px}
+.fold .fold{background:var(--surface)}
+/* the phase band */
+.band{display:grid;gap:10px}
+.band-bar{height:22px;border-radius:3px;border:1px solid var(--line);background:linear-gradient(90deg,var(--shade) 0%,#3A3531 30%,#8C857C 62%,var(--light) 100%);position:relative}
+.band-bar i{position:absolute;top:-5px;bottom:-5px;width:1px;background:var(--bg);opacity:.9}
+.band-bar b{position:absolute;top:-9px;left:3%;width:11px;height:11px;border-radius:50%;background:var(--accent);border:2px solid var(--bg);transform:translateX(-50%)}
+.band-cols{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:0}
+.band-cols div{padding-right:8px}
+.band-cols div{display:grid;gap:2px;min-width:0}
+.band-cols .n{font:400 22px/1 var(--display);color:var(--accent)}
+.band-cols .nm{font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.band-cols .w{font-size:12px;color:var(--muted)}
+.here{font-size:13px;color:var(--muted)}
+.here b{color:var(--accent);font-weight:600}
+
+.phases{display:grid;gap:14px}
+.phase{border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px;background:var(--surface)}
+.phase.cur{border-color:var(--accent)}
+.phase-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.phase-head .n{font:400 30px/1 var(--display);color:var(--accent)}
+.gate{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;font-size:14px}
+.gate dt{color:var(--muted);font-weight:500}
+.gate dd{margin:0}
+ul.clean{margin:0;padding-left:18px;display:grid;gap:6px}
+ul.clean li{max-width:66ch}
+
+.tracks{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.card{border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.step{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 10px;padding:12px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:0;padding-top:0}
+.step .n{font:400 24px/1 var(--display);color:var(--accent)}
+.step .b{display:grid;gap:4px;min-width:0}
+.step .t{font-weight:600}
+.kv{font-size:14px;color:var(--muted)}
+.kv em{font-style:normal;color:var(--ink);font-weight:500}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--surface)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid currentColor;white-space:nowrap}
+.tag.kept{color:var(--ok)} .tag.changed{color:var(--wait)} .tag.dropped{color:var(--park)} .tag.new{color:var(--accent)} .tag.open{color:var(--now)}
+.tag.fact{color:var(--ok)} .tag.hyp{color:var(--wait)}
+
+.cp{display:grid;grid-template-columns:128px minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.cp:first-child{border-top:0}
+.cp .d{font:400 19px/1.2 var(--display);font-variant-numeric:tabular-nums}
+.cp .d span{display:block;font:500 12px/1.4 var(--body);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+/* tickets */
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fbtn{font:500 13px/1 var(--body);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink)}
+.save-state{font-size:13px;color:var(--muted);min-height:1.4em}
+.tk{display:grid;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+.tk.no .tk-t{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+.tk-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.tk-id{font-size:12.5px;font-weight:600;color:var(--accent);white-space:nowrap}
+.tk-t{font-weight:600;min-width:0;flex:1 1 260px}
+.tk-meta{font-size:14px;color:var(--muted);display:grid;gap:3px}
+.tk-meta em{font-style:normal;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.act{font:600 13px/1 var(--body);padding:9px 14px;border-radius:5px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;min-height:36px}
+.act.on.yes{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.act.on.no{background:var(--park);border-color:var(--park);color:var(--bg)}
+.act.on.pick{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.act.ghost{font-weight:500;color:var(--muted)}
+textarea{width:100%;min-height:64px;font:15px/1.45 var(--body);padding:10px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink);resize:vertical}
+.note[hidden]{display:none}
+.phase-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-top:18px}
+.phase-h span{font-size:13px;color:var(--muted)}
+.call{border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px}
+.call h3{font-size:19px}
+footer{font-size:13px;color:var(--muted);display:grid;gap:6px;border-top:1px solid var(--line);padding-top:18px}
+@media (max-width:520px){
+  .band-cols .w{display:none}
+  .cp{grid-template-columns:1fr}
+  .wk{grid-template-columns:1fr}
+  .wk .meta{grid-column:1}
+  .wrap{gap:36px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow" id="eyebrow"></span>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <div class="status" id="status"></div>
+  </header>
+
+  <section id="road" class="stack">
+    <div class="band" id="band"></div>
+    <p class="small muted" id="road-intro"></p>
+    <div class="save-state" id="save-state" role="status"></div>
+    <div class="road" id="road-list"></div>
+  </section>
+
+  <section id="work" class="stack">
+    <div class="stack-s"><h2>The work, in seven lines</h2><p class="small muted" id="work-intro"></p></div>
+    <div id="work-list"></div>
+  </section>
+
+  <details class="fold outer" id="more"><summary>All the detail, for later</summary><div class="stack">
+    <details class="fold" id="tickets"><summary>The tickets, one by one</summary><div class="stack">
+      <p class="small muted" id="tk-intro"></p>
+      <div class="bar" id="tk-filters" role="group" aria-label="Filter tickets"></div>
+      <div class="count" id="tk-count"></div>
+      <div id="tk-list"></div></div></details>
+    <details class="fold" id="calls"><summary>Smaller questions</summary><div class="stack"><p class="small muted" id="calls-intro"></p><div class="stack" id="calls-list"></div></div></details>
+    <details class="fold" id="phases"><summary>The phases in full</summary><div class="stack"><p class="small muted" id="phases-intro"></p><div class="phases" id="phase-cards"></div></div></details>
+    <details class="fold" id="year"><summary id="year-h"></summary><div class="stack"><p class="small muted" id="year-intro"></p>
+      <div class="tbl"><table id="year-table"></table></div>
+      <div class="tbl"><table id="types-table"></table></div>
+      <ul class="clean small" id="year-notes"></ul></div></details>
+    <details class="fold" id="week"><summary id="week-h"></summary><div class="stack"><p class="small muted" id="week-intro"></p>
+      <div class="week" id="week-grid"></div>
+      <ul class="clean small" id="week-notes"></ul></div></details>
+    <details class="fold" id="council"><summary>What the council said</summary><div class="stack" id="council-body"></div></details>
+    <details class="fold" id="transformation"><summary>Transformation: the ramp, the shoots, the tools, the look</summary><div class="stack"><p class="small" id="tr-intro"></p><div class="tracks" id="tr-tracks"></div></div></details>
+    <details class="fold" id="name"><summary>One name, two lanes</summary><div class="stack"><p id="name-verdict"></p><div class="tracks" id="name-body"></div></div></details>
+    <details class="fold" id="changes"><summary>The September plan, carried over</summary><div class="stack"><p class="small" id="changes-intro"></p><div class="tbl"><table id="changes-table"></table></div></div></details>
+    <details class="fold" id="numbers"><summary>Numbers next to the phases</summary><div class="stack"><p class="small" id="numbers-intro"></p><div class="tbl"><table id="numbers-table"></table></div><ul class="clean small" id="numbers-notes"></ul></div></details>
+    <details class="fold" id="checkpoints"><summary>Checkpoints</summary><div class="stack"><p class="small" id="cp-intro"></p><div id="cp-list"></div></div></details>
+    <details class="fold" id="touched"><summary>Board tickets this plan touches</summary><div class="stack"><div class="tbl"><table id="touch-table"></table></div></div></details>
+    <details class="fold" id="team"><summary>Who worked on it</summary><div class="stack"><div class="tbl"><table id="team-table"></table></div></div></details>
+  </div></details>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+{
+const D=/*DATA*/{};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const lis=a=>(a||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
+const src=s=>s?'<div class="src">Source: '+esc(s)+'</div>':'';
+
+/* header */
+$('eyebrow').textContent=D.meta.eyebrow;
+$('h1').textContent=D.meta.h1;
+$('lead').textContent=D.meta.lead;
+$('status').innerHTML=D.meta.status.map((s,i)=>'<span class="chip'+(i===0?' draft':'')+'">'+esc(s)+'</span>').join('');
+
+/* phases */
+$('band').innerHTML='<div class="band-bar" role="img" aria-label="The phases, from the electronic catalogue to the songs era">'+(()=>{const n=D.phases.length,tot=n+0.5;let acc=0;return D.phases.slice(0,-1).map((p,i)=>{acc+=i===0?1.5:1;return '<i style="left:'+(acc/tot*100).toFixed(2)+'%"></i>'}).join('')})()+'<b title="Today"></b></div>'
+ +'<div class="band-cols" style="grid-template-columns:minmax(0,1.5fr) repeat('+(D.phases.length-1)+',minmax(0,1fr))">'+D.phases.map(p=>'<div><span class="n">'+esc(p.no)+'</span><span class="nm">'+esc(p.name)+'</span><span class="w">'+esc(p.window)+'</span></div>').join('')+'</div>'
+ +'<div class="here"><b>Today</b> '+esc(D.meta.here)+'</div>';
+$('phase-cards').innerHTML=D.phases.map(p=>'<article class="phase'+(p.current?' cur':'')+'"><div class="phase-head"><span class="n">'+esc(p.no)+'</span><h3>'+esc(p.name)+'</h3><span class="muted small">'+esc(p.window)+'</span></div>'
+ +'<p class="small">'+esc(p.line)+'</p><details class="more"><summary>Starts, ends, what happens</summary><dl class="gate"><dt>Starts</dt><dd>'+esc(p.starts)+'</dd><dt>Ends</dt><dd>'+esc(p.ends)+'</dd></dl>'
+ +'<ul class="clean small">'+lis(p.points)+'</ul></details></article>').join('');
+
+/* the year, the week, the council */
+$('year-h').textContent=D.year.title;$('year-intro').textContent=D.year.intro;
+$('year-table').innerHTML='<thead><tr><th>Speed</th><th>Singles a year</th><th>Between singles</th><th>Add-ons</th><th>Big release</th></tr></thead><tbody>'+D.year.gears.map(g=>'<tr><td><b>'+esc(g.name)+'</b></td><td class="num">'+esc(g.singles)+'</td><td>'+esc(g.gap)+'</td><td>'+esc(g.addons)+'</td><td>'+esc(g.big)+'</td></tr>').join('')+'</tbody>';
+$('types-table').innerHTML='<thead><tr><th>From one song</th><th>New for Release Radar</th><th>Can be pitched</th><th>Note</th></tr></thead><tbody>'+D.year.types.map(t=>'<tr><td>'+esc(t.type)+'</td><td>'+esc(t.radar)+'</td><td>'+esc(t.pitch)+'</td><td>'+esc(t.note)+'</td></tr>').join('')+'</tbody>';
+$('year-notes').innerHTML=lis(D.year.notes);
+$('week-h').textContent=D.week.title;$('week-intro').textContent=D.week.intro;
+$('week-grid').innerHTML=D.week.days.map(d=>'<div class="day"><span class="dn">'+esc(d.d)+'</span><span class="dt">'+esc(d.t)+'</span><span class="dw">'+esc(d.who)+'</span></div>').join('');
+$('week-notes').innerHTML=lis(D.week.notes);
+$('council-body').innerHTML=D.council.map(c=>'<div class="stack-s"><h3>'+esc(c.h)+'</h3><ul class="clean small">'+lis(c.items)+'</ul></div>').join('');
+
+/* transformation */
+$('tr-intro').textContent=D.transformation.intro;
+$('tr-tracks').innerHTML=D.transformation.tracks.map(t=>'<article class="card"><span class="eyebrow">'+esc(t.kicker)+'</span><h3>'+esc(t.title)+'</h3>'+(t.intro?'<p class="small">'+esc(t.intro)+'</p>':'')
+ +'<div>'+t.items.map((it,i)=>'<div class="step"><span class="n">'+esc(it.n||String(i+1))+'</span><div class="b"><span class="t">'+esc(it.t)+'</span>'
+   +(it.d?'<span class="small">'+esc(it.d)+'</span>':'')
+   +(it.kv||[]).map(k=>'<span class="kv"><em>'+esc(k[0])+'</em> '+esc(k[1])+'</span>').join('')
+   +src(it.src)+'</div></div>').join('')+'</div></article>').join('');
+
+/* name */
+$('name-verdict').textContent=D.name.verdict;
+$('name-body').innerHTML=D.name.blocks.map(b=>'<article class="card"><h3>'+esc(b.title)+'</h3><div>'+b.items.map(it=>'<div class="step" style="grid-template-columns:minmax(0,1fr)"><div class="b"><span class="small">'+(it.tag?'<span class="tag '+(it.tag==='Fact'?'fact':'hyp')+'">'+esc(it.tag)+'</span> ':'')+esc(it.t)+'</span>'+src(it.src)+'</div></div>').join('')+'</div></article>').join('');
+
+/* changes */
+$('changes-intro').textContent=D.changes_intro;
+$('changes-table').innerHTML='<thead><tr><th>September plan</th><th>State</th><th>In this plan</th></tr></thead><tbody>'+D.changes.map(c=>'<tr><td>'+esc(c.old)+'</td><td><span class="tag '+esc(c.state)+'">'+esc(c.state)+'</span></td><td>'+esc(c.now)+'</td></tr>').join('')+'</tbody>';
+
+/* numbers */
+$('numbers-intro').textContent=D.numbers_intro;
+$('numbers-table').innerHTML='<thead><tr><th>Number</th><th>Now</th><th>Read</th><th>What moves it</th><th>When it leads</th></tr></thead><tbody>'+D.numbers.map(n=>'<tr><td>'+esc(n.name)+'</td><td class="num">'+esc(n.now)+'</td><td>'+esc(n.read)+'</td><td>'+esc(n.moves)+'</td><td>'+esc(n.leads)+'</td></tr>').join('')+'</tbody>';
+$('numbers-notes').innerHTML=lis(D.numbers_notes);
+
+/* checkpoints */
+$('cp-intro').textContent=D.checkpoints_intro;
+$('cp-list').innerHTML=D.checkpoints.map(c=>'<div class="cp"><div class="d">'+esc(c.date)+'<span>'+esc(c.day)+'</span></div><ul class="clean small">'+lis(c.items)+'</ul></div>').join('');
+
+/* team */
+$('team-table').innerHTML='<thead><tr><th>Who</th><th>Called</th><th>Job</th><th>What came back</th></tr></thead><tbody>'+D.team.map(t=>'<tr><td>'+esc(t.who)+'</td><td><span class="tag '+(t.called?'kept':'dropped')+'">'+(t.called?'yes':'no')+'</span></td><td>'+esc(t.job)+'</td><td>'+esc(t.result)+'</td></tr>').join('')+'</tbody>';
+$('foot').innerHTML=D.footer.map(f=>'<span>'+esc(f)+'</span>').join('');
+
+/* tickets + calls: state lives in the page db */
+$('tk-intro').textContent=D.tickets_intro;
+$('phases-intro').textContent=D.phases_intro||'';
+$('calls-intro').textContent=D.calls_intro;
+$('touch-table').innerHTML='<thead><tr><th>Ticket</th><th>Proposal</th><th>Why</th></tr></thead><tbody>'+D.touched.map(t=>'<tr><td>'+esc(t.ticket)+'</td><td><span class="tag '+esc(t.cls)+'">'+esc(t.move)+'</span></td><td>'+esc(t.why)+'</td></tr>').join('')+'</tbody>';
+
+const state={ticks:{},calls:{}};let db=null;let area='All';
+const areas=['All'].concat([...new Set(D.tickets.map(t=>t.area))]);
+$('tk-filters').innerHTML=areas.map(a=>'<button class="fbtn" type="button" data-area="'+esc(a)+'" aria-pressed="'+(a==='All')+'">'+esc(a)+'</button>').join('');
+const phaseName=id=>{const p=D.phases.find(p=>p.id===id);return p?'phase '+p.no:id};
+const openHash=()=>{let el=document.getElementById(location.hash.slice(1));const hit=el;while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement}if(hit)hit.scrollIntoView()};window.addEventListener('hashchange',openHash);
+function drawTickets(){
+  $('tk-list').innerHTML=D.streams.map(st=>{
+    const rows=D.tickets.filter(t=>t.stream===st.id&&(area==='All'||t.area===area));
+    if(!rows.length)return'';
+    return '<div class="phase-h"><h3>'+esc(st.name)+'</h3><span>'+rows.length+' · '+esc(st.line)+'</span></div>'+rows.map(t=>{
+      const s=state.ticks[t.id]||{};
+      return '<article class="tk'+(s.verdict==='no'?' no':'')+'" id="tk-'+esc(t.id)+'"><div class="tk-top"><span class="tk-id">'+esc(t.area)+' · '+esc(t.id)+'</span><span class="tk-t">'+esc(t.title)+'</span></div>'
+       +'<div class="tk-meta"><span>'+esc(t.who)+' · '+esc(t.when)+' · '+esc(phaseName(t.phase))+'</span></div>'
+       +'<details class="more"><summary>Done means</summary><div class="tk-meta"><span>'+esc(t.done)+'</span>'+(t.links?'<span><em>Links</em> '+esc(t.links)+'</span>':'')+'</div></details>'
+       +'<div class="acts"><button type="button" class="act yes'+(s.verdict==='yes'?' on':'')+'" data-k="ticks" data-id="'+esc(t.id)+'" data-v="yes" aria-pressed="'+(s.verdict==='yes')+'">Keep</button>'
+       +'<button type="button" class="act no'+(s.verdict==='no'?' on':'')+'" data-k="ticks" data-id="'+esc(t.id)+'" data-v="no" aria-pressed="'+(s.verdict==='no')+'">Drop</button>'
+       +'<button type="button" class="act ghost" data-note="ticks:'+esc(t.id)+'">'+(s.note?'Edit note':'Add note')+'</button></div>'
+       +'<div class="note" id="note-ticks-'+esc(t.id)+'"'+(s.note?'':' hidden')+'><label class="src" for="ta-ticks-'+esc(t.id)+'">Your note on this ticket</label><textarea id="ta-ticks-'+esc(t.id)+'" data-k="ticks" data-id="'+esc(t.id)+'">'+esc(s.note||'')+'</textarea></div></article>';
+    }).join('');
+  }).join('');
+  const all=D.tickets.length,y=D.tickets.filter(t=>(state.ticks[t.id]||{}).verdict==='yes').length,n=D.tickets.filter(t=>(state.ticks[t.id]||{}).verdict==='no').length;
+  $('tk-count').innerHTML='<b>'+all+'</b> proposed · <b>'+y+'</b> kept · <b>'+n+'</b> dropped · <b>'+(all-y-n)+'</b> not answered';
+}
+const bigCalls=new Set(D.road.flatMap(st=>st.decisions.filter(x=>x.call).map(x=>x.call)));
+const callBody=(c,s)=>'<div class="stack-s"><p class="small">'+esc(c.files)+'</p>'
+  +(c.read?'<p class="small muted">My read: '+esc(c.read)+'</p>':'')+(c.council?'<p class="small muted">Council: '+esc(c.council)+'</p>':'')
+  +'<div class="acts">'+(c.options||[]).map(o=>'<button type="button" class="act pick'+(s.verdict===o?' on':'')+'" data-k="calls" data-id="'+esc(c.id)+'" data-v="'+esc(o)+'" aria-pressed="'+(s.verdict===o)+'">'+esc(o)+'</button>').join('')+'</div>'
+  +'<div class="note"><label class="src" for="ta-calls-'+esc(c.id)+'">Your answer in your own words</label><textarea id="ta-calls-'+esc(c.id)+'" data-k="calls" data-id="'+esc(c.id)+'">'+esc(s.note||'')+'</textarea></div></div>';
+function drawCalls(){
+  $('calls-list').innerHTML=D.calls.filter(c=>!bigCalls.has(c.id)).map(c=>{
+    const s=state.calls[c.id]||{};
+    return '<article class="call" id="call-'+esc(c.id)+'"><span class="eyebrow">'+esc(c.kicker)+'</span><h3>'+esc(c.q)+'</h3>'+callBody(c,s)+'</article>';
+  }).join('');
+}
+function drawRoad(){
+  const open=[...document.querySelectorAll('#road-list details[open]')].map(e=>e.id);
+  let last='';
+  $('road-list').innerHTML=D.road.map(st=>{
+    const ph=D.phases.find(p=>p.no===st.phase);let h='';
+    if(st.phase!==last){last=st.phase;h+='<div class="ph"><span class="n">'+esc(ph.no)+'</span><h3>'+esc(ph.name)+'</h3><span class="small muted">'+esc(ph.window)+'</span></div>'}
+    h+='<article class="stop'+(st.current?' cur':'')+'" id="stop-'+esc(st.id)+'">'
+     +(st.name?'<div class="stop-h"><h3>'+esc(st.name)+'</h3><span class="small muted">'+esc(st.when)+'</span>'+(st.current?'<span class="chip here-chip">You are here</span>':'')+'</div>':'')
+     +'<p>'+esc(st.what)+'</p>'
+     +'<p class="small muted"><b>Ends</b> '+esc(st.ends)+'</p>'
+     +(st.watch?'<p class="small muted"><b>We watch</b> '+esc(st.watch)+'</p>':'')
+     +(st.decisions.length?'<div class="decs"><span class="eyebrow">You decide here</span>'+st.decisions.map((x,i)=>{
+        const did='dec-'+esc(st.id)+'-'+i;
+        if(!x.call)return '<details class="dec" id="'+did+'"><summary><span class="dq">'+esc(x.q)+'</span></summary><p class="small">'+esc(x.how).replace(/https:\/\/claude\.ai\/artifact\/[A-Za-z0-9]+/g,u=>'<a href="'+u+'" target="_blank" rel="noopener">open the list</a>')+'</p></details>';
+        const c=D.calls.find(c=>c.id===x.call),s=state.calls[c.id]||{};
+        const chip=s.verdict?'<span class="tag kept">'+esc(s.verdict)+'</span>':(s.note?'<span class="tag kept">your words</span>':'<span class="tag open">open</span>');
+        return '<details class="dec" id="'+did+'"><summary><span class="dq">'+esc(x.q||c.q)+'</span>'+chip+'</summary>'+callBody(c,s)+'</details>';
+      }).join('')+'</div>':'')
+     +'</article>';
+    return h;
+  }).join('');
+  open.forEach(id=>{const e=$(id);if(e)e.open=true});
+}
+$('road-intro').textContent=D.road_intro;
+$('work-intro').textContent=D.work_intro;
+$('work-list').innerHTML=D.streams.map(w=>'<div class="wk"><span class="nm">'+esc(w.name)+'</span><span>'+esc(w.what)+'</span><span class="meta">'+esc(w.who)+' · '+esc(w.stage)+' · '+D.tickets.filter(t=>t.stream===w.id).length+' tickets</span></div>').join('');
+drawTickets();drawCalls();drawRoad();openHash();
+const say=t=>{$('save-state').textContent=t};
+let loading=true;
+async function save(k,id,patch){
+  if(loading){setTimeout(()=>save(k,id,patch),400);return}
+  state[k][id]={...(state[k][id]||{}),...patch};
+  if(!db){say('Not saved: answers are only kept when the page is open on claude.ai.');return}
+  say('Saving…');
+  try{await db.collection(k).doc(id).set({verdict:state[k][id].verdict||'',note:state[k][id].note||'',at:Date.now()});say('Saved')}catch(e){say('Not saved, try again')}
+}
+const timers={};
+document.addEventListener('input',e=>{const t=e.target;if(t.tagName!=='TEXTAREA')return;const key=t.dataset.k+':'+t.dataset.id;clearTimeout(timers[key]);timers[key]=setTimeout(()=>save(t.dataset.k,t.dataset.id,{note:t.value}),900)});
+document.addEventListener('click',e=>{
+  const f=e.target.closest('.fbtn');
+  if(f){area=f.dataset.area;document.querySelectorAll('.fbtn').forEach(b=>b.setAttribute('aria-pressed',String(b===f)));drawTickets();return}
+  const nb=e.target.closest('[data-note]');
+  if(nb){const [k,id]=nb.dataset.note.split(':');const box=$('note-'+k+'-'+id);box.hidden=false;const ta=box.querySelector('textarea');ta.focus();return}
+  const b=e.target.closest('.act[data-k]');
+  if(!b)return;
+  if(loading){say('Loading your saved answers, one moment.');return}
+  const k=b.dataset.k,id=b.dataset.id,cur=(state[k][id]||{}).verdict;
+  const ta=$('ta-'+k+'-'+id);
+  save(k,id,{verdict:cur===b.dataset.v?'':b.dataset.v,note:ta?ta.value:(state[k][id]||{}).note||''});
+  if(k==='ticks')drawTickets();else{const y=window.scrollY;drawRoad();drawCalls();window.scrollTo(0,y)}
+});
+const to=setTimeout(()=>{if(!db)loading=false;if(!db)say('Answers are not reachable here. Open the page on claude.ai to save them.')},10000);
+(async()=>{
+  try{db=await (window.claude&&window.claude.use?window.claude.use('db'):null)}catch(e){db=null}
+  if(!db){clearTimeout(to);loading=false;say('Answers are not reachable here. Open the page on claude.ai to save them.');return}
+  const seen={};
+  const sub=k=>db.collection(k).onSnapshot(snap=>{
+    clearTimeout(to);
+    (snap.docs||snap).forEach(d=>{const v=d.data?d.data():d;state[k][d.id]={verdict:v.verdict||'',note:v.note||''}});
+    const act=document.activeElement;
+    if(!(act&&act.tagName==='TEXTAREA')){if(k==='ticks')drawTickets();else{drawRoad();drawCalls()}}
+    if(!seen[k]){seen[k]=1;if(seen.ticks&&seen.calls){loading=false;say('Your answers save as you tap and type.')}}
+  },()=>{clearTimeout(to);loading=false;say('Could not load saved answers.')});
+  sub('ticks');sub('calls');
+})();
+}
+</script>
+</body>
+</html>

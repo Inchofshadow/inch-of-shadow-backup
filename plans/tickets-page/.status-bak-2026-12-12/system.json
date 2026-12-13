@@ -1,0 +1,218 @@
+{
+ "area": "System",
+ "asked": "2026-12-08",
+ "answered_by": "⚙️ System parent chat",
+ "answered_at": "2026-12-08 20:33 CET",
+ "how": "Filled in by this area's parent chat for the master tickets page (System 113). For every ticket set still_right to true or false (are the board's status, who, bucket and next step still right today), chat to 'parent' or to the title of the side chat that holds the ticket, and change to one short line on what is different now (empty when nothing is). Set answered_by and answered_at. Change nothing else: this is a report. Only the System chat writes the boards.",
+ "tickets": [
+  {
+   "ticket": "System 70",
+   "label": "Password + 2FA changes",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "now",
+   "board_next_step": "Amir works through the categories in the password side chat (it stays open under System until the last category is done); the chat never reads or types a password; Claude reports to System when a category closes",
+   "still_right": true,
+   "chat": "Password + 2FA side chat (handover: plans/handovers/system/passwords-2fa.md)",
+   "change": "No report reached the parent chat since 7 Nov"
+  },
+  {
+   "ticket": "System 16",
+   "label": "Logo mark",
+   "board_status": "in-progress",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Name font picked (Pirata One, Release 13 done): prepare a fresh logo round set in it, the eclipse redrawn beside it, then a guided round with Amir",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 71",
+   "label": "Backup repo: purge + weekly push",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir decides: recreate the private repo Inchofshadow/inch-of-shadow-backup (delete + new, re-add the deploy key) or wait for GitHub's cleanup; and edits the task github-backup-weekly in the app so it pushes one orphan commit with force (a guard blocked Claude's edit)",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 91",
+   "label": "Outside image tools",
+   "board_status": "in-progress",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Restart Release Manager at Amir's moment so the Save as PSD route goes live; then the toolkit.md entry for PhotoCraft",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 108",
+   "label": "Reel scene approval board",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Claude writes a short plan (where the sheet lives, RM page or local HTML) for Amir's pick",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 109",
+   "label": "Render spend cap",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Claude lists which of our tools spend money (renders, Claude API, HikerAPI) and proposes one shared estimate + cap step",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 112",
+   "label": "Mac upgrade plan",
+   "board_status": "waiting",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Parked by Amir 2026-12-08. To unpark: start at section 4 (backup) of plans/mac-upgrade-plan-2026-12.md; before that the second-model read of the plan",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 24",
+   "label": "TikTok formats",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir picks from the four wordless formats (\"Idk yet\" on 09-21)",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 26",
+   "label": "frame.md in the tools",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Needs the Albertus Nova font file",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 29",
+   "label": "TikTok setup",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Waits for TikTok formats",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 32",
+   "label": "A Letter for Listeners",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Parked by Amir 09-21; only when he raises it",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 33",
+   "label": "TikTok data collection",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "Waits for TikTok setup",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 34",
+   "label": "First-song review",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "Starts with the first song release",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 35",
+   "label": "TikTok agent",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "Waits for TikTok formats + setup",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 63",
+   "label": "Off-site media backup",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir decides where the 2.5 GB + 19 GB media copy goes (Intenso is full)",
+   "still_right": true,
+   "chat": "parent",
+   "change": "Overlaps System 112: its draft asks for a new 2 TB SSD. The 6 Dec storage check also found about 108 GB of finished work that needs a drive with room"
+  },
+  {
+   "ticket": "System 64",
+   "label": "Cleanup round 2",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Paused by Amir (\"with time\"); next = read-only deeper scan + dry-run list for his ticks",
+   "still_right": true,
+   "chat": "parent",
+   "change": "A separate storage cleanup ran 6 Dec in the parent chat (free space 8.7 GB to 57 GB). The deeper scan of this ticket has not started"
+  },
+  {
+   "ticket": "System 65",
+   "label": "Commit prefix = area label",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir OKs or drops the proposal in the GitHub handover",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 84",
+   "label": "Verify ig_followback",
+   "board_status": "waiting",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir or the IG chat decides whether the 39 skipped history rows count; not a bug fix",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "System 110",
+   "label": "Edits MCP",
+   "board_status": "blocked",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Blocked: Edits 457.0.0 needs macOS 15.1, his Mac runs 14.8.9. Waits behind System 112 (Mac upgrade, parked by Amir 2026-12-08); when 112 is unparked, re-check the newest Edits build's minimum macOS first",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  }
+ ]
+}

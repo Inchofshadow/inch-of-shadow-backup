@@ -122,7 +122,7 @@ WEEK +1 to +4 (post-release)
   [ ] Share DJ support ("played at X", "charted on Beatport")
   [ ] Pitch to independent playlist curators (Spotify, SoundCloud)
   [ ] Submit to blogs that didn't respond pre-release
-  [ ] Monitor Spotify for Artists: if save rate >15%, activate Meta ads (€50-80)
+  [ ] Monitor Spotify for Artists: if save rate >15%, activate Meta ads (€50-80) [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
   [ ] Repost on SoundCloud via repost networks
   [ ] Keep Bandcamp active: message new followers
 
@@ -210,7 +210,7 @@ Spotify editorial pitch is the most important single action before any release.
 **Submit 28 days before release.** Spotify's official minimum is 7 days but industry practitioners confirm this is insufficient for independent artists without PR support. At 7 days your Release Radar triggers but editorial review is unlikely to happen in time.
 
 **What happens at each timing:**
-- 28+ days: editorial team has time to review, categorize, schedule. Pre-save traction accumulates as a signal. Best chance.
+- 28+ days: editorial team has time to review, categorize, schedule. Pre-save traction accumulates as a signal. Best chance. [REFUTED 2026-12-12: no evidence pre-saves are an algorithm signal; see research-growth-routes-2026-12.md, Creator tips]
 - 14-21 days: reviewed but higher risk of "considered but not scheduled."
 - 7 days: Release Radar triggers for followers but editorial review unlikely.
 - Less than 7 days: Release Radar may miss launch week. Pushed to next Friday cycle.
@@ -239,7 +239,7 @@ singles campaign. Berlin-based independent producer, mixer, mastering engineer.
 **Pitching every release can hurt you.** Editors track your history. If you pitch frequently with low engagement results, it signals poor traction. Only pitch your strongest track.
 
 ### Algorithm Signals — Priority Order
-1. **Save rate** — THE most important. Target 20%+ excellent. 10%+ solid for new artist.
+1. **Save rate** — THE most important. Target 20%+ excellent. 10%+ solid for new artist. [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 2. **Repeat plays** — stream-to-listener ratio above 1.5 is healthy
 3. **Completion rate** — first 20-30 seconds determine if people skip. Hook early.
 4. **Skip rate** — high skip rate = algorithm deprioritizes
@@ -249,7 +249,7 @@ singles campaign. Berlin-based independent producer, mixer, mastering engineer.
 
 **Heuristic for Discover Weekly:** approximately 2,500 streams + 250 saves in first 1-3 weeks (informal industry estimate, not confirmed by Spotify).
 
-**In 2026 the algorithm weights save rate and repeat-listen ratio roughly 3x higher than raw stream volume** when deciding what to push into Discover Weekly and Release Radar (Chartlex, 2026 data from 1,200+ campaigns).
+**In 2026 the algorithm weights save rate and repeat-listen ratio roughly 3x higher than raw stream volume** when deciding what to push into Discover Weekly and Release Radar (Chartlex, 2026 data from 1,200+ campaigns). [REFUTED 2026-12-12: no source for a 3x weight; see research-growth-routes-2026-12.md, Creator tips]
 
 **Tell fans explicitly:** "Save this track on Spotify" not just "stream it." Saves feed the algorithm directly.
 
@@ -269,7 +269,7 @@ singles campaign. Berlin-based independent producer, mixer, mastering engineer.
 
 **30% commission only applies to the additional streams you wouldn't have gotten otherwise.** Not all streams.
 
-**When to activate:** Once you have a release with save rate 10%+. Activate for strongest track, monitor for 30 days. Turn off if no improvement after 30 days.
+**When to activate:** Once you have a release with save rate 10%+. Activate for strongest track, monitor for 30 days. Turn off if no improvement after 30 days. [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 
 ### Spotify Marquee (Paid, from Release 2+)
 Full-screen popup inside Spotify app. €0.40-1.00 per click. Minimum €100 spend. Targets existing/lapsed listeners — not cold audiences.
@@ -284,9 +284,9 @@ Spotify is now integrated with ChatGPT. When users ask ChatGPT for music recomme
 ### Post-Release Strategy If You Missed Editorial
 1. Independent curator pitches — SubmitHub, Groover (but only worth it from release 2+ when you have catalog and data)
 2. Build your own keyword-optimized playlist with your tracks + similar artists
-3. Run small Meta ads (€50-80) pointing to Spotify if save rate >10%
+3. Run small Meta ads (€50-80) pointing to Spotify if save rate >10% [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 4. Legitimate remix/acoustic version = new recording = new pitch opportunity
-5. Strong organic save rate can still trigger Discover Weekly retroactively
+5. Strong organic save rate can still trigger Discover Weekly retroactively [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
 
 ---
 
@@ -702,7 +702,7 @@ Bio copy and descriptions serve double duty — in-app discovery AND Google sear
 "I forgot to pitch editorial and the track is already live."
 Damage: PERMANENT for that track. Editorial pitch window closed forever.
 Recovery: Independent playlists. Strong save rate to trigger algorithmic lift.
-  Run small Meta ads (€50-80) if save rate >10%.
+  Run small Meta ads (€50-80) if save rate >10%. [REFUTED 2026-12-12: Spotify publishes no save-rate threshold; a 500k-track study found no such link; see research-growth-routes-2026-12.md, Creator tips]
   Legitimate remix = new recording = new pitch opportunity.
 
 "I pitched only 7 days before instead of 28."
@@ -859,7 +859,7 @@ From tracking data on 200+ artists: the difference between artists making €47 
 - **Algorithmic playlists drive 40% of all Spotify streams** (updated from earlier estimates of 31%). The algorithm is your primary growth engine — more important than editorial.
 - **ChatGPT integration (October 2025):** Spotify results appear in ChatGPT music recommendations. Bio and playlist description keywords now affect AI recommendations.
 - **Algorithm is more conservative in 2026** — harder for new artists to break through organically without external traffic signals. This makes cross-platform promotion even more critical.
-- **Save rate and repeat-listen ratio weighted 3x higher** than raw stream volume for Discover Weekly placement (Chartlex, 1,200+ campaign data).
+- **Save rate and repeat-listen ratio weighted 3x higher** than raw stream volume for Discover Weekly placement (Chartlex, 1,200+ campaign data). [REFUTED 2026-12-12: no source for a 3x weight; see research-growth-routes-2026-12.md, Creator tips]
 - **Billboard withdrawal:** YouTube and Spotify withdrew streaming data from Billboard U.S. and global charts (January 17, 2026). Chart metrics less relevant for Spotify strategy.
 - **Spotify fraud detection is significantly stricter.** Tracks removed, royalties clawed back. Never use services promising guaranteed streams.
 

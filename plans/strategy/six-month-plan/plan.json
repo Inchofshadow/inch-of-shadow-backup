@@ -1,0 +1,1702 @@
+{
+  "meta": {
+    "eyebrow": "The plan · from December 2026",
+    "h1": "Into the songs era",
+    "lead": "Three phases. Under each step: the big decisions you take there.",
+    "status": [
+      "Draft 6 · 13 Dec 2026",
+      "Nothing is on the board yet"
+    ],
+    "here": "Prepare. Half the Night comes out on Fri 11 Dec 2026."
+  },
+  "phases_intro": "A phase ends when something happens, not when a month ends. Only the checkpoints carry dates, and a release date enters the plan only when a finished master exists. The plan never asks about the songs.",
+  "phases": [
+    {
+      "id": "p1",
+      "no": "1",
+      "name": "Transformation",
+      "current": true,
+      "window": "now until the first song is out",
+      "line": "Three stages. Prepare in December. Warm from January: weekly content that shows your world. Heat: the 8 dated weeks from a finished master to release day.",
+      "starts": "Now, with the Half the Night release on Fri 11 Dec 2026.",
+      "ends": "Release day of the first song. That day is the official switch (your words, 8 Dec).",
+      "points": [
+        "Prepare, December: the Half the Night weeks, the content desk designed, the first shoots.",
+        "Warm, from January: weekly content from the photo catalogue, then hands and process, then the face into the lens. No song is announced.",
+        "Heat, the last 8 weeks: it starts when the first master is finished. Teaser reel 4 weeks out, pre-save 2 weeks out, TikTok opens, the email sign-up goes live.",
+        "The switch is the public one: bios and the profile change on release day. Private pitches to press, curators and Spotify go out inside the 8 weeks, as the release guide sets them. The teaser and the pre-save follow your call 15.",
+        "If the first master arrives while the warm stage is still climbing, the remaining steps run inside the 8 weeks.",
+        "An electronic release in the middle pauses the ramp for its release weeks. The ramp then picks up where it stopped.",
+        "This plan adds no tickets for Booking, Income or Studio. Their place in the order is your call 5.",
+        "Optional, and beyond what you asked for (ticket T2): a clean-up of the board. On 7 Dec it held 83 open tickets, 60 untouched since 15 Nov."
+      ]
+    },
+    {
+      "id": "p2",
+      "no": "2",
+      "name": "First song",
+      "current": false,
+      "window": "release day to day 28",
+      "line": "The switch happens here: bios and the public profile change on release day. Then an honest read of what the song did.",
+      "starts": "Release day of the first song.",
+      "ends": "The day-28 read is written and the first-song review is done (⚙️ System 34).",
+      "points": [
+        "Release day runs by the playbook, nothing improvised.",
+        "The public status block in positioning.md is deleted that day, with your yes.",
+        "Day-28 read: release engagement, Spotify followers, email list, views per follower.",
+        "First-song review: every rule the electronic era left behind is measured again."
+      ]
+    },
+    {
+      "id": "p3",
+      "no": "3",
+      "name": "Rhythm",
+      "current": false,
+      "window": "from then on",
+      "line": "The release year at the speed you pick: singles, add-ons from the same songs, an EP or an album, and an electronic release from time to time.",
+      "starts": "The first-song review is written.",
+      "ends": "It does not end. The review on Mon 31 May 2027 writes the next plan.",
+      "points": [
+        "The speed can change after every single. Maximum opens only while two finished masters wait in the drawer.",
+        "Electronic releases follow the rule of your call 2 and carry the dance mark once you pick it (📅 5 Jan 2027).",
+        "Labels for the songs, the cover single and live shows open when you open them (your calls 3, 4 and 6)."
+      ]
+    }
+  ],
+  "transformation": {
+    "intro": "What the warm stage is made of: the Instagram ramp, what already exists, what you shoot, the tools, and what the look still misses. None of it needs a finished song.",
+    "tracks": [
+      {
+        "kicker": "The warm stage",
+        "title": "The ramp in four steps",
+        "intro": "Amounts are pieces per week, not hours: nothing on disk measures the hours a piece takes. The amounts of steps 2 and 3 and the 4 carousels are my read; only the 4 weeks of step 4 come from the research (experiment 6). A step ends on its trigger, not on a date.",
+        "items": [
+          {
+            "t": "Release weeks",
+            "d": "Half the Night as planned in its own chat: the trial reels made from the cover, the release-day reel, the Canvas. All of it is cover art, so this step says little about face or hands.",
+            "kv": [
+              [
+                "Moves on when",
+                "the final read of Mon 21 Dec is written"
+              ],
+              [
+                "Carries",
+                "🎬 Socials 40"
+              ]
+            ],
+            "src": "plans/half-the-night-content-plan.md"
+          },
+          {
+            "t": "The face returns in stills",
+            "d": "One carousel a week plus stories, built from the photo catalogue. No announcements. Our July carousel reached 98% followers, so this step changes how the grid looks and warms the people already there. It is not discovery.",
+            "kv": [
+              [
+                "Moves on when",
+                "4 carousels are logged and the first hands footage exists"
+              ],
+              [
+                "Carries",
+                "experiment 7, face on slide 1 against cover art on slide 1"
+              ],
+              [
+                "Type on the slides",
+                "none until the 3:4 sizes are approved (ticket T16)"
+              ]
+            ],
+            "src": "plans/ig-content-performance-log.md; research-content-language-2026-11-05.md, section 5"
+          },
+          {
+            "t": "Hands and process in motion",
+            "d": "One reel and one carousel a week. The reels show hands on the desk, the screen or an instrument, with a track under them from the first frame. Process gave 0.77x, the yardstick on file (the Farewell release reel reached about 0.9x), and it is a steady 1x across the scene.",
+            "kv": [
+              [
+                "Moves on when",
+                "2 hands reels are logged against 0.77x and the face footage exists"
+              ],
+              [
+                "Carries",
+                "experiment 2, and experiment 5 as trial hooks"
+              ]
+            ],
+            "src": "research-content-language-2026-11-05.md, pattern 6 and section 5"
+          },
+          {
+            "t": "The face into the lens",
+            "d": "Two reels and one carousel a week for 4 weeks, then a pace you can keep. One held face shot in three places: the Ambertone desk, a Neukölln street at night, daylight. A close face tops the grids of the scene.",
+            "kv": [
+              [
+                "Moves on when",
+                "the first master is finished. The 8 dated weeks begin."
+              ],
+              [
+                "Carries",
+                "experiments 1 and 6; the caption test (4) runs through steps 3 and 4"
+              ]
+            ],
+            "src": "research-content-language-2026-11-05.md, pattern 2 and section 5"
+          }
+        ]
+      },
+      {
+        "kicker": "What already exists",
+        "title": "Use before shooting",
+        "items": [
+          {
+            "t": "489 edited photos, 1 marked as used",
+            "d": "204 from the shoot at the memorial in Treptower Park, 285 from the indoor shoot at home. Only out-055 is marked as used (Blank Wave; the retouched copy sits in Press & EPK). 154 carry her top rating. The brand kit still says 204.",
+            "kv": [
+              [
+                "Feeds",
+                "step 2, and the carousels of steps 3 and 4"
+              ],
+              [
+                "Tools",
+                "RM /shoot, shoot_pull.py for crops, print_looks.py for a look"
+              ]
+            ],
+            "src": "plans/control-panel/shoot-catalogue.json (updated 14 Oct 2026)"
+          },
+          {
+            "t": "The biggest groups in the catalogue",
+            "d": "By light: red gel 88, soft single light 52, soft dusk 44, direct flash 37. By place: home 171, home studio 92. By feeling: direct 58, calm 45. Counted on the first phrase of each tag; no photo was opened for this count.",
+            "src": "shoot-catalogue.json, tag counts of 8 Dec"
+          },
+          {
+            "t": "Half the Night material",
+            "d": "The EP's video files (the Canvas for both tracks, the trial styles, the masters) and the cover layers. Electronic lane: it serves step 1 and nothing after it.",
+            "src": "videos/htn-ep, artwork/edits/htn-noir"
+          },
+          {
+            "t": "Hands footage already on disk",
+            "d": "Four clips from THE CODE set, two wide and two of hands on the gear, and the July mixing reel from Ambertone (19 seconds, already posted, so a reference and not a piece to post again). Look at these for step 3 before shoot B. Not checked: whether the raw footage of the mixing reel is still on disk.",
+            "kv": [
+              [
+                "Feeds",
+                "step 3"
+              ]
+            ],
+            "src": "videos/code-finale-reel/public; plans/ig-content-performance-log.md"
+          },
+          {
+            "t": "Brand pieces that fit both lanes",
+            "d": "The sting (warm black, one flash, the name, 3 seconds) and the four title arrivals. They close the reels of every step.",
+            "src": "docs/brand/motion-library.md"
+          },
+          {
+            "t": "Ideas already written down",
+            "d": "The 7 experiments of content round one. The one place, 9 angles shoot sheet and 4 format names from the saved-posts review. Guitar positions A to C and shots D to I. The reel recipes taken from film scenes. The studio angle bank.",
+            "src": "research-content-language-2026-11-05.md; plans/ig-saved-posts-review-2026-11-16.md; plans/handovers/socials/guitar-filming.md; docs/brand/shadow-archive/cinemamagic/reel-recipes.md; plans/studio-shot-list.md"
+          },
+          {
+            "t": "What does not exist",
+            "d": "No photo tagged with a desk, a guitar, a synth, a microphone or singing. No held shot of the face outdoors. No footage of a sung performance. No file describes a single song. That is what the shoots are for."
+          }
+        ]
+      },
+      {
+        "kicker": "What you shoot",
+        "title": "Five small shoots",
+        "intro": "Each one exists because the catalogue cannot cover it. The order follows the ramp.",
+        "items": [
+          {
+            "n": "A",
+            "t": "Hands on the gear",
+            "d": "Home gear or the Ambertone desk. Optional: the hands reel pencilled for 15 to 18 Dec in the Half the Night plan. It gives the release weeks one piece that is not cover art.",
+            "kv": [
+              [
+                "Feeds",
+                "step 1"
+              ],
+              [
+                "Why new",
+                "every Half the Night reel is cover art"
+              ]
+            ]
+          },
+          {
+            "n": "B",
+            "t": "Ambertone, desk and screen",
+            "d": "Hands on the desk and the screen, plus the overhead angle. One pass by day, one by night.",
+            "kv": [
+              [
+                "Feeds",
+                "step 3, and the first held face shot of step 4"
+              ],
+              [
+                "Why new",
+                "0 desk frames in the photo catalogue; the one desk reel is 19 seconds and already posted"
+              ]
+            ]
+          },
+          {
+            "n": "C",
+            "t": "Guitar at home",
+            "d": "The positions and shots already worked out on 7 Dec: window chair, gear corner at night, hands close.",
+            "kv": [
+              [
+                "Feeds",
+                "step 3"
+              ],
+              [
+                "Why new",
+                "only a 24-second room walk-through exists"
+              ],
+              [
+                "Waits on",
+                "your call 9"
+              ]
+            ]
+          },
+          {
+            "n": "D",
+            "t": "Held face shot, Neukölln at night",
+            "d": "Streetlights, one held shot of 8 to 12 seconds. As a second pass: the one place, 9 angles sheet from the saved-posts review.",
+            "kv": [
+              [
+                "Feeds",
+                "step 4"
+              ],
+              [
+                "Why new",
+                "night-street stills exist, video does not"
+              ]
+            ]
+          },
+          {
+            "n": "E",
+            "t": "Held face shot in daylight",
+            "d": "The cemetery next door or Tempelhofer Feld.",
+            "kv": [
+              [
+                "Feeds",
+                "step 4, and the daylight side of the brand"
+              ],
+              [
+                "Why new",
+                "no held outdoor face shot exists; the July walk-in was distant and lost people"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kicker": "Archive and tools",
+        "title": "Where each one comes in",
+        "items": [
+          {
+            "t": "Shoot catalogue (RM /shoot)",
+            "d": "Picks the photos of every carousel. Each use gets marked, so the catalogue always shows what is still unseen."
+          },
+          {
+            "t": "Shadow Archive (RM /archive), 25 references",
+            "d": "The first place to look for every reference board. You give the brief, I look in the archive, then search the toolkit sites, and build one board of 8 to 12 references. You pick by number. 21 of the 25 are marked for both lanes, 1 for the songs alone.",
+            "src": "docs/brand/shadow-archive/index.json; docs/brand/toolkit.md"
+          },
+          {
+            "t": "Effects library (RM /effects), 290 effects",
+            "d": "One look per series, tried on your own photo first. Only local, face-safe effects go on photos of you: 62 of the 290 are made with AI and 63 are marked not face-safe. Any AI effect needs your go per image, and never on your face. 249 are stills, 41 move.",
+            "src": "docs/brand/effects/effects.json"
+          },
+          {
+            "t": "Style looks (print_looks.py), 10 kept",
+            "d": "S1 Xerox to S10 Pixel. Local, no AI, safe for photos of you. A carousel series can borrow one.",
+            "src": "docs/brand/style-library.md"
+          },
+          {
+            "t": "HyperFrames and the resizers",
+            "d": "Every reel is cut in HyperFrames and closed with the sting. video_resizer.py then makes each platform its own file."
+          },
+          {
+            "t": "Fonts (RM /fonts), 95 faces",
+            "d": "The first single picks its own title face here, when it is named (ticket T22). Albertus Nova is still Canva only; the local tools draw Marcellus.",
+            "src": "docs/brand/fonts/fonts.json; frame.md, face block"
+          },
+          {
+            "t": "The post log",
+            "d": "Every post is logged as rates: views per follower, skip at 0:02, non-follower share, sends, saves. 🎬 Socials 50 is approved for this; 34 and 48 fold into it.",
+            "src": "🎬 Socials 34, 48, 50"
+          }
+        ]
+      },
+      {
+        "kicker": "The look",
+        "title": "Gaps to close before the first single",
+        "intro": "From the Known Gaps list in frame.md. Three can close in Transformation. The lyric look waits for the first song video.",
+        "items": [
+          {
+            "t": "The mark",
+            "d": "No final art yet. The next logo round is ready to prepare (⚙️ System 16)."
+          },
+          {
+            "t": "The 3:4 still",
+            "d": "1080x1440 has no approved type sizes, and the reveal carousel of a song single uses it."
+          },
+          {
+            "t": "Feed and thumbnail safe zones",
+            "d": "Only the 9:16 zone was ever measured."
+          },
+          {
+            "t": "The lyric look",
+            "d": "How sung lines appear on screen is not decided. It comes with the first song video."
+          }
+        ]
+      }
+    ]
+  },
+  "name": {
+    "verdict": "Stay Inch of Shadow on both lanes. The September decision holds, and the new search found nothing against it at this size.",
+    "blocks": [
+      {
+        "title": "What we already knew",
+        "items": [
+          {
+            "tag": "Fact",
+            "t": "Decided 13 Sep 2026: one artist name for both lanes, no alias, no takedowns. Genre is set per release.",
+            "src": "career strategy, section 0"
+          },
+          {
+            "tag": "Fact",
+            "t": "At about 160 listeners per track there is no artist-level genre signal to shift. Spotify already listed a post-punk and darkwave playlist under Discovered on.",
+            "src": "career strategy, section 0 (S4A, Sep 2026)"
+          },
+          {
+            "tag": "Fact",
+            "t": "Since July 2026 listeners can filter Release Radar by genre.",
+            "src": "plans/strategy/research-listening-platforms-2026-11-05.md"
+          },
+          {
+            "tag": "Hypothesis",
+            "t": "A follower from the electronic side may then not get a song. The effect on a small artist is not measured.",
+            "src": "release guide for the songs, section 10"
+          }
+        ]
+      },
+      {
+        "title": "What the search added on 8 Dec",
+        "items": [
+          {
+            "tag": "Fact",
+            "t": "Genre is set per release at the distributor, and the Spotify pitch asks for genre and style per song. Apple Music advises one best-fit genre per release.",
+            "src": "Spotify for Artists and Apple Music for Artists help pages"
+          },
+          {
+            "tag": "Fact",
+            "t": "Four Tet's side names never passed 400k monthly listeners, against 1.7 to 5.6M on the main name.",
+            "src": "Hypebot with Chartmetric data, 3 Jan 2025"
+          },
+          {
+            "tag": "Hypothesis",
+            "t": "An alias starts from zero and stays small. That is one artist's data, not a rule."
+          },
+          {
+            "tag": "Fact",
+            "t": "Artists who split (Caribou and Daphni, Matthew Dear and Audion, Alison Wonderland and Whyte Fang) did it so DJs, labels and bookers know at once what they are getting. Kelly Lee Owens keeps sung songs and club tracks under one name.",
+            "src": "artist interviews, most from before 2024"
+          },
+          {
+            "tag": "Hypothesis",
+            "t": "A mixed catalogue does no harm under 1,000 listeners. No official or measured source says so either way; the one page that claims harm sells promo packages."
+          }
+        ]
+      },
+      {
+        "title": "How the lanes stay apart under one name",
+        "items": [
+          {
+            "t": "Honest genre per release at Symphonic and in every pitch. Already the rule."
+          },
+          {
+            "t": "The dance releases carry their mark on the cover, songs never. Your pick of the mark is dated 📅 5 Jan 2027 (🎵 Release 21)."
+          },
+          {
+            "tag": "Hypothesis",
+            "t": "Two artist playlists on Spotify, one per lane, and the Artist Pick on the lane that is live. It helps people read the profile; no source shows an effect on the algorithm."
+          },
+          {
+            "t": "Bandcamp profile tags stay neutral and genre tags go on each release, because Bandcamp copies profile tags onto every release.",
+            "src": "Bandcamp help, 11 Jun 2026"
+          },
+          {
+            "t": "Each lane keeps its home: SoundCloud for the electronic lane, one job per platform as approved on 6 Nov."
+          },
+          {
+            "t": "Not known: what the Release Radar genre filter does to followers who came for the other lane. The day-28 read of the first song is where it shows."
+          }
+        ]
+      }
+    ]
+  },
+  "changes_intro": "What the September plan said, and where each line lives now. The full line-by-line check is in the facts sheet, section 3.",
+  "changes": [
+    {
+      "old": "Songs are the main line, one light electronic drop on the way",
+      "state": "kept",
+      "now": "Still the line. The drop became the Half the Night EP, out 11 Dec."
+    },
+    {
+      "old": "One artist name, nothing taken down",
+      "state": "kept",
+      "now": "Checked again on 8 Dec. See One name."
+    },
+    {
+      "old": "Song steps by month: mixes in October, mastering in November, bridge single in December",
+      "state": "dropped",
+      "now": "No song step carries a month. A date enters only when a master exists."
+    },
+    {
+      "old": "Five dated checkpoints, none recorded",
+      "state": "changed",
+      "now": "Eight checkpoints, each written into the system handover on its day."
+    },
+    {
+      "old": "Bridge test and bridge single",
+      "state": "open",
+      "now": "Proposed: drop. The newer model is singles (release guide, 6 Nov), but no decision on file ends the bridge. Your yes closes it."
+    },
+    {
+      "old": "First content of the songs: post the working, no release talk",
+      "state": "changed",
+      "now": "Became the warm stage: weekly content from January, nothing announced before release."
+    },
+    {
+      "old": "Content set shoot for the bridge (face, lyrics, studio)",
+      "state": "changed",
+      "now": "Five small shoots inside Transformation."
+    },
+    {
+      "old": "Bio and pitch language switch about 2 months before the first song",
+      "state": "changed",
+      "now": "Changed on 8 Dec: release day of the first song is the official switch. Bios and the profile change that day. Private pitches go out in the 8 weeks before. positioning.md and the release guide were edited to say so on 8 Dec, with your yes."
+    },
+    {
+      "old": "TikTok opens in December",
+      "state": "changed",
+      "now": "Opens with the first song, in the 8 dated weeks (your call of 6 Nov)."
+    },
+    {
+      "old": "Numbers logged monthly, no invented targets",
+      "state": "changed",
+      "now": "Daily snapshots and dated rungs since 1 Nov. New rungs for January to May are set on 8 Jan."
+    },
+    {
+      "old": "No paid playlists",
+      "state": "changed",
+      "now": "One paid route per release, at most EUR 50, judged at day 28 (6 Nov). Bot playlists stay out."
+    },
+    {
+      "old": "Light lane: no label mails, no DJ waves, no premieres, one weekend of prep",
+      "state": "open",
+      "now": "Changed for Half the Night on your 10 Nov yes. Your call 2 sets the rule for the next electronic release."
+    },
+    {
+      "old": "Label wave for the songs: decide in December",
+      "state": "open",
+      "now": "Your call 3. 🎵 Release 6 stays parked."
+    },
+    {
+      "old": "Crystal Castles cover as the bridge single",
+      "state": "open",
+      "now": "Your call 4. 🎵 Release 10 and 🎵 Release 4 stay parked."
+    }
+  ],
+  "numbers_intro": "The numbers run next to the phases; they do not lead them. In Transformation the content yardstick leads, because it is the only number the work of this phase can move. Spotify followers and the email list lead from the first song on: both need a release and a sign-up ask.",
+  "numbers": [
+    {
+      "name": "Views per follower, Instagram reels",
+      "now": "0.77x (yardstick)",
+      "read": "mixing reel, 6 Jul 2026",
+      "moves": "The ramp: face or hands in the first frame",
+      "leads": "Phase 1"
+    },
+    {
+      "name": "Skip rate",
+      "now": "75.5%",
+      "read": "release reel, 10 Jul 2026",
+      "moves": "The first two seconds",
+      "leads": "Phase 1"
+    },
+    {
+      "name": "Instagram followers",
+      "now": "1,053",
+      "read": "7 Dec 2026",
+      "moves": "The automation, as planned",
+      "leads": "Side number in every phase"
+    },
+    {
+      "name": "SoundCloud followers",
+      "now": "595",
+      "read": "7 Dec 2026",
+      "moves": "The automation, as planned. Rung: 1,000 by 31 Mar 2027",
+      "leads": "Side number; home of the electronic lane"
+    },
+    {
+      "name": "Spotify followers",
+      "now": "71",
+      "read": "23 Nov 2026",
+      "moves": "A release with a follow ask",
+      "leads": "From the first song on"
+    },
+    {
+      "name": "Email list",
+      "now": "16",
+      "read": "5 Nov 2026",
+      "moves": "A sign-up ask. None is live",
+      "leads": "From the first song on"
+    },
+    {
+      "name": "Spotify monthly active listeners",
+      "now": "91",
+      "read": "23 Nov 2026",
+      "moves": "Releases and playlists",
+      "leads": "Phases 2 and 3"
+    },
+    {
+      "name": "Release engagement at day 28",
+      "now": "no value yet",
+      "read": "first read Fri 8 Jan 2027",
+      "moves": "Each release",
+      "leads": "Phase 2"
+    }
+  ],
+  "numbers_notes": [
+    "North star (Amir, 12 Dec 2026): 10,000 monthly listeners on Spotify. It is a first marker, not the level where a major signs: blogs say managers and labels start to look between 10,000 and 50,000, no label publishes a number, and growth counts more than size. No date on it. It counts from the songs: the count starts again with the first song. Your words: \"everything that was will not be anymore\". The numbers in the table above are from the electronic era: a record, not a base. Source: plans/strategy/research-labels-signing-2026-12.md.",
+    "Followers to following. Instagram: 966 / 951 = 1.02 on 2 Nov, now 1,053 / 865 = 1.22. SoundCloud: 447 / 430 = 1.04 on 31 Oct, now 595 / 493 = 1.21.",
+    "Every goal in targets.json ends on 31 Dec 2026. Only SoundCloud has a 2027 rung. New rungs are set at the 8 Jan checkpoint, after the first day-28 read (your call 7).",
+    "0.77x at 1,053 followers is about 811 views (computed). At our size the scene sits between 0.5x and 1.2x.",
+    "Not on disk: 30-day reach, any per-post number after 4 Oct, the results of the trial reels, and any Spotify read after 23 Nov."
+  ],
+  "checkpoints_intro": "Eight dates. Each one is written into the system handover on its day, one line per item, even when the line says nothing moved. No checkpoint asks about the songs.",
+  "checkpoints": [
+    {
+      "date": "14 Dec 2026",
+      "day": "Mon",
+      "items": [
+        "Half the Night: Spotify pitch result and Release Radar (🎵 Release 24).",
+        "This plan: approved, changed, or sent back."
+      ]
+    },
+    {
+      "date": "21 Dec 2026",
+      "day": "Mon",
+      "items": [
+        "Final read of the Half the Night content: what carries over to the songs.",
+        "Ramp step 1 closes. Step 2 opens with week sheet 1, in the first week of January."
+      ]
+    },
+    {
+      "date": "8 Jan 2027",
+      "day": "Fri",
+      "items": [
+        "Day-28 read of Half the Night, the first one on file.",
+        "New rungs for January to May.",
+        "The mark of the dance releases, dated 5 Jan (🎵 Release 21).",
+        "The rule for the next electronic release (your call 2)."
+      ]
+    },
+    {
+      "date": "1 Feb 2027",
+      "day": "Mon",
+      "items": [
+        "Which ramp step is live, and what the log says against 0.77x.",
+        "Shoots done and shoots open.",
+        "Board clean-up, if you kept ticket T2."
+      ]
+    },
+    {
+      "date": "1 Mar 2027",
+      "day": "Mon",
+      "items": [
+        "Ramp and log.",
+        "Look gaps: closed or open.",
+        "Stage: warm, or the 8 dated weeks."
+      ]
+    },
+    {
+      "date": "31 Mar 2027",
+      "day": "Wed",
+      "items": [
+        "SoundCloud rung: 1,000 followers and ratio 1.4.",
+        "First-quarter read of every number."
+      ]
+    },
+    {
+      "date": "3 May 2027",
+      "day": "Mon",
+      "items": [
+        "Phase and ramp.",
+        "Electronic lane: a release planned, or none."
+      ]
+    },
+    {
+      "date": "31 May 2027",
+      "day": "Mon",
+      "items": [
+        "Six-month review: what each phase did and what the numbers did.",
+        "The next six-month plan is written from it, facts sheet first."
+      ]
+    }
+  ],
+  "tickets_intro": "Proposals, for later. Tap Keep or Drop when a block starts; kept ones get their board number from the System chat.",
+  "tickets": [
+    {
+      "id": "T1",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🎃 Claude",
+      "when": "after your yes on this plan",
+      "title": "Put this plan on the board",
+      "done": "Every kept ticket from this page carries an area number on the board, and next-six-months.md is marked as replaced, with your yes for that edit.",
+      "links": "plans/strategy/next-six-months.md",
+      "stream": "run"
+    },
+    {
+      "id": "T2",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "by 📅 1 Feb 2027",
+      "title": "Optional: board clean-up for the songs era",
+      "done": "A dry-run list with one proposal per old ticket (keep, park with a date or trigger, close), your yes, then the board has no parked ticket without a date or a trigger.",
+      "links": "On 7 Dec: 60 of 83 open tickets were last edited on or before 15 Nov",
+      "stream": "run"
+    },
+    {
+      "id": "T3",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🎃 Claude",
+      "when": "each checkpoint date",
+      "title": "Write every checkpoint into the system handover on its day",
+      "done": "Eight dated entries by 31 May 2027, one line per item. One scheduled task per date posts the checkpoint in the System chat; setting those up needs your yes.",
+      "links": "plans/handovers/system/system.md",
+      "stream": "run"
+    },
+    {
+      "id": "T4",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🙋 Amir",
+      "when": "📅 8 Jan 2027",
+      "title": "New rungs for January to May 2027: the content numbers",
+      "done": "targets.json carries rungs to 31 May for the content numbers (views per follower, Instagram), approved by you. Spotify and listener goals for the songs are not set here: they start with the first song (T23).",
+      "links": "your call 7; plans/targets.json",
+      "stream": "run"
+    },
+    {
+      "id": "T5",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "before week sheet number 1",
+      "title": "Approve the weekly content ramp: four steps and their order",
+      "done": "Your yes or your changes on the four steps. It also answers 🎬 Socials 30, where the experiments have waited for a pick.",
+      "links": "🎬 Socials 30",
+      "stream": "ramp"
+    },
+    {
+      "id": "T6",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "after T5, for step 2",
+      "title": "Carousel series from the catalogue",
+      "done": "A side page with at least 3 clearly different series ideas on your own photos, your ticks, then the first 4 carousels as files. Captions are drafts until you approve them in the main chat.",
+      "links": "experiment 7; shoot-catalogue.json",
+      "stream": "ramp"
+    },
+    {
+      "id": "T7",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "with T6, then after every post",
+      "title": "Mark every used photo in the catalogue",
+      "done": "used_in is filled for each photo that went out. Today 1 of 489 has it.",
+      "links": "shoot_catalogue.py",
+      "stream": "ramp"
+    },
+    {
+      "id": "T9",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "when shoot B is booked",
+      "title": "The reel plan: one bigger picture for the reels of steps 3 and 4",
+      "done": "One plan that names each reel, its shot, its audio and its close. The parked reel tickets hang under it.",
+      "links": "your note of 16 Nov in socials.md",
+      "stream": "ramp"
+    },
+    {
+      "id": "T10",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "before shoot B",
+      "title": "Shoot briefs with a reference board, Shadow Archive first",
+      "done": "One page per shoot: purpose, shot list, 8 to 12 references from the archive and the toolkit sites. You pick by number.",
+      "links": "docs/brand/toolkit.md; RM /archive",
+      "stream": "shoot"
+    },
+    {
+      "id": "T11",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "optional, inside the release weeks",
+      "title": "Shoot A: hands on the gear",
+      "done": "One hands reel cut and logged, or dropped without loss.",
+      "links": "htn-ep-content.md, optional hands reel 15 to 18 Dec",
+      "stream": "shoot"
+    },
+    {
+      "id": "T12",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "during ramp step 2, so step 3 can open",
+      "title": "Shoot B: Ambertone, desk and screen, by day and by night",
+      "done": "Footage for 2 hands reels and one held face shot is on disk.",
+      "links": "experiment 2; plans/studio-shot-list.md",
+      "stream": "shoot"
+    },
+    {
+      "id": "T13",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "after your call 9",
+      "title": "Shoot C: guitar at home",
+      "done": "One test take per position, synced by the slate hit, on disk.",
+      "links": "plans/handovers/socials/guitar-filming.md",
+      "stream": "shoot"
+    },
+    {
+      "id": "T14",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "during ramp step 3, so step 4 can open",
+      "title": "Shoot D: held face shot, Neukölln at night",
+      "done": "Three usable held takes of 8 to 12 seconds on disk.",
+      "links": "experiment 1; saved-posts review, option B",
+      "stream": "shoot"
+    },
+    {
+      "id": "T15",
+      "phase": "p1",
+      "area": "🎬 Socials",
+      "who": "🙋 Amir",
+      "when": "during ramp step 3, so step 4 can open",
+      "title": "Shoot E: held face shot in daylight",
+      "done": "Three usable held takes on disk, from the cemetery next door or Tempelhofer Feld.",
+      "links": "experiment 1",
+      "stream": "shoot"
+    },
+    {
+      "id": "T16",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "before the first release day",
+      "title": "Type sizes for the 3:4 still, and the feed and thumbnail safe zones",
+      "done": "frame.md carries both, picked by you on renders, after the second-model read.",
+      "links": "frame.md, Known Gaps",
+      "stream": "look"
+    },
+    {
+      "id": "T17",
+      "phase": "p1",
+      "area": "🎵 Release",
+      "who": "🎃 Claude",
+      "when": "after 📅 8 Jan 2027",
+      "title": "Half the Night: what it took and what it gave",
+      "done": "One page: each step taken beyond the light lane (label mails, DJ wave, premiere, listening party) and what it returned by day 28. It feeds your call 2.",
+      "links": "releases/pinocchio-single.json; htn-dj-promo.md",
+      "stream": "year"
+    },
+    {
+      "id": "T18",
+      "phase": "p1",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "after 📅 5 Jan 2027",
+      "title": "Lane split on the profiles",
+      "done": "A one-page proposal with the exact change per platform: two Spotify artist playlists, the Artist Pick rule, Bandcamp tags per release. Your yes, and you apply the profile changes.",
+      "links": "One name, two lanes; 🎵 Release 21",
+      "stream": "look"
+    },
+    {
+      "id": "T19",
+      "phase": "p1",
+      "area": "🎵 Release",
+      "who": "🙋 Amir, then 🎃 Claude",
+      "when": "before the first release day",
+      "title": "Email list: the tool and the sign-up ask",
+      "done": "The tool is chosen, the sign-up link works, the welcome text is approved by you in the main chat. It goes live in the 8 dated weeks.",
+      "links": "your call 8; platform plan of 6 Nov",
+      "stream": "year"
+    },
+    {
+      "id": "T20",
+      "phase": "p1",
+      "area": "🎵 Release",
+      "who": "🎃 Claude",
+      "when": "before the first release day",
+      "title": "Switch kit: every text that changes on release day, as drafts",
+      "done": "Bios per platform, pitch language and the Artist Pick text exist as drafts. You approve each in the main chat. The public texts go live on release day. Pitch texts go out inside the 8 weeks, each one approved by you first.",
+      "links": "docs/brand/positioning.md; the bio skill",
+      "stream": "year"
+    },
+    {
+      "id": "T21",
+      "phase": "p1",
+      "area": "🎵 Release",
+      "who": "🎃 Claude",
+      "when": "the day the first master is finished",
+      "title": "The 8 dated weeks: write their tickets from the release guide",
+      "done": "The guide's steps from 8 weeks out to the evening before are on the board, with real dates counted back from the release date you name, or from the label's calendar if a label releases the song. The TikTok tickets and the teaser reel wake up. Texts already drafted in T19 and T20 are linked, not written twice.",
+      "links": "release guide for the songs, section 2; 🎬 Socials 33; ⚙️ System 24, 29, 33, 35",
+      "stream": "songs"
+    },
+    {
+      "id": "T22",
+      "phase": "p1",
+      "area": "⚙️ System",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "when the first single is named",
+      "title": "The look of the first single: mood, accents, title face",
+      "done": "3 or 4 real options on your photo, made locally with no AI on your photos. Your pick by number, written into the release file.",
+      "links": "frame.md moods; RM /fonts",
+      "stream": "look"
+    },
+    {
+      "id": "T23",
+      "phase": "p2",
+      "area": "⚙️ System",
+      "who": "🎃 Claude",
+      "when": "day 28 after the first release day",
+      "title": "Phase 2: the day-28 read and the first-song review",
+      "done": "The day-28 read is in the release file and ⚙️ System 34 has run: the rules are measured again and rewritten with your yes and the second-model read. The first goals toward the north star (monthly listeners, Spotify followers, saves, the email list) are set from this read, with your yes.",
+      "links": "⚙️ System 34",
+      "stream": "run"
+    },
+    {
+      "id": "T24",
+      "phase": "p3",
+      "area": "⚙️ System",
+      "who": "🎃 Claude",
+      "when": "📅 31 May 2027, in whichever phase we are",
+      "title": "Six-month review and the next plan",
+      "done": "A facts sheet, a second-model read, then the next plan, in that order.",
+      "links": "this plan",
+      "stream": "run"
+    },
+    {
+      "id": "T25",
+      "phase": "p1",
+      "stream": "desk",
+      "area": "⚙️ System",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "December, before the first week sheet",
+      "title": "Content desk: the design, as options first",
+      "done": "One page shows the week sheet, the daily card and where each one appears, in the size you picked (call 13). Then the second-model read, then the build.",
+      "links": "your call 13; the council verdict"
+    },
+    {
+      "id": "T26",
+      "phase": "p1",
+      "stream": "desk",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "the first week of January",
+      "title": "Week sheet number 1",
+      "done": "The week's pieces on one sheet: the photo or shot, the hook and the caption draft for each. You approve it in the main chat.",
+      "links": "the content week"
+    },
+    {
+      "id": "T27",
+      "phase": "p1",
+      "stream": "desk",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "daily, from the first week sheet",
+      "title": "The daily card",
+      "done": "One card a day with one task of 10 to 30 minutes and everything it needs attached. No card on days you mark as off. A skipped card is not repeated.",
+      "links": "T25"
+    },
+    {
+      "id": "T28",
+      "phase": "p1",
+      "stream": "desk",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "with T25",
+      "title": "Content bank: every idea and asset in one list",
+      "done": "One list with the pillar, the source and the status from idea to posted, fed from the photo catalogue, the Shadow Archive, the idea files and your notes.",
+      "links": "shoot-catalogue.json; RM /archive"
+    },
+    {
+      "id": "T29",
+      "phase": "p1",
+      "stream": "desk",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "weekly, from week 1",
+      "title": "The weekly read",
+      "done": "One short read each week: what went out, the rates against the yardstick, what changes in the next sheet.",
+      "links": "🎬 Socials 50, the post log"
+    },
+    {
+      "id": "T30",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎬 Socials",
+      "who": "🎃 Claude",
+      "when": "before the first master is finished",
+      "title": "Content pack per song: timing for the fixed set",
+      "done": "For the fixed set in formats.md: when each piece goes out against release day, and what each needs from you. One page.",
+      "links": "docs/brand/formats.md, objects 1 to 11"
+    },
+    {
+      "id": "T31",
+      "phase": "p1",
+      "stream": "songs",
+      "area": "🎵 Release",
+      "who": "🙋 Amir, with 🎃 Claude",
+      "when": "when you say the time has come",
+      "title": "Introduce the songs: one card per song",
+      "done": "For each song you choose to bring: a working title, the blend (its parts with a rough share, one reference artist or song per part), the feeling in one line, the lyrics, and your own description. You tell it or write it, I keep the card. It feeds the targets and the content ideas for that song. The lyrics and your description stay private working text. Nothing is asked before you open it.",
+      "links": "plans/song-era-ideas.md"
+    },
+    {
+      "id": "T32",
+      "phase": "p1",
+      "stream": "songs",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "after the song cards",
+      "title": "First and second single: a decision sheet",
+      "done": "One sheet per candidate with the same questions: how close it is in your words, the hook, how well it shows who you are now, and what an outside ear said if you asked one. It opens only after your song cards. You decide by ear.",
+      "links": "council: the song closest to done goes first; research: no evidence for strongest first or for holding it back"
+    },
+    {
+      "id": "T34",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎵 Release",
+      "who": "🎃 Claude",
+      "when": "after you pick the speed (call 14)",
+      "title": "The release year on one page",
+      "done": "A year map at your speed: the singles as slots without dates, the add-on points, the EP or album point. Dates enter only when a master exists.",
+      "links": "the release year at three speeds"
+    },
+    {
+      "id": "T35",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "before the first single goes to Symphonic",
+      "title": "Ask Symphonic about the recording code and versions",
+      "done": "A support question, drafted for you to approve and send: how Symphonic keeps the ISRC when a single moves into an EP or album, and its rule on several versions of one recording.",
+      "links": "research-release-year-2026-12-08.md, not known"
+    },
+    {
+      "id": "T36",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "at the start of the 8 dated weeks",
+      "title": "Add-on plan for the first single",
+      "done": "Which add-ons this song gets (a remix by another artist, your own club version, a session video), each with its hours and what it earns on the platforms. You pick.",
+      "links": "the table of release types"
+    },
+    {
+      "id": "T37",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, then 🙋 Amir",
+      "when": "before the first single goes to Symphonic",
+      "title": "Symphonic set-up for the songs",
+      "done": "A short list of what to keep and what to change in Symphonic for the songs, read in the account (Chrome queue applies, nothing changed there): the label name on song releases (our files say Indigo Children Records, an old Symphonic answer says Symphonic Starter), the artist profiles (one name, same Spotify and Apple profiles), the genre per release, the store list (Beatport is for the dance lane), the SoundCloud partner tick, and whether Starter delivers Shorts Previews, more TikTok clips, Content ID for your channel and video to Spotify. The open questions go out in one support ticket together with T35. You decide each change.",
+      "links": "inch-of-shadow-release-guide-songs.md (three open Symphonic questions); T35; board 🎬 Socials 35 (tools we pay for)"
+    }
+  ],
+  "touched": [
+    {
+      "ticket": "🎬 Socials 30 · Content round one",
+      "move": "merge",
+      "cls": "changed",
+      "why": "It becomes the spine of the ramp. Your pick is the order of the steps."
+    },
+    {
+      "ticket": "🎬 Socials 40 · HTN EP content run-up",
+      "move": "keep",
+      "cls": "kept",
+      "why": "It is ramp step 1 and closes with the 21 Dec read."
+    },
+    {
+      "ticket": "🎬 Socials 34, 48 into 50 · post log",
+      "move": "merge",
+      "cls": "changed",
+      "why": "🎬 Socials 50 is approved and does this job. 34 and 48 fold into it."
+    },
+    {
+      "ticket": "🎬 Socials 31 · Brand kit update from the evidence",
+      "move": "keep",
+      "cls": "kept",
+      "why": "A rule change: it needs your yes and the second-model read. Decide at the read of step 3."
+    },
+    {
+      "ticket": "🎬 Socials 33 · Song teaser reel",
+      "move": "keep parked",
+      "cls": "kept",
+      "why": "It wakes in the 8 dated weeks before release."
+    },
+    {
+      "ticket": "⚙️ System 16 · Logo mark",
+      "move": "move up",
+      "cls": "new",
+      "why": "The mark is the first gap in the look of the songs."
+    },
+    {
+      "ticket": "⚙️ System 24, 29, 33, 35 · TikTok",
+      "move": "keep parked",
+      "cls": "kept",
+      "why": "They wake in the 8 dated weeks, with the first song."
+    },
+    {
+      "ticket": "⚙️ System 34 · First-song review",
+      "move": "keep parked",
+      "cls": "kept",
+      "why": "It is the end of phase 2."
+    },
+    {
+      "ticket": "🎵 Release 21 · Vinyl frame mark",
+      "move": "keep",
+      "cls": "kept",
+      "why": "The mark that tells the lanes apart, 📅 5 Jan 2027."
+    },
+    {
+      "ticket": "🎵 Release 19 · Half the Night smart link and pre-save",
+      "move": "close",
+      "cls": "dropped",
+      "why": "It was for Half the Night, and you said not now on 30 Nov. The pre-save for the first song comes from the tickets of the 8 dated weeks."
+    },
+    {
+      "ticket": "🎵 Release 5 · Downtempo grouping",
+      "move": "your call",
+      "cls": "open",
+      "why": "Part of your call 2. Its date of 30 Nov has passed."
+    },
+    {
+      "ticket": "🎵 Release 6 · Song-era label list",
+      "move": "your call",
+      "cls": "open",
+      "why": "Your call 3."
+    },
+    {
+      "ticket": "🎵 Release 10 and 4 · The 80s cover and its licensing",
+      "move": "your call",
+      "cls": "open",
+      "why": "Your call 4."
+    },
+    {
+      "ticket": "🎵 Release 3 · Spotify curator list",
+      "move": "keep parked",
+      "cls": "kept",
+      "why": "No change from this plan."
+    }
+  ],
+  "calls_intro": "Questions that can sit. Tap an option or write your own words; both are saved.",
+  "calls": [
+    {
+      "id": "1",
+      "kicker": "Song timing",
+      "q": "May the plan carry a window for the first song, or no song timing at all?",
+      "files": "The standing rule is that the system never plans song dates and never asks how the songs stand. A window would let the plan count dates back from a first single; without one, everything waits for your word.",
+      "read": "Triggers only. This draft is built that way.",
+      "options": [
+        "Triggers only",
+        "A window is fine"
+      ]
+    },
+    {
+      "id": "2",
+      "kicker": "Electronic lane",
+      "q": "After Half the Night, how much may an electronic release take?",
+      "files": "The September rule was one weekend of prep: no label mails, no DJ waves, no premieres. Half the Night got all three on your 10 Nov yes. The downtempo grouping is still open.",
+      "read": "Decide on 8 Jan, with the day-28 numbers on the table.",
+      "options": [
+        "One weekend again",
+        "Like Half the Night",
+        "Decide on 8 Jan"
+      ]
+    },
+    {
+      "id": "3",
+      "kicker": "The songs",
+      "q": "Do the songs go to labels first, or straight to self-release?",
+      "files": "Career strategy: the songs go to labels in the future, when they are finished, with an answer deadline and a self-release fallback set at that moment.",
+      "options": [
+        "Labels first",
+        "Self-release",
+        "Decide when the first master exists"
+      ],
+      "read": "Self-release first, labels second. The research found no cold-demo route to a major, and our own label mails for Farewell and Half the Night brought no offer. File: plans/strategy/research-labels-signing-2026-12.md."
+    },
+    {
+      "id": "4",
+      "kicker": "The songs",
+      "q": "The 80s cover as a single: yes, no, or later?",
+      "files": "It is the most repeated breakout path in the scene (🎵 Release 10). The licensing route on Symphonic Starter is not checked yet (🎵 Release 4).",
+      "options": [
+        "Yes",
+        "No",
+        "Later"
+      ]
+    },
+    {
+      "id": "5",
+      "kicker": "Hours",
+      "q": "Does the order of the areas from 6 Nov still stand?",
+      "files": "6 Nov: Socials, Release, Income, System, Booking, Studio, with 20+ hours a week. 28 Nov: income as soon as possible. 6 Dec: Studio and Income are not the focus (only in a chat brief, not on disk).",
+      "options": [
+        "The order stands",
+        "Income moves down",
+        "I will write it"
+      ]
+    },
+    {
+      "id": "6",
+      "kicker": "Booking",
+      "q": "Does booking stay DJ only, or do live shows come back with the songs?",
+      "files": "5 Nov: no live shows for now, DJ only. No booking number exists in targets.json.",
+      "options": [
+        "DJ only for now",
+        "Live with the first song",
+        "Decide when the first master exists"
+      ]
+    },
+    {
+      "id": "7",
+      "kicker": "Numbers",
+      "q": "Which numbers lead from January to May?",
+      "files": "The refresh page proposed Instagram and SoundCloud followers as side numbers, next to Spotify followers, the email list and day-28 engagement. This draft adds views per follower as the lead number of Transformation.",
+      "options": [
+        "As drafted",
+        "Followers stay in front",
+        "Set it on 8 Jan"
+      ]
+    },
+    {
+      "id": "8",
+      "kicker": "Email",
+      "q": "Which tool carries the email list?",
+      "files": "Buttondown is in the approved platform plan: free to 100, EU double opt-in. Buttondown against the Bandcamp message tool is still open in the system handover.",
+      "options": [
+        "Buttondown",
+        "Bandcamp",
+        "Not yet"
+      ]
+    },
+    {
+      "id": "9",
+      "kicker": "Content",
+      "q": "In the January content, may a guitar or a wordless take of a song be seen and heard?",
+      "files": "The content research allows experiments on original audio of a studio take without words. The public status rule says the songs era is not announced in copy. Mosseri's advice for a change of direction has two halves: post to explain it, and make the profile look like what it is now about. The first half pulls against the public status rule until release day. Sung clips are call 15.",
+      "options": [
+        "Yes, without words",
+        "Seen, not heard",
+        "Not before release day"
+      ]
+    },
+    {
+      "id": "10",
+      "kicker": "Content",
+      "q": "Which audio sits under the face and process reels?",
+      "files": "Experiment 1 names a released track as named audio. Live and personal clips in the scene use original audio.",
+      "options": [
+        "A released track",
+        "Original audio",
+        "Both, as a test"
+      ]
+    },
+    {
+      "id": "11",
+      "kicker": "Content",
+      "q": "Do the Half the Night trial reels count as round one?",
+      "files": "They test styles made from cover art. Experiment 5 tests three openings: close face, hands and gear, a wide walk-in.",
+      "options": [
+        "Yes",
+        "No, round one starts at step 3"
+      ]
+    },
+    {
+      "id": "12",
+      "kicker": "Shoots",
+      "q": "Who films the held face shots?",
+      "files": "Nothing on disk names a second person or a budget for filming.",
+      "options": [
+        "Tripod, alone",
+        "A second person"
+      ]
+    },
+    {
+      "id": "13",
+      "kicker": "Content desk",
+      "q": "How big does the content desk start?",
+      "files": "You asked for a big system that guides the week and the day. By your own rule a big build shows its options first.",
+      "read": "Sheet and daily card now. The full desk after 4 weeks of real use.",
+      "council": "One 2-hour filming block a week, the agents cut and queue, you approve in 20 minutes.",
+      "options": [
+        "Week sheet only",
+        "Sheet and daily card",
+        "Full desk in Release Manager"
+      ]
+    },
+    {
+      "id": "14",
+      "kicker": "Release year",
+      "q": "At which speed do we plan the first year?",
+      "files": "Our own spacing rule gives a single every 4 weeks, about 13 a year; Spotify allows more. The advised range of 6 to 13 is advice, not measured. Nobody measured fatigue at our size.",
+      "read": "Plan at Steady and keep Maximum as an unlock.",
+      "council": "4 to 5 singles is the realistic first year. Maximum only while two finished masters wait in the drawer.",
+      "options": [
+        "Light",
+        "Steady",
+        "Maximum"
+      ]
+    },
+    {
+      "id": "15",
+      "kicker": "The switch",
+      "q": "Before release day, when may sung clips of the first song go out?",
+      "files": "Your words of 8 Dec: weekly content from January heats before the release, and the release is the official switch. The release guide puts a teaser with the chorus 4 weeks before release, and the pre-save 2 weeks before. Both follow your answer here. Private pitches go out in the 8 weeks either way.",
+      "council": "Sung clips in January spend the switch. Hold them for the 8 dated weeks.",
+      "options": [
+        "Only in the last 8 weeks",
+        "From January",
+        "Not before release day"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "who": "Fable (this chat)",
+      "called": true,
+      "job": "Wrote the plan, the page and the ticket list. Checked the agents' numbers against the files.",
+      "result": "Drafts 1 to 6. Draft 5 is the short layout of 10 Dec, draft 6 carries the fixes of its Opus read."
+    },
+    {
+      "who": "Instagram Brain (ig-expert)",
+      "called": true,
+      "job": "The Instagram side of Transformation: the ramp, what exists, the shoot list, how the open content tickets merge.",
+      "result": "Four steps, five shoots, five questions. Read only: wrote nothing, no API, no browser."
+    },
+    {
+      "who": "Explore (read-only search)",
+      "called": true,
+      "job": "Inventory of the photos, the libraries, the idea files, the made assets and the tools.",
+      "result": "489 photos where the brand kit says 204, 1 marked used; 25 references, 290 effects, 95 fonts; no file describes a single song."
+    },
+    {
+      "who": "Web research agent",
+      "called": true,
+      "job": "One name for two lanes, checked against platform pages and artist interviews. Searched without the artist name.",
+      "result": "The one-name decision holds. Three ways to keep the lanes apart, three things not known. I did not re-open its web sources."
+    },
+    {
+      "who": "Council (llm-council skill)",
+      "called": true,
+      "job": "Five advisors, five peer reviews, one chairman, on the operating model for the first year.",
+      "result": "Three speeds with triggers, the song closest to done goes first, sung clips only in the last 8 weeks. It saw the question only, no files. My question carried two wrong lines (the 0.77x reel, the 1 posted photo); see the council block."
+    },
+    {
+      "who": "Web research agent, second run",
+      "called": true,
+      "job": "Releases per year, more than one release per song, EP and album from singles, which song first.",
+      "result": "Our 4-week rule gives about 13 singles a year and Spotify allows more; remixes count as new, acoustic and live versions do not; no data on fatigue. I did not re-open its web sources."
+    },
+    {
+      "who": "Promotion Brain",
+      "called": false,
+      "job": "Promotion per single.",
+      "result": "Not needed yet: the release guide for the songs covers it. It comes in with the 8 dated weeks."
+    },
+    {
+      "who": "SoundCloud Brain",
+      "called": false,
+      "job": "SoundCloud growth.",
+      "result": "Not needed: the SoundCloud automation continues as planned and is not part of this plan."
+    },
+    {
+      "who": "Opus (fresh reader, started from this chat)",
+      "called": true,
+      "job": "The second-model read: every claim checked at its source, the rules, the logic, the brief.",
+      "result": "Draft 1: approve with fixes, 18 applied. Draft 3: approve with fixes, 20 applied. Draft 5 (the short layout and the decision map): approve with fixes, 4 must and 11 of 12 should applied. Verdicts: plans/strategy/gates/, the three files of the six-month plan."
+    }
+  ],
+  "footer": [
+    "Sources: plans/strategy/six-month-plan-facts-2026-12.md (second-model read 7 Dec) and the files it names; docs/brand/positioning.md; plans/strategy/inch-of-shadow-release-guide-songs.md; plans/strategy/research-content-language-2026-11-05.md; plans/control-panel/shoot-catalogue.json; docs/brand/frame.md; plans/strategy/research-release-year-2026-12-08.md; plans/strategy/six-month-plan/council-2026-12-08.md.",
+    "Private page. The songs are not public, and nothing here is copy for the outside."
+  ],
+  "year": {
+    "title": "The release year at three speeds",
+    "intro": "Our own spacing rule gives a single every 4 weeks, about 13 a year. Spotify allows more. Whether that pace is wise at our size, nobody has measured. You pick a speed, and it can change after every single.",
+    "gears": [
+      {
+        "name": "Light",
+        "singles": "3",
+        "gap": "about 12 weeks",
+        "addons": "1 electronic release",
+        "big": "none"
+      },
+      {
+        "name": "Steady",
+        "singles": "5",
+        "gap": "6 to 8 weeks",
+        "addons": "1 remix by another artist, 1 electronic release",
+        "big": "an EP at the end, with at least 1 unreleased song (the council said 2)"
+      },
+      {
+        "name": "Maximum",
+        "singles": "up to 13; the 8 songs give 8",
+        "gap": "4 weeks",
+        "addons": "a remix or your own club version between singles",
+        "big": "the album: the singles plus at least 1 new song"
+      }
+    ],
+    "types": [
+      {
+        "type": "Remix by another artist",
+        "radar": "yes",
+        "pitch": "not known",
+        "note": "New recording code, remixer credited"
+      },
+      {
+        "type": "Your own club version",
+        "radar": "yes, if it counts as a remix",
+        "pitch": "not known",
+        "note": "Ties the two lanes. It must differ clearly, or it reads as a duplicate (hypothesis)"
+      },
+      {
+        "type": "Acoustic or stripped",
+        "radar": "no",
+        "pitch": "not known",
+        "note": "Spotify leaves these out"
+      },
+      {
+        "type": "Live or session",
+        "radar": "no",
+        "pitch": "not known; a video has its own pitch",
+        "note": "Good as content, not as a release"
+      },
+      {
+        "type": "Instrumental",
+        "radar": "no (vendor claim)",
+        "pitch": "not known",
+        "note": ""
+      },
+      {
+        "type": "Sped-up or slowed",
+        "radar": "not known",
+        "pitch": "not known",
+        "note": "Spam risk when there are many (hypothesis)"
+      },
+      {
+        "type": "A new song as track 2",
+        "radar": "only as a fallback",
+        "pitch": "no",
+        "note": "A 2-track release shows as a single"
+      },
+      {
+        "type": "EP or album from the singles",
+        "radar": "only its new songs",
+        "pitch": "only its new songs",
+        "note": "Same recording codes keep the streams together (distributor sources; Symphonic not confirmed, ticket T35)"
+      }
+    ],
+    "notes": [
+      "From a finished master to release day takes about 8 weeks. That is the clock under every speed.",
+      "Advice in the sources, no study behind it: a single every 4 to 8 weeks, so 6 to 13 a year (hypothesis). Spotify itself would allow about 52 pitched singles a year (hypothesis).",
+      "Council: 4 to 5 singles is the realistic first year, and no alternate versions.",
+      "Not known: whether a remix can be pitched, and how Symphonic keeps the recording code when a single moves into an EP (ticket T35).",
+      "Source: plans/strategy/research-release-year-2026-12-08.md. I did not re-open its web sources."
+    ]
+  },
+  "week": {
+    "title": "The content week",
+    "intro": "A first sketch of the system you asked for. One filming block a week, three pieces out, and one small card a day. The size of the build is your call 13.",
+    "days": [
+      {
+        "d": "Mon",
+        "t": "Week sheet: 3 pieces, each with its shot, hook and caption draft",
+        "who": "🎃 prepares, 🙋 20 min"
+      },
+      {
+        "d": "Tue",
+        "t": "Piece 1: a photo or carousel from the catalogue",
+        "who": "🙋 posts"
+      },
+      {
+        "d": "Wed",
+        "t": "Filming block, 2 hours, inside a studio session",
+        "who": "🙋"
+      },
+      {
+        "d": "Thu",
+        "t": "Cuts ready, 2 versions each",
+        "who": "🎃 cuts, 🙋 picks"
+      },
+      {
+        "d": "Fri",
+        "t": "Piece 2: the reel",
+        "who": "🙋 posts"
+      },
+      {
+        "d": "Sat",
+        "t": "Piece 3: process or a story set",
+        "who": "🙋 posts"
+      },
+      {
+        "d": "Sun",
+        "t": "The read: rates against the yardstick, next sheet drafted",
+        "who": "🎃"
+      }
+    ],
+    "notes": [
+      "Daily card: one task a day of 10 to 30 minutes, with everything it needs attached.",
+      "The week above is the full week. The ramp starts with one piece a week and climbs to three.",
+      "The days are placeholders. You set them.",
+      "Captions are drafts until you approve them in the main chat."
+    ]
+  },
+  "council": [
+    {
+      "h": "Where it agrees",
+      "items": [
+        "The vocal is the blocker. Without a finished master every calendar is fiction.",
+        "Realistic first year: 4 to 5 singles, not 13.",
+        "Content: face close to the lens, one filming block a week, agents cut and queue, no date cards.",
+        "Biggest risk: building the system feels like progress while the vocals wait."
+      ]
+    },
+    {
+      "h": "Where it clashes",
+      "items": [
+        "Ceiling: one advisor planned 10 release moments, four called that fiction with no master.",
+        "Choosing singles: four advisors let clip saves decide, one picks the song closest to done. The chairman sided with the one: about 800 views from electronic followers cannot rank 8 songs.",
+        "Formats: one drops EP and album, two close with an EP, one wants the album.",
+        "January: one says heating without a date heats nothing, two start in January."
+      ]
+    },
+    {
+      "h": "Its recommendation",
+      "items": [
+        "Three speeds with triggers: 3 singles as the floor, 5 as the target, every 4 weeks only with two masters in the drawer.",
+        "Single 1 is the song closest to done, single 2 the next. One outside ear before it ships.",
+        "January runs on the photo backlog and process. Sung clips start when the master of single 1 is finished, so the 8 weeks to release are the dated heat-up.",
+        "Guards: vocal hours booked first, the agents build the system, no public date before a master."
+      ]
+    },
+    {
+      "h": "What I did not take over",
+      "items": [
+        "A rough vocal on all 8 songs this week, outside vocal help if no vocal is finished by the end of February, and vocal hours booked first each week. The council did not know your rule that the system never asks about the songs or dates them. All three stay its view, not tickets.",
+        "One outside ear before the first single ships: kept only as an optional line on the decision sheet (T32), not as a ticket.",
+        "No alternate versions: the council advised against them. The plan still shows a remix and your own club version as options (Steady, Maximum, T36), because you asked what the same release can give.",
+        "EP: the council said 2 unreleased songs, the plan says at least 1.",
+        "Transcript: plans/strategy/six-month-plan/council-2026-12-08.md."
+      ]
+    },
+    {
+      "h": "Two errors in my question to the council",
+      "items": [
+        "I wrote that the best own reel reached 0.77 views per follower. 0.77x is the yardstick; the Farewell reel reached about 0.9x.",
+        "I wrote that only 1 of the 489 photos was ever posted. The catalogue shows 1 marked as used; posted photos were not counted.",
+        "Two advisors lean on the second line (\"the problem was never a missing system\"). Read that argument with this in mind."
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "desk",
+      "name": "Content desk",
+      "line": "the system for the week and the day",
+      "what": "A Monday week sheet and one small card a day that tell you what to make.",
+      "who": "🎃 builds it, 🙋 approves",
+      "stage": "built in Prepare, runs from Warm"
+    },
+    {
+      "id": "ramp",
+      "name": "Weekly content",
+      "line": "the warm stage, from January",
+      "what": "One piece a week, growing to three: photos, hands and process, your face.",
+      "who": "🙋 films and posts, 🎃 prepares, cuts and reads the numbers",
+      "stage": "Warm"
+    },
+    {
+      "id": "shoot",
+      "name": "Shoots",
+      "line": "what you film",
+      "what": "Five small shoots: hands, the studio desk, guitar at home, your face at night, your face in daylight.",
+      "who": "🙋",
+      "stage": "Prepare and Warm"
+    },
+    {
+      "id": "songs",
+      "name": "Songs",
+      "line": "when you bring them in",
+      "what": "You bring them in when you choose. One card per song, then first and second single.",
+      "who": "🙋 opens it, 🎃 keeps the cards",
+      "stage": "Warm, on your word"
+    },
+    {
+      "id": "year",
+      "name": "Release year",
+      "line": "speed, add-ons, EP, album",
+      "what": "The year on one page at your speed, the add-ons, the release-day texts, the email list.",
+      "who": "🎃 drafts, 🙋 approves",
+      "stage": "before Heat"
+    },
+    {
+      "id": "look",
+      "name": "Look and lanes",
+      "line": "the mark, the sizes, one name",
+      "what": "The mark, the missing sizes, the look of the first single. One name on both lanes.",
+      "who": "🎃 shows options, 🙋 picks",
+      "stage": "Prepare to Heat"
+    },
+    {
+      "id": "run",
+      "name": "Running the plan",
+      "line": "checkpoints, numbers, board",
+      "what": "Eight dated checkpoints, the numbers, the reviews.",
+      "who": "🎃",
+      "stage": "all phases"
+    }
+  ],
+  "road_intro": "A step ends when something happens, not on a date. Tap a decision to see the options and answer it.",
+  "road": [
+    {
+      "id": "prepare",
+      "phase": "1",
+      "name": "Prepare",
+      "when": "December 2026",
+      "current": true,
+      "what": "Half the Night comes out. I design the content desk: the weekly sheet that tells you what to make. Optional for you: one hands shoot.",
+      "ends": "when the first week sheet is ready.",
+      "watch": "",
+      "decisions": [
+        {
+          "call": "13",
+          "q": "How big does the content desk start?"
+        },
+        {
+          "q": "The order of the weekly content",
+          "how": "Four steps: the release weeks, photos of you, hands and process, your face into the lens. You say yes or change the order (ticket T5)."
+        },
+        {
+          "call": "15",
+          "q": "When may sung clips of the first song go out?"
+        },
+        {
+          "call": "9",
+          "q": "May a guitar or a wordless take be seen and heard in January?"
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "phase": "1",
+      "name": "Warm",
+      "when": "from January 2027",
+      "what": "Weekly content that shows your world: photos first, then hands and process, then your face. One piece a week, growing to three. No song is announced.",
+      "ends": "when the first master is finished.",
+      "watch": "views per follower on reels, against the 0.77x mark (as drafted; your call 7 is open).",
+      "decisions": [
+        {
+          "q": "Which song comes first, and which second?",
+          "how": "You decide by ear. To help, there is a listening list of playlists ranked by your main references, R. Missing and Crystal Castles (https://claude.ai/artifact/WDLJyGYBWpprvBeJMufNXw): you listen and tick which ones you could make a song for. When you bring songs in, I keep one card per song. The council's view: the song closest to done goes first. The 80s cover as a single belongs to this choice (smaller question 4)."
+        },
+        {
+          "q": "Who do we target, and which playlists do we aim at?",
+          "how": "The playlist part is ready as a listening list (file: plans/strategy/playlist-listening-list-2026-12.md). The rest is parked by you since 11 Dec: who the Instagram and SoundCloud sessions follow for the songs, and whether SoundCloud stays electronic. It opens when you describe the songs: each song as a blend (parts with a rough share, one reference per part). Until then the sessions run as they are."
+        },
+        {
+          "q": "How do we bring listeners, and with how much money per single?",
+          "how": "Parked by you on 12 Dec: in the plan, to work on together later. The research is ready: 32 routes (Spotify, radio in Europe, curators, press, ads, live, Reddit, a manager before a label) and a roadmap toward 10,000 monthly listeners at three budgets per single: free, about EUR 500, about EUR 2,000. Two points are open in it: the rule 'money only behind a song that shows saves' has no yardstick yet, and the subreddits' own rules need a check in a browser. File: plans/strategy/research-growth-routes-2026-12.md."
+        },
+        {
+          "call": "14",
+          "q": "At which speed do we plan the first year?"
+        },
+        {
+          "call": "3",
+          "q": "Labels first, or straight to self-release?"
+        },
+        {
+          "call": "2",
+          "q": "How much may the next electronic release take?"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "phase": "1",
+      "name": "Heat",
+      "when": "8 weeks, from a finished master",
+      "what": "The dated countdown from the release guide: private pitches, TikTok opens, the email sign-up goes live. The teaser and the pre-save follow your answer on sung clips.",
+      "ends": "on release day of the first song. That day is the official switch.",
+      "watch": "",
+      "decisions": [
+        {
+          "q": "The release date",
+          "how": "You name it when the master is finished. Every date in the 8 weeks is counted back from it. If a label takes the song, the dates come from the label's calendar."
+        },
+        {
+          "q": "What extra does the first single get?",
+          "how": "A remix by another artist, your own club version, a session video. I show each with its hours and what it earns. You pick."
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "phase": "2",
+      "name": "",
+      "when": "release day to day 28",
+      "what": "Bios and the profile change on release day. Then 28 days by the release playbook, and an honest read of what the song did.",
+      "ends": "when the day-28 read and the first-song review are written.",
+      "watch": "release engagement at day 28, Spotify followers, the email list. The count toward the north star (10,000 monthly listeners) starts here.",
+      "decisions": [
+        {
+          "q": "Which rules change after the first song?",
+          "how": "The first-song review measures every rule from the electronic era again. A rule changes only with your yes."
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "phase": "3",
+      "name": "",
+      "when": "from then on",
+      "what": "Singles at your speed: Light is 3 a year, Steady is 5, Maximum is up to 13 by our own 4-week rule (your 8 songs give 8). Add-ons from the same songs, an EP or an album, and an electronic release from time to time.",
+      "ends": "never. The review on Mon 31 May 2027 writes the next plan.",
+      "watch": "Spotify followers and monthly listeners, the email list.",
+      "decisions": [
+        {
+          "q": "After every single: same speed, slower or faster?",
+          "how": "The speed can change after every single. Maximum opens only while two finished masters wait."
+        },
+        {
+          "q": "An EP or an album?",
+          "how": "Open until the singles show how it goes. An EP closes a Steady year, the album closes a Maximum year. Only its unreleased songs can be pitched. Your idea of 12 Dec: 3 singles, then an EP with the 3 plus 1 new song, and the album later with the songs still unreleased. Research: plans/strategy/research-singles-vs-album-2026-12.md."
+        }
+      ]
+    }
+  ],
+  "work_intro": "Seven blocks of work. The single tickets behind each block are in the detail, and each is written out only when its block starts."
+}

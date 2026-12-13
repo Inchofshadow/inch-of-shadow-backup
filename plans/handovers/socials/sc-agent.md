@@ -93,6 +93,9 @@ New since 11-06: Raw Signal + Dan Vaxx (both followed back 11-19/20, thank-you n
 - Approved: the 63 who followed back 60+ days ago -> plans/sc-sweep-2026-12/sweep-63-2026-12.json (run_day 16/16/16/15). Tracker entries tagged planned_sweep (backup backups/sc_follow_tracker.before-quiet-mutual-tag-2026-12-01.json); the logger skips the CHURN ALERT for tagged entries only (test in tests/test_sc_followings_floor.py). UNFOLLOW_CATCHUP_DAYS 12-02..12-05 = 16/16/16/15 (10:00 sessions skip U2; the 16:00 runs do regular batch + list). One-time tasks sc-quiet-mutual-sweep-1-1202 .. -4-1205, prompts plans/sc-sweep-2026-12/run-N.md.
 - Old data: 13 of 80 mutuals we unfollowed left (16%). Stage 2 (95 who followed back 30-60 days ago) only if churn stays low and Amir says so.
 - Amir: "ask me in 5 days how i feel about it". Task sc-quiet-mutual-sweep-checkin-1206 (12-06 11:00) posts the check-in with numbers to the 🎬 Socials chat; when its notice reaches this chat, ask him here too.
+- 12-06 status: runs 1-4 did 32 of the 63, 1 kept (Ab Wilson, inbox), 30 left. Runs 3-4 hit the day click stop (76/75) because the 10:00 session (43-49 clicks) + 20 regular unfollows count toward the same stop.
+- 12-06 Amir (via 🎬 Socials) "Also sweep the 95": plans/sc-sweep-2026-12/sweep-124-2026-12.json = 30 leftovers + 94 who followed back 30-60 days before 12-01 (DJ HYCATA already gone), 31 a day 12-07..12-10. Outreach/keep/gone re-checked; inbox guard runs live each run. 94 tracker entries tagged planned_sweep "quiet-mutual 2026-12-06 (Amir go)" (backup backups/sc_follow_tracker.before-quiet-mutual-tag-2026-12-06.json). UNFOLLOW_CATCHUP_DAYS 12-07..12-10 = 44 each (click stop 104, unfollow cap 64; config backup backups/sc_engagement_config.before-sweep124-2026-12-06.py). One-time tasks sc-quiet-mutual-sweep-5-1207 .. -8-1210 at 16:00, prompts run-5..8.md (template run-prompt-template-2.md). Tasks were saved WITHOUT Auto mode (created from a session-relayed turn): runs may pause on permission prompts.
+- Unrelated: tests/test_stats_collect_skip.py fails (fixed 11-05 date fell out of the 30-day window); IG stats, not SC.
 
 ## Unfollow wait 10 -> 6 days, 2026-12-01 (Amir "6 days")
 Why: ratio 1.26 (11-24) -> 1.11 (11-30). 20 follows/day but only 5-9 unfollows/day, because the 10-day wait left few accounts due (follows from 11-20..11-23 were capped at 10/day). Since 10-01, 88% of follow-backs came by day 4, 95% by day 6. Change: UNFOLLOW_AFTER_DAYS = 6 (config backup scene_intelligence/backups/sc_engagement_config.before-unfollow6-2026-12-01.py); planner uses followed_at + 6 for older follows too. 12-01 check: 57 due now (20 in batch, 37 deferred), so ~20 unfollows/day until the backlog clears (~12-03). Goal: ratio up before the 12-11 Half the Night release; estimate ~1.25 on 12-11 with 20 follows/day (hypothesis). Set back to 10 only on Amir's word.
@@ -183,3 +186,41 @@ grows every session; the SC tracker health refresh writes a 500 KB `.bak` three 
 - `.bak.*` files: keep 14 days, then Trash (never rm), and add `scene_intelligence/*.bak.*` to `.gitignore` so they never enter git (the 23 files under `backups/sweep-20260831/` stay as they are).
 - Test: one session after the rotation must log, score and report exactly as before.
 Reply in your handover's "Ticket updates" with yes / change / no.
+## 12-06 10:00 session stall (fixed 21:57)
+- 10:00 run logged 20 unfollows, then a like log without --contact-key failed; it ran a piped grep, sat on a permission prompt 10:08-10:56 and died (no report). 13:00 retry skipped by design (20 actions logged).
+- Fixes (Amir "make the fixes and run it now"): sc-engagement SKILL.md now carries the exact sc_like command (--contact-key = artist slug) and a never-grep line (backup SKILL.md.bak-2026-12-06; the retry task reads the same file). Missed marshall like logged 21:57. Session re-run via Run now at 21:57 (local_532d417f).
+- Sweep tasks 5-8: Auto mode set by Amir 12-06 ("i did 2 already").
+- 12-07 02:07: SC pause cleared on Amir's "Yes, resume" (pause was cap violation sc_unfollow 21 > 20 from the 12-06 21:58 re-run, score 7/10). Gates for 12-07: cooldown CLEAR, pauses none, catch-up cap 64 (10:00 skips U2), VERDICT GO.
+- Finding, no change without Amir's go (engagement code): --plan-unfollows hands out a full batch of N without subtracting unfollows already logged that day, so a same-day re-run can exceed the cap. Possible fix: plan min(N, day cap - today's logged unfollows).
+- 12-07 Amir "Yes, fix it": --plan-unfollows now plans min(N, day cap - unfollows already logged today) via unfollow_plan_limit(); prints "0 candidates: cap already reached" when nothing is left. Checked on the real log: 12-06 -> 0 (21/20 logged), 12-07 -> 20 of cap 64, leaving 44 for sweep run 5's 31. Tests tests/test_sc_plan_unfollows_daycap.py. Backup backups/sc_engagement.before-planner-daycap-2026-12-07.py.
+- 12-07 16:00 sweep run 5 failed at 16:24 (network ENOTFOUND), 0 unfollows on 12-07. Amir 12-08 "Run 5 now, shift 6-8": task 5 re-armed for 12-08 03:50 (run_day 2026-12-07 accounts; 12-08 is a catch-up day, cap 64). Task 6 -> 12-09 16:00, task 7 -> 12-10 16:00 (prompts keep their planned run_day). UNFOLLOW_CATCHUP_DAYS + "2026-12-11": 44 (backup backups/sc_engagement_config.before-shift-2026-12-08.py). run-6..8.md re-dated.
+- Task 8 moved by Amir's ask to 12-11 00:10, the night after run 7 (before the 10:00 session; 12-11 cap 64 already set).
+
+## SC inbox: Half the Night release messages 2026-12-11 (from the 🎵 EP chat brief, Amir go in this chat)
+Live inbox read 14:24, drafts + send log in plans/sc-inbox-htn-release-2026-12-11.md. Sent 14:31-14:37: 14 messages (link = HTN track inside the EP set, Pinocchio plays next, checked) + 🔥 comments on Andre Heil and DJ Jedi Master tracks. Kurt Kjergaard excluded (Amir answered him on IG). Minus RF Star, Mtrex, Neurish sent ~14:40 on his yes (17 in all). Chrome queue: the hook knows this chat as session bd15e6e3-a4ea-4eeb-ac1e-b7887414f629, claim with that id.
+
+### SC show-host DMs, Half the Night (2026-12-11 ~17:25-17:32)
+- Source: plans/htn-show-hosts-post-release-2026-12-11.md (approved by Amir in the 🎵 EP chat ~16:05), relayed by the EP chat.
+- Pre-check: the full SC inbox (36 threads) had no earlier thread with any of the 4, so all were new conversations.
+- Sent word for word via the profile Message form, with the recipient chip checked before each send:
+  - Dynamic D (Dennis) /dennis-vd-berg
+  - Pierre Rubin // DJ Gerhardt /bengerhardt
+  - GANGHAUS /ganghaus1
+  - Hypnotic Groove /hypno_groove
+- Verified: all 4 sit at the top of the inbox, once each. My tab is closed; Chrome is released. The 13 IG message tabs were not touched.
+- Seen: Dan Vaxx replied ~1h earlier ("The Cream Caramel track is available for any label..."). No reply sent.
+
+### SC DM Jouan Reid, Half the Night DJ wave (2026-12-12 18:59)
+- Text relayed by the 🎵 EP chat (approved there 12-12). The first send was blocked by the permission check because the approval was relayed; Amir then said "Yes, send it" in this chat.
+- Pre-check: none of the 40 inbox threads was with him. Sent word for word via the profile Message form (recipient "jouan reid" checked first); it shows once at the top of the inbox. Chrome released.
+- Seen: DJ Slowbridge replied "True!" ~1h earlier. No reply sent.
+
+### SC prefill for Amir to send (2026-12-12 ~19:15)
+- Filled in 6 tabs in his Chrome, NOT sent (Amir sends):
+  - Replies: TheTallMan (thanks + Bandcamp code 5z3m-xeus, the 4th code; log it in htn-dj-promo.md once sent), Curioxas ("I'll give it a listen"), erhan__music ("Congrats on the new track!", no repost promise).
+  - DJ wave new threads (texts from plans/htn-dj-wave-2026-12-14.md): Vox Sinistra, Innershades, Tassilo Vanhöfen. None had an earlier inbox thread (41 threads checked).
+- Checked, no reply needed: DJ Slowbridge (Amir already wrote "True!"), KSNXSGT ("<3"), Dan Vaxx (said he'd like the track + a label note about his own track).
+- 19:20 Amir: "exclude replies for now". The 3 reply boxes were emptied (TheTallMan, Curioxas, erhan__music); code 5z3m-xeus stays unused. Only the 3 DJ-wave forms stay filled.
+- ~19:30 Amir got "Unable to send message. Please retry." on Innershades. Inbox check: none of the 3 DJ-wave messages (Vox Sinistra, Innershades, Tassilo) went out; last sent = Jouan Reid 18:59. Cause unknown (hypothesis: SoundCloud limit on new conversations per day, 5 new ones 12-11/12-12). Chrome released.
+- Amir: Innershades line = "I've really liked your music for years and play it often in my sets!" (not prefilled; Chrome released, send was failing).
+- ✅ Amir sent Vox Sinistra + Tassilo Vanhöfen himself (both seen at the top of the inbox, 12-12 evening). Innershades DROPPED by Amir ("dont work"). SC DJ wave list is now done (Quadratschulz + Pagliara excluded 12-12).

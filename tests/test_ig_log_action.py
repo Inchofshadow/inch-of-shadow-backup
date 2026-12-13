@@ -159,7 +159,8 @@ def test_gates_stop_on_pause(monkeypatch, tmp_path, capsys):
 def test_gates_stop_on_off_day_and_night(monkeypatch, tmp_path):
     _gate_env(monkeypatch, tmp_path)
     assert ss.gates(now=_dt(2026, 9, 22, 15, 4, tzinfo=_B)) == 3  # Tuesday
-    assert ss.gates(now=_dt(2026, 9, 21, 22, 5, tzinfo=_B)) == 3  # after 22:00
+    assert ss.gates(now=_dt(2026, 9, 21, 23, 30, tzinfo=_B)) == 3  # at the 23:30 cutoff (Amir 2026-12-07, was 22:00)
+    assert ss.gates(now=_dt(2026, 9, 21, 23, 29, tzinfo=_B)) == 0  # one minute before: still clear
 
 
 def test_gates_stop_when_session_already_ran(monkeypatch, tmp_path):
@@ -202,3 +203,12 @@ def test_ledger_release_claim_browser_only(tmp_path):
     assert [(r["date"], r["script"]) for r in left] == [
         ("2026-09-26", "ig_probe"), ("2026-09-25", "ig_session")]
     assert dl.release_claim("ig_session", "2026-09-26", path=p) == 0
+
+
+def test_cutoff_warning_from_2330_on_and_never_on_a_halt():
+    # 2026-12-08: the night cutoff is a stop time, not only a start gate
+    assert la.cutoff_warning(_dt(2026, 12, 9, 23, 29, tzinfo=_B), "ig_follow") is None
+    msg = la.cutoff_warning(_dt(2026, 12, 9, 23, 30, tzinfo=_B), "ig_follow")
+    assert msg and "23:30" in msg and "session_halt" in msg
+    assert la.cutoff_warning(_dt(2026, 12, 9, 23, 45, tzinfo=_B), "session_halt") is None
+    assert la.cutoff_warning(_dt(2026, 12, 9, 15, 0, tzinfo=_B), "ig_like") is None

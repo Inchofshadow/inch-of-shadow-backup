@@ -14,7 +14,7 @@ Reference: Yuval's rate card (`Yuval_Mixing_Rate_Card_2026.pdf`). Written 2026-1
 | Instrumental version mix ✅ PICKED €100 (Amir, 11-12) | €100 | €119 | €100 | €80 | €60 |
 | Stem mastering ✅ PICKED €270 (Amir, 11-12) | €270 | €321.30 | €270 | €215 | €160 |
 | Vinyl mastering (incl. digital version) ✅ PICKED €150 (Amir, 11-12) | €150 | €178.50 | €150 | €120 | €90 |
-| Express, 48 h, up to 4 tracks ✅ PICKED €100 (Amir, 11-12) | €100 | €119 | €100 | €80 | €60 |
+| Express, 48 h, up to 4 tracks ✅ CHANGED 12-08 to +€50 per track (was €100 flat, Amir 11-12) | €100 | €119 | €100 | €80 | €60 |
 
 Facts behind the columns:
 - Yuval adds 19% VAT on top (his Kfir estimate: 10 x €110 + €209 VAT = €1,309).
@@ -50,7 +50,7 @@ What "alt" and "instrumental" are (Amir asked 11-12):
 >
 > **Delivery time**
 > Mix / master: within 10 days after the files and the first payment arrive (usually faster).
-> Express: €100 for delivery within 48 hours, up to 4 tracks (when available).
+> Express: +€50 per track on top of the service price, delivery within 48 hours, up to 4 tracks (when available).
 >
 > **Credit** (added 11-19, approved by Amir 11-19)
 > A mixing / mastering credit for Amir Miller is required in social media posts about the release.

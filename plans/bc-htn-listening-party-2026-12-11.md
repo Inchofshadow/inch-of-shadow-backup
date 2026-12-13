@@ -1,5 +1,7 @@
 # 🎬 Socials 14 · Bandcamp listening party, Half the Night EP, Fri 2026-12-11
 
+**❌ CANCELLED 2026-12-08 by Amir; event deleted on Bandcamp. Message B is APPROVED 12-08 without the party line; the approved text is in plans/handovers/release/half-the-night-ep.md.**
+
 Written 2026-11-13 by the Bandcamp side chat. Amir's yes (11-13): "lets try but i dont believe someone will come". So: small, few clicks, no extra promotion. Nothing scheduled, nothing sent. All texts below are DRAFTS; his-voice text is approved in the main 🎵 Release EP chat before use.
 
 ## Facts

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotify Header Pick</title>
+<meta name="claude:search" content="A pick sheet comparing three versions of a wide artist header image: the old one and two fixed ones. Each option shows how it looks in the desktop player, in a square phone crop, and the full image with crop boxes. Click any image to zoom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet darkroom contact sheet, let the art speak
+   IDEA: a proof sheet laid on the light table, one strip per option
+   PICTURE: the three header strips themselves, as the player shows them
+   COLOUR and TYPE: warm black of the cover, ivory text, blood-moon red accent; Barlow Condensed like the cover
+   LAYOUT: one column of option cards, desktop strip big, phone + full below */
+:root{color-scheme:dark;--bg:#0f0d0c;--card:#181513;--ink:#ece6da;--mute:#a59d90;--red:#e0331f;--line:#2c2724}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 10px;text-wrap:balance}
+.lede{color:var(--mute);max-width:68ch;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(14px,2.5vw,24px);margin-top:24px}
+.card h2{font:700 26px/1.1 "Barlow Condensed",sans-serif;margin:0 0 4px}
+.card .note{color:var(--mute);margin:0 0 14px}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-left:6px;vertical-align:middle}
+.tag.new{border-color:var(--red);color:#ffb3a8}
+figure{margin:0}
+figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+img{display:block;width:100%;height:auto;border-radius:4px;cursor:zoom-in;background:#000}
+.desk{position:relative}
+.desk .name{position:absolute;left:3%;bottom:12%;font:700 clamp(18px,4.2vw,54px)/1 Barlow,sans-serif;color:#fff;text-shadow:0 2px 12px #000;pointer-events:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:16px;margin-top:16px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.zoom.on{display:flex}.zoom img{max-width:100%;max-height:100%;width:auto;cursor:zoom-out}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+@media(prefers-reduced-motion:no-preference){img{transition:opacity .2s}img:hover{opacity:.9}}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Spotify header: pick one</h1>
+  <p class="lede">The top image in each card is what the Spotify desktop player shows. I measured it in your Chrome on 12-08: a wide strip, with the top and bottom of the image hidden. Your name sits on the bottom left. The square under it is a guess at the phone crop, not measured. Click any image to zoom.</p>
+
+  <div id="cards"></div>
+
+  <div class="legend">
+    <span><i style="background:#00ffff"></i>desktop view (measured)</span>
+    <span><i style="background:#ff5050"></i>where your name text sits</span>
+    <span><i style="background:#ffd200"></i>phone, square (guess)</span>
+    <span><i style="background:#ff8c00"></i>phone, 4:3 (guess)</span>
+  </div>
+</main>
+<div class="zoom" id="zoom"><img alt=""></div>
+<script>
+{
+const opts=[
+  {k:"d",t:"Old D",tag:"what you uploaded",cls:"",n:"2660 x 1140. The moon touches the top edge on desktop, and a phone crop cuts it."},
+  {k:"d2",t:"D2: same picture, moon in view",tag:"new",cls:"new",n:"3000 x 1286, the cover's own full width with no resampling. The whole moon sits in the desktop strip. On a phone the moon may still be cut."},
+  {k:"d3",t:"D3: moon moved to the centre",tag:"new",cls:"new",n:"Like D2, but the moon, owl and star moved toward the middle, so the whole moon fits a square phone crop too. Pieces are from the cover, no AI."}
+];
+document.getElementById("cards").innerHTML=opts.map(o=>`
+  <section class="card">
+    <h2>${o.t}<span class="tag ${o.cls}">${o.tag}</span></h2>
+    <p class="note">${o.n}</p>
+    <figure class="desk"><img src="img/${o.k}-desktop.jpg" alt="${o.t}, desktop player view"><span class="name">Inch of Shadow</span></figure>
+    <figcaption>Desktop player</figcaption>
+    <div class="row">
+      <figure><img src="img/${o.k}-phone.jpg" alt="${o.t}, square phone crop"><figcaption>Phone, square crop (guess)</figcaption></figure>
+      <figure><img src="img/${o.k}-full.jpg" alt="${o.t}, full image with crop boxes"><figcaption>Full image with crop boxes</figcaption></figure>
+    </div>
+  </section>`).join("");
+const z=document.getElementById("zoom"),zi=z.querySelector("img");
+document.getElementById("cards").addEventListener("click",e=>{const i=e.target.closest("img");if(!i)return;zi.src=i.src;zi.alt=i.alt;z.classList.add("on")});
+z.addEventListener("click",()=>z.classList.remove("on"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")z.classList.remove("on")});
+}
+</script>
+</body>
+</html>

@@ -218,7 +218,7 @@ He reads, he clicks, you resume only on his explicit confirm.
     popup) in the last 72h → refuse (§4.2). API-surface throttles
     (429 / soft throttle on profile reads) do NOT block sessions —
     the engine's gate knows the difference (2026-09-06).
-[ ] Slot: 15:00 Berlin; late start acceptable to 22:00. After 22:00 → skip
+[ ] Slot: 15:00 Berlin; late start acceptable to 23:30 (Amir 2026-12-07, was 22:00). After 23:30 → skip
     the day (night clicking is a bot pattern).
 [ ] Active pre-release campaign in promotion_log.json? (Engine handles
     promo priority; just note it.)
@@ -428,6 +428,10 @@ to escalate. infrastructure = Chrome/renderer/token/tooling died. Anything
 else is NOT a halt reason and volumes score normally. A halt never masks a
 CAPTCHA — detection deductions always apply.
 
+NIGHT CUTOFF MID-SESSION (Amir 2026-12-08): 23:30 Berlin reached → make no
+further clicks, log `session_halt --reason "safety: 23:30 cutoff"`, then close
+as normal. The cutoff is a stop time, not only a start gate. ig_log_action.py
+prints a [CUTOFF] line on every action logged from 23:30 on; obey it.
 MID-SESSION PAUSE >15 min waiting on Amir → refresh + re-verify scope;
 >60 min → end safely (slot consumed). SESSION DURATION target <= 50 min.
 OFF-LIMITS surfaces: Activity, Notifications, Search, Reels feed, Saved,

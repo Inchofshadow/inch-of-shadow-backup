@@ -282,3 +282,26 @@ Best monthly lane = Claude Code skills; none reaches 500/month alone on the 11-0
 ### Ticket updates (round 2, 12-06)
 - New 💶 Income ticket: "Income ideas round 2" · status done · who claude · note "plans/income-ideas-round2-2026-12.md".
 - Proposed 💶 Income ticket: "Expert network profiles" · bucket next · who amir · next_step "Amir: yes/no; if yes Claude drafts the topic lines from the CV, Amir signs up himself (GLG first)".
+
+## KSK builder: learn week part 1 (side chat, 2026-12-09, $0, web search + official KSK site as text)
+- Amir picked A (KSK learn week). File: plans/ksk-builder/LEARN-week1.md.
+- Found: still no paid KSK tool or template (EN or DE); free English guides are strong traffic rivals; forms German only, signed return by post only;
+  insured shrinking 191,099 (2024) -> 183,383 (2026); ~14,475 applications/yr (2023, secondary). Rescore 6 -> 5.
+- Legal: Smartlaw allows a fixed form-filler; no "you qualify" verdicts and no AI Widerspruch in v1; lawyer check before launch.
+- Open: search volume (Amir's keyword tool), the real Fragebogen PDF (download needs Amir's yes), non-German share, lawyer cost.
+- Nothing built, downloaded, bought or sent.
+
+### Ticket updates (KSK learn, 12-09)
+- 💶 Income "KSK builder: learn week": bucket now · who amir · next_step "Amir: OK to download the 2 official KSK PDFs + run keyword volumes; then go/no-go".
+
+## KSK builder: go / no-go report (side chat, 2026-12-09, $0, web + KSK site + law texts)
+- File: plans/ksk-builder-report-2026-12.md (9 parts: product, demand, competition, legal, SEO, build, money, risks, verdict).
+- Verdict: go only if a 2-week demand test passes; no-go as the fastest route to +500 EUR/month. Middle case ~170 EUR/month at month 6, ~390 at month 12; start costs ~700-1,850 EUR + Gewerbe.
+- New facts: questionnaire = 10 pages, 28 questions (version 08.2025), max 30 proof pages, post only; starters among insured 4,642; Kulturspace 60-790 EUR; § 10 RDG puts personal KSK advice with lawyers/Rentenberater; first application not yet online, most other KSK forms are (BundID).
+- The 2 official KSK PDFs were fetched as scratch, read as text, moved to the Trash (task brief allowed scratch downloads).
+- Open with Amir: is he in the KSK, VAT status, residence permit scope, Impressum address; keyword volumes from his tool.
+- Nothing built, bought, registered or signed up for. Fable gate pending (Opus to read the report).
+
+### Ticket updates (KSK report, 12-09)
+- New 💶 Income ticket: "KSK builder go/no-go report" · status done · who claude · note "plans/ksk-builder-report-2026-12.md".
+- 💶 Income "KSK builder: learn week": next_step "Amir: read the verdict; yes/no to the 2-week landing page test; answer the 4 questions".

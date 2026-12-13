@@ -1,0 +1,229 @@
+[
+ {
+  "name": "Full live-set uploads, with timestamps and track IDs",
+  "insight": "The most consistent gratitude in the set goes to full-show recordings. Fans who missed a show, were in hospital or want to relive the night thank the uploader. They then annotate the video themselves: setlists with timestamps, corrections of song titles, questions about the closing track, and notes on which favourites were left out. Audio quality is judged closely, both praised and criticised.",
+  "examples": [
+   "thanks from a fan who could not attend because of hospital",
+   "commenters posting full timestamped setlists, including the artist's intro and thank-you speeches",
+   "several people asking what song played at the end of the show",
+   "complaints that vocals were too loud and music too quiet in a 4K upload",
+   "disappointment that 'Morphine' or 'Give Me A Reason' was not played"
+  ],
+  "evidence_ids": [
+   121,
+   133,
+   134,
+   144,
+   161,
+   131,
+   156,
+   155,
+   167,
+   148,
+   153,
+   158,
+   164,
+   125,
+   126,
+   157,
+   160
+  ],
+  "use": "After each live set or DJ set, post the full set or a long excerpt with clean audio. Caption it with a dated, timestamped tracklist and the ID of the closing track. Keep the tone documentary: venue, city, date, tracklist, nothing more. Prioritise board audio over phone audio.",
+  "strength": 5
+ },
+ {
+  "name": "A steady, reliable release rhythm becomes part of the identity",
+  "insight": "R. Missing listeners repeatedly praise the cadence itself as much as any single track. Fans joke that the drops are more regular than anything else in their lives, or that the artist releases more often than they go to work, and they credit the act with owning New Music Friday. Boy Harsher fans likewise cheer single after single building toward an album.",
+  "examples": [
+   "nothing in life as regular as the drops",
+   "more frequent than going to work",
+   "owning new music friday",
+   "single after single before the album"
+  ],
+  "evidence_ids": [
+   2,
+   18,
+   24,
+   30,
+   32,
+   34,
+   52,
+   108,
+   48,
+   102,
+   109
+  ],
+  "use": "Set a fixed, announced rhythm, for example one track or visual every few weeks on the same weekday. Let the regularity itself be the statement: a plain date-and-title post with no hype. In 2026, use the singles as a visible countdown to the first vocal record.",
+  "strength": 5
+ },
+ {
+  "name": "Distinct, surreal videos with a recurring motif or creature",
+  "insight": "Fans reward videos that each look different from the last but keep a recognisable odd element. R. Missing's bunny and cat are noticed, named and joked about. Viewers enjoy not fully understanding the video, sense a hidden meaning, or find it unsettling, and some link it to late-night music-TV nostalgia.",
+  "examples": [
+   "el conejito spotted again",
+   "joke about the bunny doing a PowerPoint",
+   "not knowing what is going on but liking the cat",
+   "praise for making distinct, unique videos for each song",
+   "video reminding a viewer of watching music TV at night"
+  ],
+  "evidence_ids": [
+   9,
+   33,
+   45,
+   52,
+   50,
+   58,
+   31,
+   1,
+   38,
+   49
+  ],
+  "use": "Build one recurring visual sign (an object, figure or light pattern) that appears across every video and IG visual series, and change the setting each time. Do not explain it. Let fans find it and name it.",
+  "strength": 4
+ },
+ {
+  "name": "Cinema homage and readable symbolism in visuals",
+  "insight": "Boy Harsher's 'Hard Beat' video, a nod to Cronenberg's Crash, drew delight from fans who recognised the reference. Viewers praise symbolism that complements the lyrics, and fans themselves frame songs through films and paintings.",
+  "examples": [
+   "thrill when a favourite band references a favourite film",
+   "Crash tribute plus Italo disco vibe",
+   "video with a bit of symbolism that complements the lyrics",
+   "fan imagining a song built on Waterhouse's Lady of Shalott"
+  ],
+  "evidence_ids": [
+   101,
+   103,
+   114,
+   98,
+   66
+  ],
+  "use": "Base a visual series on precise film or art references that fit the cinematic voice: framings, colour grades, car-night imagery. Credit the reference in one declarative line so the recognition moment lands.",
+  "strength": 4
+ },
+ {
+  "name": "Fans punish softening and reward a 'return to the darkness'",
+  "insight": "Long-time Boy Harsher listeners greet the new single as a return to darkness and to the 'Yr Body Means Nothing' feel. They value cold, raw, analog menace over polish, and say the darker side of the band is what they love most.",
+  "examples": [
+   "that's more like it, back to the darkness",
+   "love the darker side most",
+   "at least the music stays cold",
+   "raw analog bass in an era of sterile plugins"
+  ],
+  "evidence_ids": [
+   91,
+   95,
+   93,
+   96,
+   97
+  ],
+  "use": "When adding vocals in 2026, signal continuity in content: keep the cold palette and show the analog bassline and drum machine at the core. Frame the vocal era as going deeper, not going brighter.",
+  "strength": 4
+ },
+ {
+  "name": "The artist as a person: talk, speeches, laughter, face on screen",
+  "insight": "Listeners love hearing the singer simply talk about life in a podcast. They note the on-stage intro and thank-you speeches, treasure a moment when the singer laughed at a fan's shout, and like seeing the vocalist herself in the new videos. Close-up presence (eyes, a hypnotic vocal manner) is mesmerising to viewers. Fans also notice and care about the artist's wellbeing.",
+  "examples": [
+   "nice hearing her just talk about life",
+   "Jae laughing when a fan shouted",
+   "lovely to see Jae in the new videos",
+   "eyes peering through the R. Missing video",
+   "comments that she looks healthier and happier"
+  ],
+  "evidence_ids": [
+   79,
+   80,
+   81,
+   83,
+   75,
+   155,
+   129,
+   110,
+   16,
+   21,
+   55,
+   146,
+   150
+  ],
+  "use": "Do occasional long-form conversations or voice-note-style posts in a calm, unhurried register. Show his face in the vocal-era visuals, especially close and still shots. Include brief spoken words in the live set. Presence, not performance.",
+  "strength": 4
+ },
+ {
+  "name": "Live visuals and live-only versions are part of the draw",
+  "insight": "Fans single out analog video-synth glitch art, cameras and lights, and visual effects at the Berlin show. They love moments where a live version goes further than the record, such as an extended section of 'Hard Beat'. An unreleased song first heard in live clips is celebrated when it finally comes out. On the other side, one critic says the live show leaned too much on loud techno, screams and effects and ran too short.",
+  "examples": [
+   "analog video synth glitch art camera and lights",
+   "perfect visual effects in Berlin",
+   "extra part of Hard Beat was actually hard",
+   "song from old live clips finally released",
+   "live show too much boom-boom, too short"
+  ],
+  "evidence_ids": [
+   145,
+   162,
+   165,
+   60,
+   154,
+   163
+  ],
+  "use": "Post clips of the live visual system and of live-only extended edits. Seed unreleased tracks in live sets, then reference that history at release. Keep the live mix musical, not just loud.",
+  "strength": 3
+ },
+ {
+  "name": "Demand for longer, faster, club-ready versions",
+  "insight": "Listeners keep reworking the tracks themselves. They wish a song ran about six minutes, speed it up to 1.2x to make it a dance-hall banger or play a live video at 1.25x, and ask whether an unreleased remix is available.",
+  "examples": [
+   "if only it lasted six minutes",
+   "turn the tempo up to 1.20",
+   "Ronny sounds great at 1.25 speed",
+   "is that remix available?"
+  ],
+  "evidence_ids": [
+   11,
+   12,
+   128,
+   89,
+   165
+  ],
+  "use": "Release extended or club edits alongside the main versions and post short clips of DJ-set variants. For a dark dance wave artist, longer versions are a natural content series. Answer remix questions with a clear release date.",
+  "strength": 3
+ },
+ {
+  "name": "Fans pitch concepts, collaborations and art references",
+  "insight": "Commenters volunteer full music-video treatments, request specific collaborations, offer their own vocals, and imagine songs based on paintings. They want to feel part of the world-building.",
+  "examples": [
+   "a detailed video idea for 'Veronica Pass'",
+   "pleading for a collab with Sidewalks And Skeletons",
+   "offer to sing on the artist's tracks",
+   "song inspired by a Waterhouse painting"
+  ],
+  "evidence_ids": [
+   44,
+   64,
+   59,
+   66
+  ],
+  "use": "Now and then share a reference board or still and ask what film or image it suggests, then credit a fan idea that shapes a visual. Keep it curated and rare so it stays special.",
+  "strength": 2
+ },
+ {
+  "name": "Fans narrate the artist's rise from small rooms",
+  "insight": "Long-time fans proudly recall early tiny shows, such as a living-room gig in Savannah or opening for The Soft Moon, and frame current success as earned. Newer fans tell their discovery path. Repeat attendance is a badge of honour.",
+  "examples": [
+   "one of the best shows ever was in a living room",
+   "from opening for The Soft Moon to this",
+   "found Drab Majesty, then Boy Harsher",
+   "triple-dipped the tour",
+   "seeing them for the 3rd time"
+  ],
+  "evidence_ids": [
+   73,
+   130,
+   117,
+   141,
+   138,
+   113
+  ],
+  "use": "Keep an archive series of early Berlin shows, flyers and first rooms, posted without nostalgia hype. It gives early supporters proof they were there and gives new listeners a lineage to step into.",
+  "strength": 3
+ }
+]

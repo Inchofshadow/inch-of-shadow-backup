@@ -1,21 +1,22 @@
 {
- "built": "2026-11-30",
- "following_from": "failed-own-lists-2026-11-30.json (2026-11-30)",
- "followers_seen": 1048,
+ "built": "2026-12-12",
+ "following_from": "own-lists-2026-12-11.json (2026-12-11)",
+ "followers_seen": 1070,
  "left_off": {
-  "protected": 5
+  "protected": 5,
+  "unfollowed in sweep 3": 41
  },
  "by_year": {
-  "2018": 30,
-  "2019": 21,
-  "2020": 13,
+  "2018": 28,
+  "2019": 18,
+  "2020": 12,
   "2021": 27,
-  "2022": 43,
-  "2023": 72,
-  "2024": 139,
-  "2025": 121,
-  "2026": 170,
-  "unknown": 6
+  "2022": 41,
+  "2023": 45,
+  "2024": 108,
+  "2025": 96,
+  "2026": 187,
+  "unknown": 7
  },
  "rows": [
   {
@@ -250,15 +251,6 @@
    ]
   },
   {
-   "id": "378730542",
-   "slug": "stoovile",
-   "full": "Stav Eitan",
-   "g": "2018",
-   "when": "2018-10-29",
-   "meta": "you followed 2018-10-29 · follows you since 2018-10-29",
-   "tags": []
-  },
-  {
    "id": "180439074",
    "slug": "alonmylo",
    "full": "Alon Mylo",
@@ -274,15 +266,6 @@
    "g": "2018",
    "when": "2018-11-01",
    "meta": "you followed 2018-11-01 · follows you since 2018-11-02",
-   "tags": []
-  },
-  {
-   "id": "48535296",
-   "slug": "rony.bar_",
-   "full": "Rony Bar",
-   "g": "2018",
-   "when": "2018-11-21",
-   "meta": "you followed 2018-11-21 · follows you since 2018-11-21",
    "tags": []
   },
   {
@@ -341,15 +324,6 @@
    "g": "2019",
    "when": "2019-02-16",
    "meta": "you followed 2019-02-16 · follows you since 2019-04-03",
-   "tags": []
-  },
-  {
-   "id": "6063457",
-   "slug": "edenxcohen",
-   "full": "Eden Cohen",
-   "g": "2019",
-   "when": "2019-02-25",
-   "meta": "you followed 2019-02-25 · follows you since 2020-11-12",
    "tags": []
   },
   {
@@ -427,24 +401,6 @@
    "g": "2019",
    "when": "2019-07-21",
    "meta": "you followed 2019-07-21 · follows you since 2021-11-03",
-   "tags": []
-  },
-  {
-   "id": "3158768228",
-   "slug": "calinounette22",
-   "full": "Coralie Siebert",
-   "g": "2019",
-   "when": "2019-08-05",
-   "meta": "you followed 2019-08-05 · follows you since 2019-08-05",
-   "tags": []
-  },
-  {
-   "id": "272098996",
-   "slug": "imnotrich_yet",
-   "full": "Bar Amram Basha | בר עמרם בשה",
-   "g": "2019",
-   "when": "2019-08-26",
-   "meta": "you followed 2019-08-26 · follows you since 2019-08-26",
    "tags": []
   },
   {
@@ -550,15 +506,6 @@
    "tags": [
     "private"
    ]
-  },
-  {
-   "id": "1534961830",
-   "slug": "oyoyoni",
-   "full": "Jonathan Berio",
-   "g": "2020",
-   "when": "2020-06-24",
-   "meta": "you followed 2020-06-24 · follows you since 2020-06-24",
-   "tags": []
   },
   {
    "id": "1559105",
@@ -1034,15 +981,6 @@
    ]
   },
   {
-   "id": "1573314779",
-   "slug": "kalderonart",
-   "full": "𝐓𝐚𝐭𝐭𝐨𝐨 𝐚𝐫𝐭 𝐬𝐭𝐮𝐝𝐢𝐨",
-   "g": "2022",
-   "when": "2022-05-10",
-   "meta": "you followed 2022-05-10 · follows you since 2024-02-22",
-   "tags": []
-  },
-  {
    "id": "7489448",
    "slug": "imryarami",
    "full": "Imry🐫",
@@ -1248,17 +1186,6 @@
    "tags": []
   },
   {
-   "id": "4469227351",
-   "slug": "talshenberg",
-   "full": "Tal Evyatar Shenberg",
-   "g": "2022",
-   "when": "2022-10-14",
-   "meta": "you followed 2022-10-14 · follows you since 2022-10-14",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "54841953",
    "slug": "or_zigelbaum",
    "full": "Or Zigelbaum",
@@ -1330,17 +1257,6 @@
    ]
   },
   {
-   "id": "41738815",
-   "slug": "aviv_zirin",
-   "full": "AVIV ZIRIN 👈",
-   "g": "2023",
-   "when": "2023-01-12",
-   "meta": "you followed 2023-01-12 · follows you since 2019-06-22",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "8746353282",
    "slug": "mi___lel",
    "full": "michelle",
@@ -1375,26 +1291,6 @@
    "when": "2023-01-26",
    "meta": "you followed 2023-01-26 · follows you since 2023-01-26",
    "tags": []
-  },
-  {
-   "id": "8210057504",
-   "slug": "ani_shatta",
-   "full": "Shye Rahat",
-   "g": "2023",
-   "when": "2023-01-30",
-   "meta": "you followed 2023-01-30 · follows you since 2023-01-31",
-   "tags": []
-  },
-  {
-   "id": "30925990",
-   "slug": "moti_landes",
-   "full": "Moti Landesman",
-   "g": "2023",
-   "when": "2023-02-01",
-   "meta": "you followed 2023-02-01 · follows you since 2023-02-01",
-   "tags": [
-    "scene contact"
-   ]
   },
   {
    "id": "3595594783",
@@ -1437,17 +1333,6 @@
    "tags": []
   },
   {
-   "id": "8547628886",
-   "slug": "figure_section",
-   "full": "Figure Section",
-   "g": "2023",
-   "when": "2023-02-18",
-   "meta": "you followed 2023-02-18 · follows you since 2019-12-28",
-   "tags": [
-    "scene contact"
-   ]
-  },
-  {
    "id": "20359275",
    "slug": "velos_ity",
    "full": "𝐌𝐢𝐜𝐚 𝐕𝐞𝐥𝐨𝐬𝐨",
@@ -1486,24 +1371,6 @@
    ]
   },
   {
-   "id": "9025532669",
-   "slug": "d.klein__",
-   "full": "Deanstagram",
-   "g": "2023",
-   "when": "2023-03-19",
-   "meta": "you followed 2023-03-19 · follows you since 2023-03-19",
-   "tags": []
-  },
-  {
-   "id": "673908293",
-   "slug": "mayashifrut",
-   "full": "Maya Shifrut",
-   "g": "2023",
-   "when": "2023-03-25",
-   "meta": "you followed 2023-03-25 · follows you since 2023-03-26",
-   "tags": []
-  },
-  {
    "id": "8199438",
    "slug": "avi_yagil",
    "full": "Avi Yagil",
@@ -1521,15 +1388,6 @@
    "g": "2023",
    "when": "2023-04-08",
    "meta": "you followed 2023-04-08 · follows you since 2023-04-08",
-   "tags": []
-  },
-  {
-   "id": "248958493",
-   "slug": "no.sh.s",
-   "full": "Nofi",
-   "g": "2023",
-   "when": "2023-04-13",
-   "meta": "you followed 2023-04-13 · follows you since 2023-04-14",
    "tags": []
   },
   {
@@ -1551,17 +1409,6 @@
    "tags": []
   },
   {
-   "id": "1590388781",
-   "slug": "toharmodek",
-   "full": "טֹהר מודק",
-   "g": "2023",
-   "when": "2023-04-14",
-   "meta": "you followed 2023-04-14 · follows you since 2023-04-14",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "180233891",
    "slug": "vince_please",
    "full": "Elad Vince Kipnis",
@@ -1579,15 +1426,6 @@
    "g": "2023",
    "when": "2023-04-16",
    "meta": "you followed 2023-04-16 · follows you since 2023-04-16",
-   "tags": []
-  },
-  {
-   "id": "1460697955",
-   "slug": "maytallfeldman",
-   "full": "Maytal Feldman",
-   "g": "2023",
-   "when": "2023-04-28",
-   "meta": "you followed 2023-04-28 · follows you since 2023-04-28",
    "tags": []
   },
   {
@@ -1636,15 +1474,6 @@
    "tags": []
   },
   {
-   "id": "27258452840",
-   "slug": "lankievvicz",
-   "full": "wojciech",
-   "g": "2023",
-   "when": "2023-06-22",
-   "meta": "you followed 2023-06-22 · follows you since 2023-06-22",
-   "tags": []
-  },
-  {
    "id": "5963940497",
    "slug": "numan_od",
    "full": "",
@@ -1654,15 +1483,6 @@
    "tags": [
     "private"
    ]
-  },
-  {
-   "id": "5474890148",
-   "slug": "sanokatsuya",
-   "full": "Katsuya Sano",
-   "g": "2023",
-   "when": "2023-07-12",
-   "meta": "you followed 2023-07-12 · follows you since 2023-07-19",
-   "tags": []
   },
   {
    "id": "17684726",
@@ -1699,15 +1519,6 @@
    ]
   },
   {
-   "id": "4477210",
-   "slug": "fishifisher",
-   "full": "",
-   "g": "2023",
-   "when": "2023-07-31",
-   "meta": "you followed 2023-07-31 · follows you since 2023-07-31",
-   "tags": []
-  },
-  {
    "id": "509691400",
    "slug": "robs_ovg",
    "full": "Robs",
@@ -1719,15 +1530,6 @@
     "Half the Night send list",
     "scene contact"
    ]
-  },
-  {
-   "id": "145940892",
-   "slug": "bymanuelacreations",
-   "full": "Manu Ela",
-   "g": "2023",
-   "when": "2023-08-19",
-   "meta": "you followed 2023-08-19 · follows you since 2023-08-19",
-   "tags": []
   },
   {
    "id": "3943033221",
@@ -1745,53 +1547,6 @@
    "g": "2023",
    "when": "2023-08-22",
    "meta": "you followed 2023-08-22 · follows you since 2023-08-23",
-   "tags": []
-  },
-  {
-   "id": "34677268363",
-   "slug": "zuna_ne",
-   "full": "𝕱𝖗𝖆 𝕾𝖆𝖙𝖆𝖓",
-   "g": "2023",
-   "when": "2023-08-23",
-   "meta": "you followed 2023-08-23 · follows you since 2023-08-22",
-   "tags": []
-  },
-  {
-   "id": "174962204",
-   "slug": "iamtonimargot",
-   "full": "Toni Margot",
-   "g": "2023",
-   "when": "2023-08-30",
-   "meta": "you followed 2023-08-30 · follows you since 2023-08-30",
-   "tags": []
-  },
-  {
-   "id": "1523914505",
-   "slug": "dylan_haber",
-   "full": "Haber",
-   "g": "2023",
-   "when": "2023-09-02",
-   "meta": "you followed 2023-09-02 · follows you since 2023-09-01",
-   "tags": []
-  },
-  {
-   "id": "1481040601",
-   "slug": "rockscottage",
-   "full": "Martin Clarke",
-   "g": "2023",
-   "when": "2023-09-04",
-   "meta": "you followed 2023-09-04 · follows you since 2023-09-03",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "400936147",
-   "slug": "eranzoar",
-   "full": "eran",
-   "g": "2023",
-   "when": "2023-09-16",
-   "meta": "you followed 2023-09-16 · follows you since 2023-09-16",
    "tags": []
   },
   {
@@ -1814,17 +1569,6 @@
    "when": "2023-10-03",
    "meta": "you followed 2023-10-03 · follows you since 2023-10-03",
    "tags": []
-  },
-  {
-   "id": "1467767490",
-   "slug": "lilush_go",
-   "full": "Lilush Go",
-   "g": "2023",
-   "when": "2023-10-06",
-   "meta": "you followed 2023-10-06 · follows you since 2023-10-10",
-   "tags": [
-    "private"
-   ]
   },
   {
    "id": "40226386837",
@@ -1854,15 +1598,6 @@
    "id": "1535772379",
    "slug": "bo__bass",
    "full": "Bo Keijmel | Bassist/Musician",
-   "g": "2023",
-   "when": "2023-10-19",
-   "meta": "you followed 2023-10-19 · follows you since 2023-10-19",
-   "tags": []
-  },
-  {
-   "id": "49843732976",
-   "slug": "goldenboy.jimmy",
-   "full": "Jimmy Hua",
    "g": "2023",
    "when": "2023-10-19",
    "meta": "you followed 2023-10-19 · follows you since 2023-10-19",
@@ -1920,17 +1655,6 @@
    ]
   },
   {
-   "id": "3556920656",
-   "slug": "hardlux2004",
-   "full": "J(Y)aC(K)oB(V)",
-   "g": "2023",
-   "when": "2023-11-11",
-   "meta": "you followed 2023-11-11 · follows you since 2023-11-11",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "1936339100",
    "slug": "vy.sion",
    "full": "Vysion",
@@ -1949,26 +1673,6 @@
    "when": "2023-11-12",
    "meta": "you followed 2023-11-12 · follows you since 2023-11-12",
    "tags": []
-  },
-  {
-   "id": "7165432559",
-   "slug": "sofilucius33",
-   "full": "🧿 Sofi Lucius 33",
-   "g": "2023",
-   "when": "2023-11-17",
-   "meta": "you followed 2023-11-17 · follows you since 2023-11-17",
-   "tags": []
-  },
-  {
-   "id": "364086209",
-   "slug": "teva_umansky",
-   "full": "Human Sky",
-   "g": "2023",
-   "when": "2023-11-18",
-   "meta": "you followed 2023-11-18 · follows you since 2023-11-18",
-   "tags": [
-    "private"
-   ]
   },
   {
    "id": "6257938783",
@@ -2000,46 +1704,6 @@
    ]
   },
   {
-   "id": "62991946318",
-   "slug": "aps_soundhealing",
-   "full": "APS",
-   "g": "2023",
-   "when": "2023-11-27",
-   "meta": "you followed 2023-11-27 · follows you since 2023-11-26",
-   "tags": []
-  },
-  {
-   "id": "48116851245",
-   "slug": "orpheuz__dj",
-   "full": "",
-   "g": "2023",
-   "when": "2023-12-08",
-   "meta": "you followed 2023-12-08 · follows you since 2023-12-08",
-   "tags": [
-    "scene contact"
-   ]
-  },
-  {
-   "id": "1730321002",
-   "slug": "huckleberryfranz",
-   "full": "Ches",
-   "g": "2023",
-   "when": "2023-12-25",
-   "meta": "you followed 2023-12-25 · follows you since 2023-12-25",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "25566543",
-   "slug": "undrwatersquad",
-   "full": "chaunci m toney",
-   "g": "2023",
-   "when": "2023-12-30",
-   "meta": "you followed 2023-12-30 · follows you since 2023-12-30",
-   "tags": []
-  },
-  {
    "id": "21428559",
    "slug": "ladystarlightnyc",
    "full": "Lady Starlight",
@@ -2050,17 +1714,6 @@
     "Half the Night send list",
     "scene contact",
     "verified"
-   ]
-  },
-  {
-   "id": "190734430",
-   "slug": "ikac27",
-   "full": "Ika Cohen",
-   "g": "2024",
-   "when": "2024-01-10",
-   "meta": "you followed 2024-01-10 · follows you since 2024-01-10",
-   "tags": [
-    "private"
    ]
   },
   {
@@ -2085,24 +1738,6 @@
    ]
   },
   {
-   "id": "6739883113",
-   "slug": "chanawntg",
-   "full": "Chana Wntg",
-   "g": "2024",
-   "when": "2024-01-29",
-   "meta": "you followed 2024-01-29 · follows you since 2024-01-29",
-   "tags": []
-  },
-  {
-   "id": "848199949",
-   "slug": "desert.kin",
-   "full": "Desert Kin",
-   "g": "2024",
-   "when": "2024-01-31",
-   "meta": "you followed 2024-01-31 · follows you since 2024-01-31",
-   "tags": []
-  },
-  {
    "id": "6615707760",
    "slug": "hilakulik",
    "full": "Hila Kulik",
@@ -2123,15 +1758,6 @@
    ]
   },
   {
-   "id": "25982111",
-   "slug": "5.string.theory",
-   "full": "Alexey Kochetkov",
-   "g": "2024",
-   "when": "2024-02-04",
-   "meta": "you followed 2024-02-04 · follows you since 2024-02-04",
-   "tags": []
-  },
-  {
    "id": "2220624415",
    "slug": "int0thewater",
    "full": "• Denise •",
@@ -2146,15 +1772,6 @@
    "id": "245290547",
    "slug": "bvertesi",
    "full": "Bryn Vertesi",
-   "g": "2024",
-   "when": "2024-02-13",
-   "meta": "you followed 2024-02-13 · follows you since 2024-02-13",
-   "tags": []
-  },
-  {
-   "id": "410601187",
-   "slug": "t.grel",
-   "full": "SCHANI✨",
    "g": "2024",
    "when": "2024-02-13",
    "meta": "you followed 2024-02-13 · follows you since 2024-02-13",
@@ -2223,41 +1840,12 @@
    "tags": []
   },
   {
-   "id": "5913463226",
-   "slug": "mattshapiano",
-   "full": "Matt Shapiro",
-   "g": "2024",
-   "when": "2024-02-29",
-   "meta": "you followed 2024-02-29 · follows you since 2024-03-01",
-   "tags": []
-  },
-  {
    "id": "329612394",
    "slug": "mrberch",
    "full": "Julian Berger",
    "g": "2024",
    "when": "2024-02-29",
    "meta": "you followed 2024-02-29 · follows you since 2024-03-01",
-   "tags": []
-  },
-  {
-   "id": "3421219445",
-   "slug": "dimileaks",
-   "full": "Snoozin' Sontag",
-   "g": "2024",
-   "when": "2024-03-09",
-   "meta": "you followed 2024-03-09 · follows you since 2024-03-08",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "241023234",
-   "slug": "madlenrosalie",
-   "full": "",
-   "g": "2024",
-   "when": "2024-03-09",
-   "meta": "you followed 2024-03-09 · follows you since 2024-03-09",
    "tags": []
   },
   {
@@ -2363,17 +1951,6 @@
    ]
   },
   {
-   "id": "6510795165",
-   "slug": "orson_records",
-   "full": "Orson Records",
-   "g": "2024",
-   "when": "2024-03-27",
-   "meta": "you followed 2024-03-27 · follows you since 2024-03-24",
-   "tags": [
-    "scene contact"
-   ]
-  },
-  {
    "id": "55180237556",
    "slug": "midnightalkhemy",
    "full": "Midnight Alkhemy",
@@ -2435,46 +2012,6 @@
    ]
   },
   {
-   "id": "184869197",
-   "slug": "nawi_elkha",
-   "full": "Nawal",
-   "g": "2024",
-   "when": "2024-04-06",
-   "meta": "you followed 2024-04-06 · follows you since 2024-04-06",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "52726845801",
-   "slug": "pru.y.rvu",
-   "full": "FRUITS by PYR",
-   "g": "2024",
-   "when": "2024-04-06",
-   "meta": "you followed 2024-04-06 · follows you since 2024-04-06",
-   "tags": []
-  },
-  {
-   "id": "2728188",
-   "slug": "sandrajuto",
-   "full": "Sandra Juto",
-   "g": "2024",
-   "when": "2024-04-06",
-   "meta": "you followed 2024-04-06 · follows you since 2024-04-06",
-   "tags": []
-  },
-  {
-   "id": "4067426756",
-   "slug": "yyulika",
-   "full": "Yulika",
-   "g": "2024",
-   "when": "2024-04-06",
-   "meta": "you followed 2024-04-06 · follows you since 2024-04-06",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "2308216243",
    "slug": "canel.music",
    "full": "Canel     🔴🔵",
@@ -2484,44 +2021,6 @@
    "tags": [
     "scene contact"
    ]
-  },
-  {
-   "id": "273990902",
-   "slug": "joshuavincentmusic",
-   "full": "Joshua Vincent",
-   "g": "2024",
-   "when": "2024-04-18",
-   "meta": "you followed 2024-04-18 · follows you since 2024-04-18",
-   "tags": [
-    "scene contact"
-   ]
-  },
-  {
-   "id": "264528664",
-   "slug": "jj.vst",
-   "full": "Johnny",
-   "g": "2024",
-   "when": "2024-04-19",
-   "meta": "you followed 2024-04-19 · follows you since 2024-10-06",
-   "tags": []
-  },
-  {
-   "id": "3410659711",
-   "slug": "afterblue___",
-   "full": "afterblue",
-   "g": "2024",
-   "when": "2024-04-25",
-   "meta": "you followed 2024-04-25 · follows you since 2024-04-24",
-   "tags": []
-  },
-  {
-   "id": "27639902407",
-   "slug": "andrematov",
-   "full": "André Matov",
-   "g": "2024",
-   "when": "2024-04-25",
-   "meta": "you followed 2024-04-25 · follows you since 2024-04-25",
-   "tags": []
   },
   {
    "id": "28880033961",
@@ -2735,15 +2234,6 @@
    ]
   },
   {
-   "id": "50280737492",
-   "slug": "miaramer",
-   "full": "Mia Ramer",
-   "g": "2024",
-   "when": "2024-06-26",
-   "meta": "you followed 2024-06-26 · follows you since 2024-06-26",
-   "tags": []
-  },
-  {
    "id": "22937137",
    "slug": "mistah_isaac",
    "full": "Isaac Ignite",
@@ -2759,7 +2249,9 @@
    "g": "2024",
    "when": "2024-06-26",
    "meta": "you followed 2024-06-26 · follows you since 2024-06-26",
-   "tags": []
+   "tags": [
+    "private"
+   ]
   },
   {
    "id": "30820002490",
@@ -2782,18 +2274,6 @@
    "tags": []
   },
   {
-   "id": "146222995",
-   "slug": "houseofadanna",
-   "full": "House of Adanna",
-   "g": "2024",
-   "when": "2024-07-05",
-   "meta": "you followed 2024-07-05 · follows you since 2024-07-05",
-   "tags": [
-    "scene contact",
-    "verified"
-   ]
-  },
-  {
    "id": "21681180",
    "slug": "bar_p2c",
    "full": "Bar Fitoussi",
@@ -2802,17 +2282,6 @@
    "meta": "you followed 2024-07-06 · follows you since 2024-07-05",
    "tags": [
     "private"
-   ]
-  },
-  {
-   "id": "7146571",
-   "slug": "jamaicasuk",
-   "full": "Jamaica Suk",
-   "g": "2024",
-   "when": "2024-07-08",
-   "meta": "you followed 2024-07-08 · follows you since 2024-07-08",
-   "tags": [
-    "scene contact"
    ]
   },
   {
@@ -2845,41 +2314,12 @@
    "tags": []
   },
   {
-   "id": "2159416449",
-   "slug": "pkevinklein",
-   "full": "Kevin Klein",
-   "g": "2024",
-   "when": "2024-07-18",
-   "meta": "you followed 2024-07-18 · follows you since 2024-07-18",
-   "tags": []
-  },
-  {
-   "id": "66574839844",
-   "slug": "microverse__berlin",
-   "full": "microverse berlin",
-   "g": "2024",
-   "when": "2024-07-21",
-   "meta": "you followed 2024-07-21 · follows you since 2024-07-20",
-   "tags": []
-  },
-  {
    "id": "61228130200",
    "slug": "happyfather84",
    "full": "Erez Jacob Ofer",
    "g": "2024",
    "when": "2024-07-26",
    "meta": "you followed 2024-07-26 · follows you since 2024-07-26",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "2537021749",
-   "slug": "_.merrygoround._",
-   "full": "danylo",
-   "g": "2024",
-   "when": "2024-07-27",
-   "meta": "you followed 2024-07-27 · follows you since 2024-07-27",
    "tags": [
     "private"
    ]
@@ -2933,15 +2373,6 @@
    "g": "2024",
    "when": "2024-08-11",
    "meta": "you followed 2024-08-11 · follows you since 2024-08-11",
-   "tags": []
-  },
-  {
-   "id": "53184504745",
-   "slug": "jiagual.art",
-   "full": "Micha",
-   "g": "2024",
-   "when": "2024-08-12",
-   "meta": "you followed 2024-08-12 · follows you since 2024-08-12",
    "tags": []
   },
   {
@@ -3033,15 +2464,6 @@
    "tags": []
   },
   {
-   "id": "981552408",
-   "slug": "stillwaterrunssdeepp",
-   "full": "Cem / Still Water",
-   "g": "2024",
-   "when": "2024-09-07",
-   "meta": "you followed 2024-09-07 · follows you since 2024-09-07",
-   "tags": []
-  },
-  {
    "id": "6744178489",
    "slug": "hypertone_studio",
    "full": "Hypertone Studio",
@@ -3057,15 +2479,6 @@
    "g": "2024",
    "when": "2024-09-08",
    "meta": "you followed 2024-09-08 · follows you since 2024-09-08",
-   "tags": []
-  },
-  {
-   "id": "67896658079",
-   "slug": "saara.rei.bkp",
-   "full": "Saara Rei",
-   "g": "2024",
-   "when": "2024-09-10",
-   "meta": "you followed 2024-09-10 · follows you since 2024-09-09",
    "tags": []
   },
   {
@@ -3105,15 +2518,6 @@
    "tags": [
     "scene contact"
    ]
-  },
-  {
-   "id": "1481537736",
-   "slug": "linuscuno",
-   "full": "Linus Cuno",
-   "g": "2024",
-   "when": "2024-09-26",
-   "meta": "you followed 2024-09-26 · follows you since 2024-09-26",
-   "tags": []
   },
   {
    "id": "3567553819",
@@ -3169,17 +2573,6 @@
    "g": "2024",
    "when": "2024-11-02",
    "meta": "you followed 2024-11-02 · follows you since 2024-11-02",
-   "tags": [
-    "verified"
-   ]
-  },
-  {
-   "id": "2877357705",
-   "slug": "klimamusik",
-   "full": "Vera Klima",
-   "g": "2024",
-   "when": "2024-11-05",
-   "meta": "you followed 2024-11-05 · follows you since 2024-11-06",
    "tags": [
     "verified"
    ]
@@ -3309,18 +2702,6 @@
    "tags": []
   },
   {
-   "id": "20935373968",
-   "slug": "dj_kurt_kjergaard",
-   "full": "Kurt Kjergaard",
-   "g": "2024",
-   "when": "2024-12-12",
-   "meta": "you followed 2024-12-12 · follows you since 2024-12-12",
-   "tags": [
-    "Half the Night send list",
-    "scene contact"
-   ]
-  },
-  {
    "id": "43849618130",
    "slug": "ubre_blanca",
    "full": "Ubre Blanca",
@@ -3386,24 +2767,6 @@
    ]
   },
   {
-   "id": "4231613023",
-   "slug": "martinabartamusic",
-   "full": "Martina Barta",
-   "g": "2024",
-   "when": "2024-12-19",
-   "meta": "you followed 2024-12-19 · follows you since 2024-12-19",
-   "tags": []
-  },
-  {
-   "id": "53484333327",
-   "slug": "sharon_arie_leo_halfon",
-   "full": "Sharon Arie Leo Halfon",
-   "g": "2024",
-   "when": "2024-12-19",
-   "meta": "you followed 2024-12-19 · follows you since 2024-12-19",
-   "tags": []
-  },
-  {
    "id": "4942851701",
    "slug": "moran_musicc",
    "full": "𝗠𝗢𝗥𝗔𝗡",
@@ -3448,15 +2811,6 @@
    "tags": []
   },
   {
-   "id": "18736822303",
-   "slug": "lilas.music",
-   "full": "LILA",
-   "g": "2025",
-   "when": "2025-01-02",
-   "meta": "you followed 2025-01-02 · follows you since 2025-01-03",
-   "tags": []
-  },
-  {
    "id": "39054109080",
    "slug": "scottandlila",
    "full": "SCOTT & LILA",
@@ -3464,35 +2818,6 @@
    "when": "2025-01-02",
    "meta": "you followed 2025-01-02 · follows you since 2025-01-03",
    "tags": []
-  },
-  {
-   "id": "27668904401",
-   "slug": "_bassaki_",
-   "full": "Aki",
-   "g": "2025",
-   "when": "2025-01-09",
-   "meta": "you followed 2025-01-09 · follows you since 2025-01-09",
-   "tags": []
-  },
-  {
-   "id": "362360486",
-   "slug": "adampawel",
-   "full": "Adam Pawel Dziewialtowski-Gintowt",
-   "g": "2025",
-   "when": "2025-01-09",
-   "meta": "you followed 2025-01-09 · follows you since 2025-01-10",
-   "tags": []
-  },
-  {
-   "id": "50661770124",
-   "slug": "foggggggy_",
-   "full": "FOGGY",
-   "g": "2025",
-   "when": "2025-01-09",
-   "meta": "you followed 2025-01-09 · follows you since 2025-01-09",
-   "tags": [
-    "scene contact"
-   ]
   },
   {
    "id": "550278372",
@@ -3504,17 +2829,6 @@
    "tags": [
     "Half the Night send list",
     "scene contact"
-   ]
-  },
-  {
-   "id": "47474529081",
-   "slug": "giordi.one",
-   "full": "Giordana",
-   "g": "2025",
-   "when": "2025-01-18",
-   "meta": "you followed 2025-01-18 · follows you since 2025-01-18",
-   "tags": [
-    "private"
    ]
   },
   {
@@ -3538,15 +2852,6 @@
    ]
   },
   {
-   "id": "2016925535",
-   "slug": "mridermusic",
-   "full": "M .  R I D E R",
-   "g": "2025",
-   "when": "2025-01-30",
-   "meta": "you followed 2025-01-30 · follows you since 2025-01-30",
-   "tags": []
-  },
-  {
    "id": "210587216",
    "slug": "etchkaay",
    "full": "Hajra",
@@ -3564,17 +2869,6 @@
    "g": "2025",
    "when": "2025-02-07",
    "meta": "you followed 2025-02-07 · follows you since 2025-02-07",
-   "tags": [
-    "private"
-   ]
-  },
-  {
-   "id": "251000813",
-   "slug": "ash_horan_",
-   "full": "Aisling Ní Óráin",
-   "g": "2025",
-   "when": "2025-02-09",
-   "meta": "you followed 2025-02-09 · follows you since 2025-02-09",
    "tags": [
     "private"
    ]
@@ -3610,17 +2904,6 @@
    "tags": []
   },
   {
-   "id": "1532001088",
-   "slug": "maniorrason",
-   "full": "máni orrason",
-   "g": "2025",
-   "when": "2025-02-16",
-   "meta": "you followed 2025-02-16 · follows you since 2025-02-16",
-   "tags": [
-    "verified"
-   ]
-  },
-  {
    "id": "46640328",
    "slug": "cheyennepahde",
    "full": "CHEYENNE PAHDE",
@@ -3635,15 +2918,6 @@
    "id": "3787962728",
    "slug": "emelie.laaange",
    "full": "emelie",
-   "g": "2025",
-   "when": "2025-02-19",
-   "meta": "you followed 2025-02-19 · follows you since 2025-02-19",
-   "tags": []
-  },
-  {
-   "id": "4780196313",
-   "slug": "filipfric_",
-   "full": "Filip Frič",
    "g": "2025",
    "when": "2025-02-19",
    "meta": "you followed 2025-02-19 · follows you since 2025-02-19",
@@ -3812,15 +3086,6 @@
    "tags": []
   },
   {
-   "id": "3230538032",
-   "slug": "cory_collombet",
-   "full": "Cory Collombet",
-   "g": "2025",
-   "when": "2025-05-10",
-   "meta": "you followed 2025-05-10 · follows you since 2025-05-10",
-   "tags": []
-  },
-  {
    "id": "1398426715",
    "slug": "sofiaxrb",
    "full": "Sofia RB | Sf",
@@ -3831,15 +3096,6 @@
     "personal network",
     "scene contact"
    ]
-  },
-  {
-   "id": "5902306985",
-   "slug": "pema_hzm",
-   "full": "དཔལ་འཛོམས།💕🪷",
-   "g": "2025",
-   "when": "2025-05-24",
-   "meta": "you followed 2025-05-24 · follows you since 2025-05-24",
-   "tags": []
   },
   {
    "id": "6464536",
@@ -3873,15 +3129,6 @@
    ]
   },
   {
-   "id": "1025177279",
-   "slug": "nolwennbenichou",
-   "full": "Nolwenn Samson",
-   "g": "2025",
-   "when": "2025-06-06",
-   "meta": "you followed 2025-06-06 · follows you since 2025-06-06",
-   "tags": []
-  },
-  {
    "id": "45408112927",
    "slug": "s.loth030",
    "full": "Simeon Loth",
@@ -3899,15 +3146,6 @@
    "g": "2025",
    "when": "2025-06-09",
    "meta": "you followed 2025-06-09 · follows you since 2025-06-04",
-   "tags": []
-  },
-  {
-   "id": "1528070579",
-   "slug": "monsieur_sukram",
-   "full": "Mönsieur Sukram",
-   "g": "2025",
-   "when": "2025-06-11",
-   "meta": "you followed 2025-06-11 · follows you since 2025-06-11",
    "tags": []
   },
   {
@@ -3931,33 +3169,6 @@
    ]
   },
   {
-   "id": "46450683672",
-   "slug": "zantaella.music",
-   "full": "Juanjo Zantaella",
-   "g": "2025",
-   "when": "2025-06-14",
-   "meta": "you followed 2025-06-14 · follows you since 2025-06-14",
-   "tags": []
-  },
-  {
-   "id": "1753697471",
-   "slug": "pilarsordo",
-   "full": "francisco quezada ʕ •́؈•̀ ₎",
-   "g": "2025",
-   "when": "2025-06-15",
-   "meta": "you followed 2025-06-15 · follows you since 2025-06-14",
-   "tags": []
-  },
-  {
-   "id": "3478993891",
-   "slug": "black_templars",
-   "full": "BT://00.SOURCECLOUD_ANGE.M/",
-   "g": "2025",
-   "when": "2025-06-20",
-   "meta": "you followed 2025-06-20 · follows you since 2025-06-20",
-   "tags": []
-  },
-  {
    "id": "15792931",
    "slug": "jo_sysum_makeup",
    "full": "Joanne Sysum",
@@ -3977,15 +3188,6 @@
     "Half the Night send list",
     "scene contact"
    ]
-  },
-  {
-   "id": "319776642",
-   "slug": "ranerro_",
-   "full": "Ranerro",
-   "g": "2025",
-   "when": "2025-06-22",
-   "meta": "you followed 2025-06-22 · follows you since 2025-06-22",
-   "tags": []
   },
   {
    "id": "10719827",
@@ -4020,15 +3222,6 @@
    "id": "522861903",
    "slug": "karinskaa",
    "full": "Karina",
-   "g": "2025",
-   "when": "2025-07-05",
-   "meta": "you followed 2025-07-05 · follows you since 2025-07-05",
-   "tags": []
-  },
-  {
-   "id": "224031355",
-   "slug": "kye_pai",
-   "full": "Kyle Patrick",
    "g": "2025",
    "when": "2025-07-05",
    "meta": "you followed 2025-07-05 · follows you since 2025-07-05",
@@ -4179,15 +3372,6 @@
    ]
   },
   {
-   "id": "15202831778",
-   "slug": "achso.creative",
-   "full": "achso!",
-   "g": "2025",
-   "when": "2025-08-26",
-   "meta": "you followed 2025-08-26 · follows you since 2025-08-27",
-   "tags": []
-  },
-  {
    "id": "48349678609",
    "slug": "spasm.music",
    "full": "SpaSm",
@@ -4237,15 +3421,6 @@
    ]
   },
   {
-   "id": "2082628752",
-   "slug": "stevenanda",
-   "full": "Steve Nanda",
-   "g": "2025",
-   "when": "2025-09-04",
-   "meta": "you followed 2025-09-04 · follows you since 2025-09-04",
-   "tags": []
-  },
-  {
    "id": "2302492593",
    "slug": "mickaelmacquet",
    "full": "Mickael Macquet",
@@ -4272,17 +3447,6 @@
    "meta": "you followed 2025-09-14 · follows you since 2025-09-14",
    "tags": [
     "private"
-   ]
-  },
-  {
-   "id": "3860783656",
-   "slug": "candydollicious",
-   "full": "Kama Juszczyk",
-   "g": "2025",
-   "when": "2025-09-14",
-   "meta": "you followed 2025-09-14 · follows you since 2025-09-14",
-   "tags": [
-    "verified"
    ]
   },
   {
@@ -4504,26 +3668,6 @@
    "tags": []
   },
   {
-   "id": "2607695872",
-   "slug": "ah_decorating1",
-   "full": "AH Painting and Decorating",
-   "g": "2025",
-   "when": "2025-11-13",
-   "meta": "you followed 2025-11-13 · follows you since 2025-11-13",
-   "tags": []
-  },
-  {
-   "id": "24417033",
-   "slug": "notsoblondie_blondiechops",
-   "full": "Stacy Leach",
-   "g": "2025",
-   "when": "2025-11-18",
-   "meta": "you followed 2025-11-18 · follows you since 2025-11-18",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "255440234",
    "slug": "stewart_hidalgo",
    "full": "𝗦𝘁𝗲𝘄𝗮𝗿𝘁 𝗛𝗶𝗱𝗮𝗹𝗴𝗼",
@@ -4540,17 +3684,6 @@
    "when": "2025-11-24",
    "meta": "you followed 2025-11-24 · follows you since 2025-10-17",
    "tags": []
-  },
-  {
-   "id": "22379398584",
-   "slug": "piekemusik",
-   "full": "𝐏𝐈𝐄𝐊𝐄",
-   "g": "2025",
-   "when": "2025-11-26",
-   "meta": "you followed 2025-11-26 · follows you since 2025-11-27",
-   "tags": [
-    "scene contact"
-   ]
   },
   {
    "id": "63698168952",
@@ -4600,17 +3733,6 @@
    "when": "2025-12-13",
    "meta": "you followed 2025-12-13 · follows you since 2025-12-13",
    "tags": []
-  },
-  {
-   "id": "13902632",
-   "slug": "itsmeronb",
-   "full": "RON B",
-   "g": "2025",
-   "when": "2025-12-15",
-   "meta": "you followed 2025-12-15 · follows you since 2025-12-14",
-   "tags": [
-    "verified"
-   ]
   },
   {
    "id": "1914458977",
@@ -4720,26 +3842,6 @@
    ]
   },
   {
-   "id": "19278729769",
-   "slug": "lisa.maahs",
-   "full": "Lisa Maahs",
-   "g": "2026",
-   "when": "2026-01-31",
-   "meta": "you followed 2026-01-31 · follows you since 2026-02-01",
-   "tags": []
-  },
-  {
-   "id": "246419822",
-   "slug": "bastianemig",
-   "full": "Bascht",
-   "g": "2026",
-   "when": "2026-02-13",
-   "meta": "you followed 2026-02-13 · follows you since 2026-02-13",
-   "tags": [
-    "private"
-   ]
-  },
-  {
    "id": "25099990362",
    "slug": "kinktastisch",
    "full": "Berlin Events",
@@ -4749,15 +3851,6 @@
    "tags": [
     "scene contact"
    ]
-  },
-  {
-   "id": "1682257247",
-   "slug": "charloischarlo",
-   "full": "Charlo",
-   "g": "2026",
-   "when": "2026-02-21",
-   "meta": "you followed 2026-02-21 · follows you since 2026-02-21",
-   "tags": []
   },
   {
    "id": "1450834646",
@@ -4778,22 +3871,15 @@
    "tags": []
   },
   {
-   "id": "3495166460",
-   "slug": "keller_muziq",
-   "full": "Keller",
-   "g": "2026",
-   "when": "2026-02-25",
-   "meta": "you followed 2026-02-25 · follows you since 2026-02-25",
-   "tags": []
-  },
-  {
    "id": "309341771",
    "slug": "sabrina.jolina",
    "full": "⋆ ˚ 𝒮𝒶𝒷𝓇𝒾𝓃𝒶 ˚ ⋆",
    "g": "2026",
    "when": "2026-03-13",
    "meta": "you followed 2026-03-13 · follows you since 2026-03-13",
-   "tags": []
+   "tags": [
+    "private"
+   ]
   },
   {
    "id": "5315324343",
@@ -4905,20 +3991,9 @@
    "tags": []
   },
   {
-   "id": "178981412",
-   "slug": "draganzaranoff",
-   "full": "𝙕𝘼𝙍𝘼𝙉𝙊𝙁𝙁",
-   "g": "2026",
-   "when": "2026-04-11",
-   "meta": "you followed 2026-04-11 · follows you since 2026-04-10",
-   "tags": [
-    "scene contact"
-   ]
-  },
-  {
    "id": "432739113",
    "slug": "marie_maric",
-   "full": "Mᴀʀɪᴊᴀ Mᴀʀɪć",
+   "full": "Mᴀʀɪᴊᴀ",
    "g": "2026",
    "when": "2026-04-12",
    "meta": "you followed 2026-04-12 · follows you since 2026-04-12",
@@ -5023,15 +4098,6 @@
    ]
   },
   {
-   "id": "297402865",
-   "slug": "holywandererrr",
-   "full": "𝕸𝖆𝖝𝖎𝖒 𝕳𝖔𝖑𝖞𝖜𝖆𝖓𝖉𝖊𝖗𝖊𝖗",
-   "g": "2026",
-   "when": "2026-05-13",
-   "meta": "you followed 2026-05-13 · follows you since 2026-05-12",
-   "tags": []
-  },
-  {
    "id": "57854950192",
    "slug": "ragazza_operaia",
    "full": "Robot Girl",
@@ -5066,30 +4132,12 @@
    "tags": []
   },
   {
-   "id": "8550182090",
-   "slug": "matteomatrukk",
-   "full": "Matteo Matrukk Girometti",
-   "g": "2026",
-   "when": "2026-05-23",
-   "meta": "you followed 2026-05-23 · follows you since 2026-05-23",
-   "tags": []
-  },
-  {
    "id": "27461244",
    "slug": "djciberfobia",
    "full": "Ciberfobia",
    "g": "2026",
    "when": "2026-05-24",
    "meta": "you followed 2026-05-24 · follows you since 2026-05-24",
-   "tags": []
-  },
-  {
-   "id": "2611478694",
-   "slug": "axana.elektra.tattoo",
-   "full": "AXANA ELEKTRA • blackwork tattoos • BERLIN",
-   "g": "2026",
-   "when": "2026-05-30",
-   "meta": "you followed 2026-05-30 · follows you since 2026-05-30",
    "tags": []
   },
   {
@@ -5113,15 +4161,6 @@
    "tags": [
     "scene contact"
    ]
-  },
-  {
-   "id": "65789654660",
-   "slug": "rotkha._",
-   "full": "",
-   "g": "2026",
-   "when": "2026-06-10",
-   "meta": "you followed 2026-06-10 · follows you since 2026-06-01",
-   "tags": []
   },
   {
    "id": "41983955431",
@@ -5387,6 +4426,17 @@
    "g": "2026",
    "when": "2026-08-19",
    "meta": "you followed 2026-08-19 · follows you since 2026-08-18",
+   "tags": [
+    "private"
+   ]
+  },
+  {
+   "id": "175582731",
+   "slug": "royelimelech",
+   "full": "Roy Elimelech",
+   "g": "2026",
+   "when": "2026-08-24",
+   "meta": "you followed 2026-08-24 · follows you since 2026-08-24",
    "tags": [
     "private"
    ]
@@ -5683,7 +4733,8 @@
    "when": "2026-10-09",
    "meta": "you followed 2026-10-09 · follows you since 2026-10-09",
    "tags": [
-    "Half the Night send list"
+    "Half the Night send list",
+    "scene contact"
    ]
   },
   {
@@ -6176,6 +5227,17 @@
    ]
   },
   {
+   "id": "75571570849",
+   "slug": "il3ctroevid3nce",
+   "full": "IL3CTRO EVID3NCE",
+   "g": "2026",
+   "when": "2026-11-16",
+   "meta": "you followed 2026-11-16",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
    "id": "386311485",
    "slug": "novadarlin_",
    "full": "👻 D̶a̶y̶ ̶L̶e̶e̶ ̶F̶i̶e̶d̶l̶e̶r̶ 👻",
@@ -6223,6 +5285,17 @@
    "id": "3236960471",
    "slug": "cyinide_",
    "full": "Nde Cyi",
+   "g": "2026",
+   "when": "2026-11-18",
+   "meta": "you followed 2026-11-18",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "57713121362",
+   "slug": "dennisroswell",
+   "full": "Dennis Roswell",
    "g": "2026",
    "when": "2026-11-18",
    "meta": "you followed 2026-11-18",
@@ -6429,9 +5502,20 @@
    ]
   },
   {
+   "id": "8429810978",
+   "slug": "simona_dellamorte",
+   "full": "Feralia Planitia",
+   "g": "2026",
+   "when": "2026-11-27",
+   "meta": "you followed 2026-11-27",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
    "id": "63417481053",
    "slug": "_murmurcontemporary_",
-   "full": "murmurcontemporary Offspace & Atelier",
+   "full": "murmurcontemporary Atelier",
    "g": "2026",
    "when": "2026-11-28",
    "meta": "you followed 2026-11-28",
@@ -6462,6 +5546,248 @@
    ]
   },
   {
+   "id": "39682812290",
+   "slug": "soundaroundmusic",
+   "full": "Sound Around",
+   "g": "2026",
+   "when": "2026-11-28",
+   "meta": "you followed 2026-11-28",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "75785885120",
+   "slug": "nohumanbutdata",
+   "full": "no human but data",
+   "g": "2026",
+   "when": "2026-11-30",
+   "meta": "you followed 2026-11-30",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "78624607375",
+   "slug": "dasmaschinex",
+   "full": "George Kokolakis",
+   "g": "2026",
+   "when": "2026-12-02",
+   "meta": "you followed 2026-12-02",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "292405517",
+   "slug": "dhani323",
+   "full": "Dhani323",
+   "g": "2026",
+   "when": "2026-12-02",
+   "meta": "you followed 2026-12-02",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "76405079284",
+   "slug": "happy_phantom_",
+   "full": "HAPPY PHANTOM",
+   "g": "2026",
+   "when": "2026-12-02",
+   "meta": "you followed 2026-12-02",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "56839353375",
+   "slug": "happydarkmusic",
+   "full": "happydarkmusic by vidosch",
+   "g": "2026",
+   "when": "2026-12-02",
+   "meta": "you followed 2026-12-02",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "60130898645",
+   "slug": "the_ginger_twins_music",
+   "full": "The Ginger Twins",
+   "g": "2026",
+   "when": "2026-12-02",
+   "meta": "you followed 2026-12-02",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "1999451730",
+   "slug": "krissdia",
+   "full": "Kriss Dia",
+   "g": "2026",
+   "when": "2026-12-04",
+   "meta": "you followed 2026-12-04",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "58590439745",
+   "slug": "leesharrfootwk",
+   "full": "Charly Amadou Sy",
+   "g": "2026",
+   "when": "2026-12-04",
+   "meta": "you followed 2026-12-04",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "34991819492",
+   "slug": "volcanicshores",
+   "full": "volcanic shores",
+   "g": "2026",
+   "when": "2026-12-04",
+   "meta": "you followed 2026-12-04",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "487020452",
+   "slug": "discodelivery",
+   "full": "Thomas Del Pozo",
+   "g": "2026",
+   "when": "2026-12-05",
+   "meta": "you followed 2026-12-05",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "1716383553",
+   "slug": "scryingoffscreens",
+   "full": "",
+   "g": "2026",
+   "when": "2026-12-05",
+   "meta": "you followed 2026-12-05",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "57267559621",
+   "slug": "0racore_",
+   "full": "FTSOM",
+   "g": "2026",
+   "when": "2026-12-08",
+   "meta": "you followed 2026-12-08",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "49009236915",
+   "slug": "faceselfwaku",
+   "full": "Faceself",
+   "g": "2026",
+   "when": "2026-12-08",
+   "meta": "you followed 2026-12-08",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "48931218063",
+   "slug": "illektrolab",
+   "full": "Illektrolab",
+   "g": "2026",
+   "when": "2026-12-08",
+   "meta": "you followed 2026-12-08",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "947642557",
+   "slug": "lasr8",
+   "full": "",
+   "g": "2026",
+   "when": "2026-12-08",
+   "meta": "you followed 2026-12-08",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "73100262983",
+   "slug": "slit_observers",
+   "full": "Slit Observers",
+   "g": "2026",
+   "when": "2026-12-08",
+   "meta": "you followed 2026-12-08",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "49710882361",
+   "slug": "_shonagon_",
+   "full": "_Shônagon_",
+   "g": "2026",
+   "when": "2026-12-10",
+   "meta": "you followed 2026-12-10",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "54885308039",
+   "slug": "darkfluid.music",
+   "full": "Dark Fluid | DJ | Goa",
+   "g": "2026",
+   "when": "2026-12-10",
+   "meta": "you followed 2026-12-10",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "1552065233",
+   "slug": "jergeller.fm",
+   "full": "JERGELLER 🎧",
+   "g": "2026",
+   "when": "2026-12-10",
+   "meta": "you followed 2026-12-10",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "4052010343",
+   "slug": "raftingphantasy",
+   "full": "rafting",
+   "g": "2026",
+   "when": "2026-12-10",
+   "meta": "you followed 2026-12-10",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
+   "id": "289599884",
+   "slug": "unhumdrum",
+   "full": "Guillaume Vlr",
+   "g": "2026",
+   "when": "2026-12-10",
+   "meta": "you followed 2026-12-10",
+   "tags": [
+    "engine follow, followed back"
+   ]
+  },
+  {
    "id": "66585780526",
    "slug": "beatboxer.berlin",
    "full": "Mosaik",
@@ -6474,6 +5800,15 @@
    "id": "41468627212",
    "slug": "drsessionapp",
    "full": "Dr. Session · Stem Organizer",
+   "g": "unknown",
+   "when": "9999",
+   "meta": "follow date not in the 10-10 export",
+   "tags": []
+  },
+  {
+   "id": "51748377481",
+   "slug": "ego.riot",
+   "full": "E̶G̶O̶ ̶R̶I̶O̶T̶",
    "g": "unknown",
    "when": "9999",
    "meta": "follow date not in the 10-10 export",

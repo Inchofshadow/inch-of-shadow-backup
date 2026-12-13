@@ -17,7 +17,7 @@ import ig_sweep as S  # noqa: E402
 import ig_engagement as E  # noqa: E402
 
 J = lambda p: json.loads(Path(p).read_text())
-TODAY = date(2026, 11, 30)
+TODAY = date(2026, 12, 12)  # 12-12 refresh (Amir: "refresh the artifact", next sweep); was 11-30
 EXP = ROOT / "data/instagram-inch_of_shadow-2026-10-10-HHMbmVAJ/connections/followers_and_following"
 
 
@@ -46,12 +46,15 @@ ob_handles = set(re.findall(r"instagram\.com/([a-z0-9._]+)", (ROOT / "plans/outr
 htn = S.htn_names(TODAY.isoformat())
 
 rows, left_off = [], Counter()
+SWEEP_DONE = {S._h(x) for x in J(HERE / "sweep_state.json").get("done", {})}
 for u in following:
     h = S._h(u["username"])
     if h not in ros["followers"]:
         continue
     if h in S.PROTECTED:
         left_off["protected"] += 1; continue
+    if h in SWEEP_DONE:  # 12-12: unfollowed by sweep 3 after the following list was fetched
+        left_off["unfollowed in sweep 3"] += 1; continue
     when = i_followed.get(h) or str((tracker.get(h) or {}).get("followed_at") or "")[:10] or None
     tags = []
     if h in personal: tags.append("personal network")

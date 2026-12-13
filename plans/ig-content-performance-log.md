@@ -6,6 +6,28 @@ Baseline reference: **Farewell release reel ≈ 500 reach over 2 WEEKS** (platea
 
 ---
 
+## Half the Night trial reels, 8 to 10 Dec 2026 (release Fri 11 Dec)
+
+Trial reels (non-followers only), posted by Amir from his phone. Plan and rules: `plans/handovers/socials/htn-trials-posting-pack.md`. Each reel is read at its own 24 h mark. Winner = lowest skip rate, tie = sends per 1,000 views. Bar for the grid = skip under 65%. Baseline: skip 75.5%, average watch 6 s on 15 s (The Deceiver R2, 07-10). Reels are about 7.6 s; C, E, F, G share one picture with different music. Numbers only from Amir's Insights; empty = not read yet.
+
+| Reel | Music | Live (Berlin) | 24 h read due | Views | Skip % | Avg watch % | Sends /1,000 | Saves /1,000 | Follows /1,000 |
+|---|---|---|---|---|---|---|---|---|---|
+| E | Half the Night, drop | Tue 12-08 20:48 | Wed 12-09 20:48 | 34 | 90.9 | 1.7 s (~22%) | 0 | 0 | 0 |
+| G | Pinocchio, drop | Tue 12-08 ~22:26 | Wed 12-09 ~22:26 | 77 | 94.7 | 1.3 s (~17%) | 0 | 0 | 0 |
+| F | Half the Night, acid hook | Wed 12-09 11:43 | Thu 12-10 11:43 | 14 | 100 | 1 s (~13%) | 0 | 0 | 0 |
+| C | Pinocchio, acid hook | Wed 12-09 ~16:01 | Thu 12-10 ~16:01 | 123 | 72.4 | 2.6 s (~34%) | 0 | 0 | 0 |
+| A2 | Half the Night, early groove | Wed 12-09 18:54 | Thu 12-10 18:54 | 115 | 85.4 | 2 s (~26%) | 0 | 0 | 0 |
+| B1 | Half the Night, rolling arp | Thu 12-10 03:20 | Fri 12-11 03:20 | 160 | 85.5 | 2 s (~26%) | 0 | 0 | 0 |
+| D | Pinocchio, 303 leads | Thu 12-10 10:30 | Fri 12-11 10:30 | 122 | 86.0 | 2.4 s (~32%) | 0 | 0 | 0 |
+
+- Reads Fri 12-11 13:27-13:30 from Amir's phone Insights screenshots (relayed by the 🎵 Release chat), at 1 to 3 days, NOT at 24 h. Avg watch % = seconds / ~7.6 s reel length (my calculation). Saves, shares, follows 0 on all seven. C also 1 repost (1.0%). D like rate 5.6%, 1.7% of views from followers. A2 and E read 13:33-13:34 (A2 103 viewers, 0 likes; E 33 viewers, 3 likes 9.1%, 1 comment 3.0%). Skip ranking: C 72.4, A2 85.4, B1 85.5, D 86.0, E 90.9, G 94.7, F 100. These replace the 13:45 web-only snapshot. Best skip rate: C 72.4%, above the 65% bar and better than the 75.5% baseline.
+
+- RELEASE REEL: trial C (Pinocchio, acid hook) shared to everyone by Amir Fri 12-11 14:54 = the Half the Night EP release reel: https://www.instagram.com/inch_of_shadow/reel/Dgu2lRug4wJ/ . 123 views at share (trial views carry over). Cover = last frame; caption = approved text + "Mixed and mastered at @ambertone.studios, Berlin."; location Berlin; audio "Pinocchio - Inch of Shadow". First in the Reels grid (web check 14:56 by the 🎵 Release chat). Next reads from Amir's Insights.
+
+- E settings (from Amir's screenshots, via the uploads side chat): Trial on, auto-share to everyone off, Facebook share off, location Berlin, audio "Half the Night - Inch of Shadow", no caption. Not in the profile's Reels grid (checked in Chrome).
+
+---
+
 ## Trend snapshot, 2026-10-04 (Graph API, D+86; 14 days since 09-20)
 
 | Post | Sep 20 | Oct 4 | Δ reach | views | likes | comments | saves | shares |

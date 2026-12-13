@@ -1,0 +1,141 @@
+{
+ "area": "Studio",
+ "asked": "2026-12-08",
+ "answered_by": "🎸 Studio parent chat",
+ "answered_at": "2026-12-08 02:53",
+ "how": "Filled in by this area's parent chat for the master tickets page (System 113). For every ticket set still_right to true or false (are the board's status, who, bucket and next step still right today), chat to 'parent' or to the title of the side chat that holds the ticket, and change to one short line on what is different now (empty when nothing is). Set answered_by and answered_at. Change nothing else: this is a report. Only the System chat writes the boards.",
+ "tickets": [
+  {
+   "ticket": "Studio 11",
+   "label": "Vocals · vocal FX racks in Live",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "now",
+   "board_next_step": "Amir loads the 4 FX - Vocal racks on fresh tracks and confirms the settings came up",
+   "still_right": true,
+   "chat": "🎸 Vocal chain research",
+   "change": "Racks side chat deleted 12-01 (lessons in vocal-racks.md); racks still unproven until Amir loads them"
+  },
+  {
+   "ticket": "Studio 12",
+   "label": "Gear · Polysix MIDI check",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "now",
+   "board_next_step": "Amir runs the 4 checks in music-tools/gear/polysix-midi.md (HOLD blink, OMNI test note, set channel, MPC A/B) and reports back",
+   "still_right": false,
+   "chat": "🎸 Polysix MIDI check",
+   "change": "No MPC in the chain: test is now RME MIDI out -> Polysix, find which Ableton port (1 or 2) plays it + set channel"
+  },
+  {
+   "ticket": "Studio 15",
+   "label": "Plugin colours · Live browser tags",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "now",
+   "board_next_step": "Amir approves the 11-21 colour review, then the ticket closes; the other 24 of the 25 ex-grey plugins stay paused (Amir)",
+   "still_right": false,
+   "chat": "🎸 🛠 BUILD Synths folder: add the missing instruments",
+   "change": "12-04: the ex-grey plugins are no longer paused, all added; Synths folder = 49 presets; SWAM uninstalled 12-04. Only Amir's approval left, then close"
+  },
+  {
+   "ticket": "Studio 1",
+   "label": "Live snare racks",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir loads CC Snares 1/2 and one Snares by Key rack in Live and reports any empty pads",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 3",
+   "label": "Witch House racks",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Claude builds the 3 drum racks + 57 Simplers per STATUS.md; Amir load-tests them in Live",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 5",
+   "label": "Serum update",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir updates Serum to 2.1.5+ and runs PUT_BACK.sh; then one old preset is checked for tags and description",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 6",
+   "label": "Second backup drive",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir picks a second drive; Claude lists DONE, Doom, Men Machine and the unbacked projects to copy",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 7",
+   "label": "MPC 3 upgrade",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir answers the two MPC.md questions (clip programs, long held notes), then a test on a copy",
+   "still_right": true,
+   "chat": "🎸 MPC",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 8",
+   "label": "MPC programs",
+   "board_status": "proposed",
+   "board_who": "claude",
+   "board_bucket": "next",
+   "board_next_step": "Claude restarts the .xpm plan with one small sample set; Amir loads it on the MPC",
+   "still_right": false,
+   "chat": "🎸 MPC",
+   "change": "Test program CC Snares 1 built in SAMPLES MAC/MPC Programs; now who=amir: load it on the MPC and hit pads A/B"
+  },
+  {
+   "ticket": "Studio 10",
+   "label": "Vocals · famous vocal chains research",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir reads music-tools/research/vocal-chains.md and picks one chain to try (or asks for it as a Live rack)",
+   "still_right": true,
+   "chat": "🎸 Vocal chain research",
+   "change": "VOCAL-GUIDE.md v0.1 drafted 12-01, Fable gate open"
+  },
+  {
+   "ticket": "Studio 14",
+   "label": "Mixing/mastering rate card + agreement",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir answers the agreement numbers + his address; then the Fable gate on the agreement; then the PDF",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Studio 4",
+   "label": "ZERO G pitch tags",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir decides: re-check the 7 tags or leave them (a fix renames his sample files)",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  }
+ ]
+}

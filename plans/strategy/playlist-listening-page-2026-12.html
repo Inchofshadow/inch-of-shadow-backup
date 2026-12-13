@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playlists to listen to</title>
+<meta name="claude:search" content="A private listening list of Spotify playlists for a new sung new wave and darkwave act, split into Spotify editorial lists and independent curator lists. Each row links to the playlist and has a V or X tick and a short note that are saved for later. Dark warm-black page with platinum text, like a printed record-shop list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0F0D0C;--ink:#D6D1C8;--dim:#9a948b;--line:#2a2522;--card:#171412;--v:#D6D1C8;--x:#7a3b32}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;font-weight:300;overflow-x:clip}
+a{color:var(--ink)}
+header,main,footer{max-width:900px;margin:0 auto;padding:0 18px}
+header{padding-top:40px;padding-bottom:8px}
+h1{font:400 clamp(34px,7vw,50px)/1.05 Marcellus,serif;margin:0 0 14px}
+h2{font:400 26px/1.1 Marcellus,serif;margin:36px 0 6px}
+.lead{max-width:62ch;color:var(--ink);margin:0 0 10px}
+.lead b{font-weight:500}
+.sub{color:var(--dim);font-size:14px;margin:0 0 16px;max-width:62ch}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 16px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#count{margin-left:auto;color:var(--dim);font-size:14px}
+#state{color:var(--dim);font-size:13px;margin:8px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li{border-bottom:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 10px}
+.n{font:400 22px/1.2 Marcellus,serif;color:var(--dim)}
+.t{font:400 21px/1.2 Marcellus,serif}
+.t a{text-decoration:none;border-bottom:1px solid var(--dim)}
+.o{color:var(--dim);font-size:14px}
+.f{grid-column:2;font-size:15px;margin:2px 0}
+.f span{color:var(--dim)}
+.act{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+.act button{font:500 17px Jost,sans-serif;width:56px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.act button.v[aria-pressed=true]{background:var(--v);color:var(--bg);border-color:var(--v)}
+.act button.x[aria-pressed=true]{background:var(--x);color:var(--ink);border-color:var(--x)}
+.act input{flex:1 1 180px;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+li[hidden]{display:none}
+footer{color:var(--dim);font-size:13px;padding-top:28px;padding-bottom:48px}
+</style>
+</head>
+<body>
+<header>
+<h1>Playlists to listen to</h1>
+<p class="lead">Ranked by your two main references, R. Missing and Crystal Castles: lists where they sit come first. Listen to the top 10 of each list. Tick <b>V</b> if you can make a song for it, <b>X</b> if it is not for you. A note is optional.</p>
+<p class="sub">Spotify lists open only through the Spotify for Artists pitch of an unreleased song, at least 7 days before release. Independent lists each have their own route (shown per row). Numbers read from Spotify's public pages on 12 and 13 Dec 2026. Full notes: plans/strategy/playlist-listening-list-2026-12.md</p>
+<div class="bar" role="toolbar" aria-label="Filter">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="A" aria-pressed="false">Spotify</button>
+<button data-f="B" aria-pressed="false">Independent</button>
+<button data-f="open" aria-pressed="false">Not ticked</button>
+<span id="count"></span>
+</div>
+<p id="state">Connecting to saved ticks...</p>
+</header>
+<main>
+<h2 id="hA">Spotify editorial</h2>
+<ol id="listA"></ol>
+<h2 id="hB">Independent</h2>
+<ol id="listB"></ol>
+</main>
+<footer>Small acts = acts on the list today, with their monthly listeners today. Tempo is not shown here because it was not measured. Dark &amp; Gothic moved to listen-only (The Cure is background now). Rows marked "New" come from the 13 Dec check of 20 acts close to R. Missing and Crystal Castles.</footer>
+<script>
+{
+const P="https://open.spotify.com/playlist/";
+const rows=[
+["A","irl-angel","IRL ANGEL","Spotify","37i9dQZF1DX7Ocjwy96xTX","270,140","Eterna 54,355","R. Missing has 2 songs here. Dreamy, ethereal side.","Pitch in Spotify for Artists"],
+["A","darkwave","Darkwave","Spotify","37i9dQZF1DWWmsWPbM2pKT","492,841","Smallest checked: This Cold Night 143,602","Closest sound to yours: 7 of 22 acts close to your references are on it. A reach at your size.","Pitch in Spotify for Artists"],
+["A","indie-sleaze","Indie Sleaze","Spotify","37i9dQZF1DWVmFSstZWJmo","221,095","Mostly known acts (Sextile, Fcukers)","Crystal Castles side: electroclash energy from second 1.","Pitch in Spotify for Artists"],
+["A","all-new-indie","All New Indie","Spotify","37i9dQZF1DXdbXrPNafg9d","1,285,601","Ruby Plume 106,343","Every Friday. R. Missing's new song is on it today.","Pitch in Spotify for Artists"],
+["A","night-pop","night pop","Spotify","37i9dQZF1DXbcP8BbYEQaO","285,496","LEXXE 94,977","Dark pop with hooks; Boy Harsher is on it.","Pitch in Spotify for Artists"],
+["A","fresh-finds-gsa","Fresh Finds GSA","Spotify","37i9dQZF1DX2ddCYH6QIK5","36,114","Monobraut 925, borlinghaus 1,621, Lylali 3,361","Spotify's door for unknown acts in Germany, Austria, Switzerland. On a break until 2027.","Pitch in Spotify for Artists"],
+["A","indie-brandneu","Indie Brandneu","Spotify","37i9dQZF1DX8hcTuUCeYxa","177,991","NINON 5,503, Blush Davis 6,502","German editors' new indie list; takes acts around 5k.","Pitch in Spotify for Artists"],
+["A","indie-pop","Indie Pop","Spotify","37i9dQZF1DWWEcRhUVtL8n","1,655,954","Not checked (yeule, Rosa Walton near the top)","R. Missing's Discovered-on page lists it. Big, broad, a reach.","Pitch in Spotify for Artists"],
+["A","femme-fatale","Femme Fatale","Spotify","37i9dQZF1DX0IyMQV27EGn","1,517,133","Not checked (Mareux, Solya near the top)","Crystal Castles' Discovered-on page lists it. Sultry mood list, a reach.","Pitch in Spotify for Artists"],
+["A","fresh-finds","Fresh Finds","Spotify","37i9dQZF1DWWjGdmeTyeJ6","1,231,699","Babitha 15,444, Meter 68,426","Global list for independent artists, weekly, wide mix.","Pitch in Spotify for Artists"],
+["A","off-pop","OFF POP","Spotify","37i9dQZF1DX07Bg0Q5GozA","437,013","NIHILS 99,054, aurea 176,261","Synth pop and electro with a voice; many German acts.","Pitch in Spotify for Artists"],
+["A","anti-pop","anti pop","Spotify","37i9dQZF1DWWqNV5cS50j6","733,305","DVTR 12,694, The Femcels 64,568","Odd, raw alternative; takes small acts.","Pitch in Spotify for Artists"],
+["A","indie-electronic","Indie Electronic","Spotify","37i9dQZF1DXadokOfeHaaj","44,618","Soraya Cinema 64,402","Songs with an electro low end.","Pitch in Spotify for Artists"],
+["A","insomnia","Insomnia","Spotify","37i9dQZF1DX2FOpzhO8XSW","50,182","Leuchtstoff 22,581, wurms 55,129","German sad new wave scene; nearly all lyrics in German.","Pitch in Spotify for Artists"],
+["A","metropolis","metropolis","Spotify","37i9dQZF1DX8CopunbDxgW","864,312","Mostly mid to big acts","Indie dance; your dance side.","Pitch in Spotify for Artists"],
+["A","dreampop","Dreampop","Spotify","37i9dQZF1DX6uhsAfngvaD","322,848","Mostly mid to big acts","Only for your dreamiest songs.","Pitch in Spotify for Artists"],
+["B","new-synthpop","New Synthpop","Color Theory","14VLZVWPWQ0GE9GPD9UB06","42,946","Year of the Fall 235, Mass Minor 5,678","New 80s-style synth pop with vocals, every Friday. R. Missing is on it.","Not stated on page; SubmitHub per a 2024 tracker"],
+["B","hedrick","dark synthpop / gothic darkwave","John-Hugh Hedrick","2yPAJXS3Vg2xhQGiX86rUh","9,601","Dark 30,034","Strongest signal: 10 of 22 acts close to R. Missing and Crystal Castles are on it, both references included.","Not stated"],
+["B","2dcat-new-darkwave","New Darkwave / Dark Synthpop 2026","2DCAT","49uSLoD72UagzivVIkNgYV","4,830","Die Feen 1,390, Mortes 9,424","Weekly; for fans of Depeche Mode, Boy Harsher.","Not stated"],
+["B","compact-cassette","Compact Cassette","David Dean Burkhart","6c6Ra1iI1JjhADV2gnT7p6","60,760","Nine Perfect Lives 7,049","Weekly rotation of new indie, dreampop, post-punk.","Not stated"],
+["B","modern-synthpop","Modern Synthpop","Color Theory","6cRYOLgLuuSTex1nrvsKQa","32,766","Jay Wires 2,898","Second door with the same curator.","As New Synthpop"],
+["B","cold-signal","The Post-Punk / Darkwave playlist","Cold Signal","6Kc0D09ap5L9qHUu9FBEFQ","3,439","Liminal Prison 975","Very small acts, clear route.","Ko-fi (coldsignals) or SubmitHub, stated on page"],
+["B","new-wave-2026","New Wave 2026","oppositemarco","2QiVYCxwyn7i78C7V3Vbc3","1,298","mantarochen 1,039, Glass Chapel 2,300","Recent 80s-inspired new wave.","IG @oppositemarco on page; route not stated"],
+["B","modern-new-wave","MODERN NEW WAVE","Peter Post-Punk","04aO1yricQXNMjaNTu5vQt","2,577","Fuzzle 258, Melllo 5,657","Your exact blend, takes unknown acts.","Not stated"],
+["B","letzte-deutsche-welle","Letzte Deutsche Welle 2026","PilatusMusic","5ibg1M0elXmfYA9XLF8xZj","688","Zoo/Flora 2,213, fremder 3,333","New dark wave from Germany, Austria, Switzerland. Warm contact.","Free IG DM @pilatusmusic (our files)"],
+["B","casket-cassette","Post-Punk / Darkwave","Casket Cassette","50QVTeydNdJRVbvRJdmEhQ","73,222","Desinteresse 13,090","Biggest open song-lane list in our files.","Free IG DM @casketcassette (our files)"],
+["B","thoustra-modern-darkwave","Modern Darkwave 2026","Thoustra","1HUX2lODQZMpR2bC8HTEdC","5,741","Rozha 17,818","Recent and niche darkwave, coldwave.","Not stated"],
+["B","80s-dark-wave","80s DARK WAVE","Keef4Teef","2OKRPDYytFbe5FmPlwqPmP","176,180","Somnambulist 2,978, Slashdance 8,003, Ghost Twin 10,331","New: big 80s goth dance mix (New Order, The Cure) with new small acts in between. R. Missing is on it; 5 of 22 close acts.","Not found"],
+["B","goth-wave","Goth Wave","Lady.Scythe","5W18ul2kSaEiahNr14Sf75","2,372","Syd Sikes 514, Porcelain Dancer 4,133","New: huge genre-true list (699 songs) that takes tiny acts; 4 of 22 close acts.","Page: song recommendations via Insta @ Lady.Scythe"],
+["B","gustavo-dante","DARKWAVE / DARK DISCO / POST-PUNK / EBM","Gustavo Dante","6SgYj86nogii9KNe5WZ0lu","23,637","Julia Gaeta 1,126","New: darkwave next to dark disco, so it fits both your lanes. Boy Harsher and Minuit Machine on it.","IG @gvstavo.dante on page; route not stated"],
+["B","blade-runner-2049","Blade Runner 2049 Vibes","Phonk Cult Records","0gCNFjw72jmOgLPyIkrGrm","45,053","Smallest checked: Falxce 52,021","New: asks for music like Crystal Castles and Mr.Kitty by name; leans phonk wave. Adds about 1 in 100 sent.","Groover (paid): 92% answer rate, 1% share rate"],
+["B","post-punk-wave","Post Punk Wave","VIRTUE","2aX1kDfpztQMFFxqNUDJz3","33,068","Corbeau Hangs 15,483","Dark post-punk, mid size.","IG @thevirtuee, stated on page"],
+["B","darkwave-dance-party","darkwave dance party","sean","6JPx287QpU9Oe2nN2zKy6L","6,212","Keluar 34,085","Club side of darkwave.","Unknown (our files)"],
+["B","post-punk-dream","Post Punk Dream","Void & Co.","5vVMJwy7bPi1hOEv397J8O","23,115","Rudy Void 22,667 (owner's act)","Distorted synth post-punk; much self-promotion.","IG @goth.mtv, stated on page"],
+["B","kuchla","Coldwave / Post-Punk","kuchla","6SbL73aSu2rPel0RqowVoQ","13,743","Manicure 5,680","New post-punk and minimal synth.","Unknown (our files say Groover, unchecked)"],
+["B","emptycagegirl","Modern Darkwave","emptycagegirl","0bl0gWT7DESwDMxljsNORA","1,843","Echoberyl 103,481","Small, genre-true, adds a lot.","Unknown (our files)"],
+["B","new-2026-goth","NEW 2026 GOTH MUSIC","Rick Plant / @kilwar","1AlAVBMt9dkaiGc3D42LoL","195","Riot Cult 3,306","Tiny, weekly, new releases only.","IG @kilwar named on page; route not stated"],
+["B","fluxfm-neu","FluxFM Neu","FluxFM (Berlin radio)","6XDqjB2z6Z10Oh5UBIhopj","4,236","Mixed new indie","Berlin radio; a play lands you here.","FluxFM Radar submission (our files)"],
+["B","egofm-42","egoFM 42","egoFM (Munich radio)","1yHQX1UAQFDUXqQYsPCPBY","7,714","Mixed indie","German alternative radio chart.","Station submission, not checked"],
+["B","fm4-charts","FM4 Charts","Radio FM4 (Austria)","1GPMKwAqBqYuY4a2YnNwNV","30,638","Mixed indie","German-speaking alt radio, synth pop friendly.","FM4 airplay, route not checked"],
+["B","romantic-goth","romantic goth playlist","xtciii","3NMPI3qSt8lWkqqE1TCWG9","29,815","Mostly classics","Your romantic side; few new acts.","Unknown (our files)"],
+["B","darkwave-now","Darkwave NOW!","Artoffact Records","3dlrvvb2shSCgM6a3PhYOD","18,381","Label roster","Listen to know the label's taste.","Door = the label"],
+["B","after-dark","songs that feel like after dark","aija","0ER0lIlzwvxtKp59B4d2bR","71,297","None seen (smallest checked 101,337)","New, listen-only: the exact mood of both references (Crystal Castles, Mr.Kitty, Mareux). A fan list, not a door.","Not stated"],
+["B","cc-type-beat","crystal castles type beat","jinalley","4652MUFPwYeA0IGmrHCgi9","81,163","None seen (Ezekiel 814,837)","New, listen-only: what Crystal Castles fans file next to them.","Not stated"],
+["B","witch-house","Witch House","Sidewalks and Skeletons","357Jg4nPfDrxbD7XdXN7Bk","66,889","SUFFER RING 4,070, Clepsydra 11,086","New: the harsh Crystal Castles side; an artist's list, mostly their own circle.","Not stated"],
+["B","anna-st-ortiz","Gothic / Cold wave / Dark wave / New wave","Anna St Ortiz","7MKAMeNGEI4EHmmmcCMfeX","30,089","Few new acts seen (Detachments)","New: mostly classics (Joy Division, The Cure); curator says she is very rigorous.","IG @Annastortiz on page; route not stated"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ticks={};let db=null;let filter="all";
+const item=(r,i)=>`<li id="r-${r[1]}" data-g="${r[0]}"><span class="n">${i+1}</span><div><div class="t"><a href="${P}${r[4]}">${esc(r[2])}</a></div><div class="o">${esc(r[3])} · ${esc(r[5])} saves</div></div><p class="f">${esc(r[7])}</p><p class="f"><span>Small acts:</span> ${esc(r[6])}</p><p class="f"><span>Route:</span> ${esc(r[8])}</p><div class="act"><button class="v" data-id="${r[1]}" data-k="V" aria-pressed="false" aria-label="V, I can make a song for ${esc(r[2])}">V</button><button class="x" data-id="${r[1]}" data-k="X" aria-pressed="false" aria-label="X, not for me: ${esc(r[2])}">X</button><input data-id="${r[1]}" placeholder="Note" aria-label="Note for ${esc(r[2])}" maxlength="300"></div></li>`;
+document.getElementById("listA").innerHTML=rows.filter(r=>r[0]==="A").map(item).join("");
+document.getElementById("listB").innerHTML=rows.filter(r=>r[0]==="B").map(item).join("");
+const state=document.getElementById("state");
+function paint(id){const t=ticks[id]||{};const li=document.getElementById("r-"+id);if(!li)return;li.querySelector(".v").setAttribute("aria-pressed",t.verdict==="V");li.querySelector(".x").setAttribute("aria-pressed",t.verdict==="X");const inp=li.querySelector("input");if(document.activeElement!==inp)inp.value=t.note||"";}
+function apply(){let v=0,x=0;for(const r of rows){const t=ticks[r[1]]||{};if(t.verdict==="V")v++;if(t.verdict==="X")x++;const li=document.getElementById("r-"+r[1]);li.hidden=!(filter==="all"||filter===r[0]||(filter==="open"&&!t.verdict));}
+document.getElementById("count").textContent=`V ${v}  X ${x}  open ${rows.length-v-x}`;
+for(const g of ["A","B"]){const any=[...document.querySelectorAll(`li[data-g="${g}"]`)].some(l=>!l.hidden);document.getElementById("h"+g).hidden=!any;}}
+async function save(id){if(!db){state.textContent="Not saved: ticks only save when you are signed in to claude.ai.";return;}const t=ticks[id]||{};try{await db.doc("ticks/"+id).set({verdict:t.verdict||"",note:t.note||"",updated:new Date().toLocaleString("en-GB")});state.textContent="Saved.";}catch(e){state.textContent="Could not save. Try again.";}}
+document.querySelector("main").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const id=b.dataset.id;const t=Object.assign({},ticks[id]||{});t.verdict=t.verdict===b.dataset.k?"":b.dataset.k;ticks[id]=t;paint(id);apply();save(id);});
+const timers={};
+document.querySelector("main").addEventListener("input",e=>{const inp=e.target.closest("input[data-id]");if(!inp)return;const id=inp.dataset.id;const t=Object.assign({},ticks[id]||{});t.note=inp.value;ticks[id]=t;clearTimeout(timers[id]);timers[id]=setTimeout(()=>save(id),800);});
+document.querySelector(".bar").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;filter=b.dataset.f;document.querySelectorAll(".bar button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply();});
+apply();
+const slow=setTimeout(()=>{state.textContent="Saved ticks are slow to load. You can still read the list.";},10000);
+(async()=>{try{db=window.claude&&await window.claude.use("db");}catch(e){db=null;}
+if(!db){clearTimeout(slow);state.textContent="Ticks cannot be saved in this view (sign in to claude.ai to save).";return;}
+db.collection("ticks").onSnapshot(snap=>{clearTimeout(slow);for(const d of snap.docs){const v=d.data();ticks[d.id]={verdict:v.verdict||"",note:v.note||""};paint(d.id);}apply();state.textContent="Ticks are saved for you.";},err=>{clearTimeout(slow);state.textContent="Could not load saved ticks.";});})();
+}
+</script>
+</body>
+</html>

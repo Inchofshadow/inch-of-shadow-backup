@@ -1,4 +1,4 @@
-"""Vocal warm-up MIDI: chord cue, then you sing 1-3-5 ("ah ah ahhh").
+"""Vocal warm-up MIDI: chord cue, then you sing 1-3-5 or 1-5-1 ("ah ah ahhh").
 
 Each step = 2 bars of 4/4:
   bar 1: piano rolls the major triad: bass first, then root, 3rd, 5th about
@@ -7,7 +7,9 @@ Each step = 2 bars of 4/4:
          piano plays those 3 notes softly with you; in "chords" it stays silent.
 The next step starts a semitone higher, up to the top root, then back down.
 
-Usage: python3 make_warmup.py [--low C2] [--high C3] [--bpm 100]
+Usage: python3 make_warmup.py [--pattern 135|151] [--low C2] [--high C3] [--bpm 100]
+--pattern 151 (lesson 2026-12-08): root, fifth, root. Its defaults: roots C2 -> D3,
+top sung note A3 (Ableton names), so the last steps reach the zone where he goes flat.
 Defaults (Ableton names): roots C2 -> C3, top sung note G3 (the G above middle C).
 No dependencies (raw MIDI writer).
 """
@@ -36,7 +38,7 @@ def vlq(n):
     return bytes(out)
 
 
-def build(roots, bpm, guide):
+def build(roots, bpm, guide, sung=(0, 4, 7)):
     events = []  # (tick, order, bytes); order: note-off before note-on
     bar = 4 * TPQ
     t = 0
@@ -53,7 +55,7 @@ def build(roots, bpm, guide):
         # bar 2: sing 1-3-5 (quarter, quarter, half)
         if guide:
             s = t + bar
-            for n, start, length in ((root, 0, TPQ), (root + 4, TPQ, TPQ), (root + 7, 2 * TPQ, 2 * TPQ)):
+            for n, start, length in ((root + sung[0], 0, TPQ), (root + sung[1], TPQ, TPQ), (root + sung[2], 2 * TPQ, 2 * TPQ)):
                 events.append((s + start, 1, bytes([0x90, n, 52 + rng.randint(-4, 4)])))
                 events.append((s + start + length - 20, 0, bytes([0x80, n, 0])))
         t += 2 * bar
@@ -75,18 +77,22 @@ def build(roots, bpm, guide):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--pattern", choices=("135", "151"), default="135",
+                    help="135 = root, 3rd, 5th; 151 = root, 5th, root")
     ap.add_argument("--low", default="C2", help="lowest root (Ableton names, C3 = middle C)")
-    ap.add_argument("--high", default="C3", help="highest root; top sung note = this + a fifth")
+    ap.add_argument("--high", default=None, help="highest root (default C3; D3 for 151); top sung note = this + a fifth")
     ap.add_argument("--bpm", type=float, default=100)
     a = ap.parse_args()
-    lo, hi = note_number(a.low), note_number(a.high)
+    sung = (0, 4, 7) if a.pattern == "135" else (0, 7, 0)
+    high = a.high or ("C3" if a.pattern == "135" else "D3")
+    lo, hi = note_number(a.low), note_number(high)
     up = list(range(lo, hi + 1))
     roots = up + up[-2::-1]  # up by semitones, then back down
     here = os.path.dirname(os.path.abspath(__file__))
     for guide, name in ((False, "chords"), (True, "guide")):
-        path = os.path.join(here, f"warmup-135-{name}.mid")
+        path = os.path.join(here, f"warmup-{a.pattern}-{name}.mid")
         with open(path, "wb") as f:
-            f.write(build(roots, a.bpm, guide))
+            f.write(build(roots, a.bpm, guide, sung))
         print(path, len(roots), "steps")
 
 

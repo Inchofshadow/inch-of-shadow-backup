@@ -21,7 +21,7 @@ Mid (5k-70k), the tier most worth working:
 - Definitive Gaze, Post-Punk Essentials Vol. 1, 51.5k
 - xtciii, romantic goth playlist, 26.7k
 - Violet Night, Children of The Night, 25.1k
-- GUSTAVO DANTE, Darkwave / Dark Disco / Post-Punk / EBM, 20.6k, no contact yet
+- ~~GUSTAVO DANTE~~ removed by Amir 12-12 (paid playlist, not a contact)
 - artoffact, Darkwave NOW!, 18.8k (label-run: Artoffact Records)
 - kuchla, Coldwave | Post-Punk, 12.8k
 - tucker, COLDWAVE, 12.7k

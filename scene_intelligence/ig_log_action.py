@@ -36,7 +36,7 @@ Usage (mirrors sc_engagement.py --log-action):
       --public --last-post-days 41 --bio "Producer & Mastering Engineer"
 
   python3 scene_intelligence/ig_log_action.py --action-type session_halt \
-      --reason "safety: 22:00 cutoff passed"
+      --reason "safety: 23:30 cutoff passed"
 """
 from __future__ import annotations
 
@@ -163,6 +163,30 @@ def validate(args) -> str | None:
     return None
 
 
+HALT_ACTIONS = {"session_halt", "session_interrupted"}
+
+
+def cutoff_warning(now: datetime, action_type: str) -> str | None:
+    """2026-12-08 (Amir "and fix this"): the 23:30 night cutoff was a START
+    gate only, so a session begun at 23:25 could click until about 00:15.
+    The click that just happened is always logged (never lose a click), but
+    from the cutoff on every logged action says: stop now. Sessions and
+    sweeps both log through this script, so both get it."""
+    try:
+        try:
+            from scene_intelligence.ig_session_state import NIGHT_CUTOFF
+        except ImportError:
+            from ig_session_state import NIGHT_CUTOFF
+    except Exception:
+        return None
+    if action_type in HALT_ACTIONS or (now.hour, now.minute) < NIGHT_CUTOFF:
+        return None
+    hhmm = f"{NIGHT_CUTOFF[0]:02d}:{NIGHT_CUTOFF[1]:02d}"
+    return (f"[CUTOFF] It is {now:%H:%M}, past the {hhmm} night cutoff. This action is "
+            f"logged. Make NO further clicks: log session_halt with --reason "
+            f'"safety: {hhmm} cutoff" and close the session.')
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(
         description=__doc__,
@@ -230,6 +254,9 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     print(json.dumps(rec, ensure_ascii=False))
+    warn = cutoff_warning(now, args.action_type)
+    if warn:
+        print(warn, file=sys.stderr)
     return 0
 
 

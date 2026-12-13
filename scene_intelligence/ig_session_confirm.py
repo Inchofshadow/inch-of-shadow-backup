@@ -42,17 +42,17 @@ def _now() -> datetime:
     return datetime.now(BERLIN)
 
 
-NIGHT_CUTOFF_HOUR = 22
+NIGHT_CUTOFF = (23, 30)   # 2026-12-07 Amir: 22:00 -> 23:30; keep equal to ig_session_state.NIGHT_CUTOFF
 
 
 def target_session_day(now: datetime) -> date:
     """Which session a "confirm" said at `now` is for (2026-09-22).
 
-    Action day before 22:00 -> today. Otherwise (off day, or after the
+    Action day before the night cutoff (23:30) -> today. Otherwise (off day, or after the
     cutoff) -> the next action day. Amir kept confirming on the day before
     and the flag was ignored because it was dated wrong."""
     d = now.date()
-    if d.weekday() in ACTION_DAYS and now.hour < NIGHT_CUTOFF_HOUR:
+    if d.weekday() in ACTION_DAYS and (now.hour, now.minute) < NIGHT_CUTOFF:
         return d
     d += timedelta(days=1)
     while d.weekday() not in ACTION_DAYS:

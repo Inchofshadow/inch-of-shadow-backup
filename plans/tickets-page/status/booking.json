@@ -1,0 +1,75 @@
+{
+ "area": "Booking",
+ "asked": "2026-12-08",
+ "answered_by": "🎧 Booking parent chat",
+ "answered_at": "2026-12-08",
+ "how": "Filled in by this area's parent chat for the master tickets page (System 113). For every ticket set still_right to true or false (are the board's status, who, bucket and next step still right today), chat to 'parent' or to the title of the side chat that holds the ticket, and change to one short line on what is different now (empty when nothing is). Set answered_by and answered_at. Change nothing else: this is a report. Only the System chat writes the boards.",
+ "tickets": [
+  {
+   "ticket": "Booking 2",
+   "label": "Outreach: week 1+2 drafts",
+   "board_status": "in-progress",
+   "board_who": "amir",
+   "board_bucket": "now",
+   "board_next_step": "Five club emails are drafted (v10, 12-01) with a notes page (12-03) and wait for Amir; five booking Gmail drafts were made 11-24 (whether they were sent is not logged); Master & Servant dropped 11-24",
+   "still_right": true,
+   "chat": "🎧 DJ outreach",
+   "change": ""
+  },
+  {
+   "ticket": "Booking 7",
+   "label": "Radio: Black Mixx Intergalactic FM",
+   "board_status": "approved",
+   "board_who": "amir",
+   "board_bucket": "next",
+   "board_next_step": "Amir records the 1-hour exclusive mix (320 kbps MP3), Claude checks it against the checklist",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Booking 8",
+   "label": "IG: HikerAPI outreach check",
+   "board_status": "waiting",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Parked by Amir 2026-11-24 (\"focus more on emails now\"). No check has run since 11-03. To unpark: merge the dj07 results onto the cards, then the 1-call user-search test",
+   "still_right": true,
+   "chat": "🎧 DJ outreach",
+   "change": ""
+  },
+  {
+   "ticket": "Booking 5",
+   "label": "EPK 2026 rebuild",
+   "board_status": "waiting",
+   "board_who": "claude",
+   "board_bucket": "parked",
+   "board_next_step": "Wait for the trigger: a big festival email or an EPK request",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Booking 9",
+   "label": "Files: research pages to Trash",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir says yes to the ticket, then Claude shows a dry-run list",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  },
+  {
+   "ticket": "Booking 12",
+   "label": "Outreach page images",
+   "board_status": "proposed",
+   "board_who": "amir",
+   "board_bucket": "parked",
+   "board_next_step": "Amir picks: drop the images, keep local copies, or keep as is (sends his IP and the page address to those sites)",
+   "still_right": true,
+   "chat": "parent",
+   "change": ""
+  }
+ ]
+}

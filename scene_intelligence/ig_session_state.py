@@ -40,7 +40,9 @@ def _age_days(stamp) -> str:
 
 
 ACTION_DAYS = {0, 2, 4, 5}  # Mon Wed Fri Sat
-NIGHT_CUTOFF_HOUR = 22
+# Night-clicking cutoff, Berlin (hour, minute). 2026-12-07 Amir: "i want the
+# engine will stop at 23:30" (was 22:00).
+NIGHT_CUTOFF = (23, 30)
 
 
 def gates(now: datetime | None = None) -> int:
@@ -61,8 +63,8 @@ def gates(now: datetime | None = None) -> int:
     print(f"== NOW == {now:%A %Y-%m-%d %H:%M} Berlin")
     if now.weekday() not in ACTION_DAYS:
         blocks.append(f"{now:%A} is not an action day (Mon/Wed/Fri/Sat)")
-    if now.hour >= NIGHT_CUTOFF_HOUR:
-        blocks.append("past the 22:00 night-clicking cutoff")
+    if (now.hour, now.minute) >= NIGHT_CUTOFF:
+        blocks.append(f"past the {NIGHT_CUTOFF[0]:02d}:{NIGHT_CUTOFF[1]:02d} night-clicking cutoff")
 
     state = _load("autonomy_state.json")
     if state is None:
