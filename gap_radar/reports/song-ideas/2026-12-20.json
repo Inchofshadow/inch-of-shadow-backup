@@ -1,0 +1,227 @@
+[
+ {
+  "name": "Dancing while still sad",
+  "insight": "The most repeated feeling is a split state: the body dances while the mood stays heavy. Listeners call it euphoric despair or groovy-but-sad, and they treat it as a normal mix, not a contradiction. Happiness at a new release sits right next to grief about the world.",
+  "examples": [
+   "glad a new song exists but still sad the world is doomed",
+   "surprised you can dance and be sad at once",
+   "a groovy-but-sad release every month",
+   "a dancer who has been dancing the sadness off for decades"
+  ],
+  "evidence_ids": [
+   289,
+   290,
+   295,
+   291,
+   302,
+   176,
+   371,
+   50,
+   191
+  ],
+  "use": "A dancefloor song where the narrator admits nothing is fixed and keeps moving anyway, with the beat refusing to resolve the grief.",
+  "strength": 5
+ },
+ {
+  "name": "Music as lifeline through darkness",
+  "insight": "Many listeners tie a band to the worst stretch of their life. They say the music carried them through depression, loneliness, adulthood or plain survival, and some say it gave them a reason to keep living.",
+  "examples": [
+   "found the band in the darkest time and it kept them dancing",
+   "a 57-year-old says it makes them want to go on",
+   "carried them from edgy teen years into a still-depressed adulthood",
+   "rescues a bad day once more"
+  ],
+  "evidence_ids": [
+   193,
+   178,
+   262,
+   299,
+   293,
+   381,
+   344,
+   229,
+   38
+  ],
+  "use": "A song addressed to the 4am self who almost gave up, where the pulse of a track becomes the one thing that keeps them upright.",
+  "strength": 5
+ },
+ {
+  "name": "Alone in the room, avoiding light",
+  "insight": "Listeners picture themselves as introverts dancing alone in their rooms, walking to work alone in the dark, or hiding from social glare. Turning off lights and staying in the shadows read as a chosen identity, though some also feel it as a trap they built themselves.",
+  "examples": [
+   "goth nerds dancing alone in their bedrooms",
+   "a self-made cage of solitude that keeps coming back",
+   "asking why they have always been afraid of the light",
+   "wanting to be dropped off far from the party so no one sees"
+  ],
+  "evidence_ids": [
+   180,
+   0,
+   160,
+   177,
+   278,
+   418,
+   405,
+   420
+  ],
+  "use": "A song about switching off every light in the flat before the night starts, where being unseen is both a shelter and a loss.",
+  "strength": 5
+ },
+ {
+  "name": "Beautiful decay of concrete",
+  "insight": "Soviet blocks, brutalist housing, fog and crumbling mosaics stir a mix of ugliness, sadness and beauty. Some listeners map this onto places they know from life, such as housing estates, a ruined home neighbourhood, or childhood in Yugoslavia. Others see horror or dystopian film sets in it.",
+  "examples": [
+   "sad and ugly yet atmospheric and beautiful",
+   "a childhood neighbourhood turned into roofless ruins",
+   "identical estate blocks that felt the same as the songs",
+   "scenes straight out of dystopian sci-fi"
+  ],
+  "evidence_ids": [
+   3,
+   13,
+   14,
+   15,
+   16,
+   47,
+   76,
+   52,
+   1,
+   5
+  ],
+  "use": "Set a song in a half-empty prefab block at dawn, finding tenderness in the cracks of a building everyone else calls ugly.",
+  "strength": 5
+ },
+ {
+  "name": "Nostalgia for a borrowed past",
+  "insight": "Listeners feel homesick for eras they never lived in, or relive their own youth through the sound. The 80s, a vanished country and the days of late-night TV music videos come up again and again. The past feels stolen, dreamlike or replayed.",
+  "examples": [
+   "longing for a 70s-80s place they never lived, as if it was taken from them",
+   "back in 2011 pretending to be in 1983",
+   "a fever dream of the band playing their college in the 80s",
+   "the sound brings back heartbeats of their youth"
+  ],
+  "evidence_ids": [
+   18,
+   155,
+   233,
+   141,
+   243,
+   248,
+   227,
+   339,
+   424,
+   315
+  ],
+  "use": "A song about missing a decade you only know from photos and records, and the ache of memories that were never yours.",
+  "strength": 4
+ },
+ {
+  "name": "Night drives and dark commutes",
+  "insight": "Songs get placed in motion at night: driving, cruising, Lyft shifts, train rides, the dark morning walk to work. Listeners describe a hypnotic, midnight state while moving through the city.",
+  "examples": [
+   "perfect for driving at night",
+   "a song to cruise the night with",
+   "blasting it all shift as a rideshare driver",
+   "a bat overhead on the dark walk to work"
+  ],
+  "evidence_ids": [
+   144,
+   415,
+   360,
+   93,
+   177,
+   124,
+   367
+  ],
+  "use": "A song told from a driver's seat between 2 and 5am, with headlights, empty streets and a passenger who never speaks.",
+  "strength": 4
+ },
+ {
+  "name": "Cold season as natural habitat",
+  "insight": "Winter, rain and grey days are framed as the right weather for this music. A release can make winter bearable or make dull days beautifully sad. The music itself is felt as cold even when it is hot outside.",
+  "examples": [
+   "the music stays cold while temperatures rise",
+   "dropping darkwave in gloomy winter feels right",
+   "grey weekdays become beautifully sad",
+   "rain, a cozy bed and a new song"
+  ],
+  "evidence_ids": [
+   119,
+   257,
+   291,
+   300,
+   276,
+   409
+  ],
+  "use": "A song about the first dark afternoon of winter and the relief of finally matching the weather.",
+  "strength": 4
+ },
+ {
+  "name": "Lost generation and shared grief",
+  "insight": "Listeners read songs as anthems for a generation shaped by disaster, crisis or a doomed world. Examples include the Turkish earthquake anniversary, oppressed youth, collapse-era apathy and the doomer label. In this reading, private sadness turns into a shared shadow.",
+  "examples": [
+   "a release date tied to the earthquake that killed many",
+   "us, the lost generation, meeting again in the shadows",
+   "the mood of oppressed youth",
+   "calling themselves doomers since their teens"
+  ],
+  "evidence_ids": [
+   260,
+   275,
+   277,
+   269,
+   289,
+   70,
+   53,
+   75,
+   370
+  ],
+  "use": "A song sung as 'we' instead of 'I', for people who grew up after a catastrophe and found each other in the dark.",
+  "strength": 4
+ },
+ {
+  "name": "Club as a pain-free room",
+  "insight": "The dancefloor and the live show become a sealed space where pain stays outside. Listeners describe goth-club nights, mixed crowds of goths and synth heads, goosebumps head to toe, and DJs asked to play the songs. Bad sound or phones break the spell and cause real disappointment.",
+  "examples": [
+   "much pain in the world, but not in this room",
+   "a festival stage turned into a goth club",
+   "goosebumps just from remembering two concerts",
+   "being lost inside an 80s club"
+  ],
+  "evidence_ids": [
+   179,
+   156,
+   241,
+   227,
+   211,
+   315,
+   318,
+   79,
+   218,
+   331
+  ],
+  "use": "A song about the moment the club door closes behind you and the outside world briefly stops existing.",
+  "strength": 4
+ },
+ {
+  "name": "Trapped routine versus escape",
+  "insight": "Listeners hear their own grind in the songs: retail jobs, work and adulthood. The music is both an escape and a way to accept the routine. Some describe it as a mental retreat from a brutal system.",
+  "examples": [
+   "the most 'stuck working retail' song ever",
+   "the pull between wanting out and accepting routine",
+   "a mental space to retreat to from the system's brutality",
+   "new tracks arriving more often than they go to work"
+  ],
+  "evidence_ids": [
+   163,
+   164,
+   370,
+   381,
+   390,
+   134,
+   177
+  ],
+  "use": "A song about a shift worker counting down to the night, where the bassline is the only exit from a looped day.",
+  "strength": 3
+ }
+]

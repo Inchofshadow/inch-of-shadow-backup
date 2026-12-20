@@ -2,6 +2,31 @@
 
 One section per week, newest first, written on Mondays by stats/weekly_summary.py from the daily snapshots. Numbers come from the snapshots only. SoundCloud and YouTube; Instagram is not collected (direct reads retired).
 
+## Week to 2026-12-14 (vs 2026-12-08)
+
+Missing: no Spotify for Artists read for this week.
+
+| Platform | Metric | Last week | This week | Change |
+|---|---|---|---|---|
+| SoundCloud | Followers | 601 | 645 | +44 |
+| SoundCloud | Following | 462 | 393 | -69 |
+| SoundCloud | Plays | 3798 | 4059 | +261 |
+| SoundCloud | Likes | 333 | 369 | +36 |
+| SoundCloud | Reposts | 63 | 70 | +7 |
+| SoundCloud | Comments | 79 | 88 | +9 |
+| YouTube | Subscribers | 6 | 6 | +0 |
+| YouTube | Views | 744 | 882 | +138 |
+| YouTube | Likes | 13 | 18 | +5 |
+| YouTube | Videos | 13 | 15 | +2 |
+
+| SoundCloud ratio | Last week | This week | Floor | Target |
+|---|---|---|---|---|
+| followers : following | 1.3:1 | 1.64:1 | 1:1 | 1.4-1.6:1 |
+
+- **Half the Night +101 plays, 12 likes.** Pin Half the Night to the top of your SoundCloud profile this week.
+- **Pinocchio +56 plays, second best track.** Add Pinocchio and Half the Night to one SoundCloud playlist so listeners move between them.
+- **The Cure +13 views, top YouTube video.** Link the full Meltscape EP in The Cure video description. Spotify data missing this week.
+
 ## Week to 2026-12-07 (vs 2026-12-01)
 
 Missing: no Spotify for Artists read for this week.

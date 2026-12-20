@@ -18,9 +18,10 @@ def test_sunday_session_refused(monkeypatch, tmp_path, capsys):
     assert "not an IG session day" in capsys.readouterr().err
 
 
-def test_tuesday_session_refused(monkeypatch, tmp_path):
+def test_tuesday_session_passes_gate_since_six_days(monkeypatch, tmp_path):
+    # 2026-12-16: Tue and Thu are session days; empty file -> 1 after the gate
     _stage(monkeypatch, tmp_path, "2026-07-21")  # Tuesday
-    assert m.merge("2026-07-21", dry_run=True) == 2
+    assert m.merge("2026-07-21", dry_run=True) == 1
 
 
 def test_off_day_with_force_passes_gate(monkeypatch, tmp_path):
@@ -30,7 +31,7 @@ def test_off_day_with_force_passes_gate(monkeypatch, tmp_path):
 
 
 def test_all_session_days_pass_gate(monkeypatch, tmp_path):
-    # Mon, Wed, Fri, Sat (2026-07-20/22/24/25); empty file -> 1 after gate
-    for d in ("2026-07-20", "2026-07-22", "2026-07-24", "2026-07-25"):
+    # Mon to Sat (2026-07-20..25); empty file -> 1 after gate
+    for d in ("2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-25"):
         _stage(monkeypatch, tmp_path, d)
         assert m.merge(d, dry_run=True) == 1

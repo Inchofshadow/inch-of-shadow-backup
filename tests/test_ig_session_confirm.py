@@ -74,14 +74,15 @@ def test_cli_check_exit_codes(tmp_path, monkeypatch, capsys):
 
 
 # --- confirm on an off day counts for the next session (2026-09-22) ----------
-TUE = datetime(2026, 9, 22, 13, 30, tzinfo=BERLIN)
-WED = datetime(2026, 9, 23, 15, 0, tzinfo=BERLIN)
+# 2026-12-16: the only off day is Sunday; the next action day is Monday.
+TUE = datetime(2026, 9, 20, 13, 30, tzinfo=BERLIN)   # a Sunday (name kept)
+WED = datetime(2026, 9, 21, 15, 0, tzinfo=BERLIN)    # the Monday after (name kept)
 
 
 def test_off_day_confirm_is_for_next_action_day(tmp_path):
     p = tmp_path / "flag.json"
     rec = sc.set_flag(p, now=TUE)
-    assert rec["date"] == "2026-09-23"
+    assert rec["date"] == "2026-09-21"
     assert sc.read_flag(p, now=TUE) is None      # not a Tuesday confirm
     assert sc.read_flag(p, now=WED) is not None  # counts on Wednesday
 
@@ -95,9 +96,9 @@ def test_action_day_after_cutoff_rolls_forward():
 def test_clear_only_date_keeps_a_future_confirm(tmp_path):
     p = tmp_path / "flag.json"
     sc.set_flag(p, now=TUE)                       # for Wednesday
-    assert sc.clear_flag(p, only_date="2026-09-22") is False
+    assert sc.clear_flag(p, only_date="2026-09-20") is False
     assert p.exists()
-    assert sc.clear_flag(p, only_date="2026-09-23") is True
+    assert sc.clear_flag(p, only_date="2026-09-21") is True
 
 
 def test_check_says_confirm_is_waiting(tmp_path, monkeypatch, capsys):
@@ -107,7 +108,7 @@ def test_check_says_confirm_is_waiting(tmp_path, monkeypatch, capsys):
     sc.main(["--set"])
     capsys.readouterr()
     assert sc.main(["--check"]) == 1
-    assert "waiting for 2026-09-23" in capsys.readouterr().out
+    assert "waiting for 2026-09-21" in capsys.readouterr().out
 
 
 def test_wait_returns_when_flag_appears_and_times_out(tmp_path, monkeypatch, capsys):

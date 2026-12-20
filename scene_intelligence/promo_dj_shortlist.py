@@ -1,7 +1,8 @@
 """Shortlist DJ candidates for a release from enriched_contacts.json.
 
 Mechanical filter only: dark-electronic family genre match + SoundCloud reach +
-not already in the DJ promo pool. The promotion-expert agent applies protection
+not already in the DJ promo pool or in the people file (scene_intelligence/people/,
+System 116: everyone we have written to). The promotion-expert agent applies protection
 exclusions (friends / own-release labels / no-engage) as a judgment step on top.
 Stdlib only, no network.
 """
@@ -77,6 +78,17 @@ def _load(path):
         return json.load(f)
 
 
+def pool_names(base_dir="."):
+    """Names we already hold: the old DJ pool (history) plus the people file. Read only."""
+    si = os.path.join(base_dir, "scene_intelligence")
+    names = []
+    for path, key in ((os.path.join(si, "dj_promo_targets.json"), "targets"),
+                      (os.path.join(si, "people", "persons.json"), "persons")):
+        if os.path.exists(path):
+            names += [t.get("name", "") for t in _load(path).get(key, [])]
+    return [n for n in names if n]
+
+
 def main():
     ap = argparse.ArgumentParser(description="Shortlist DJ candidates for a release")
     ap.add_argument("slug", help="Release slug (matches releases/<slug>.json)")
@@ -93,9 +105,7 @@ def main():
     md = release.get("metadata", {})
     genre = md.get("genre") or md.get("genre_primary") or release.get("genre_primary") or ""
 
-    pool_path = os.path.join(args.base_dir, "scene_intelligence", "dj_promo_targets.json")
-    pool = _load(pool_path) if os.path.exists(pool_path) else {"targets": []}
-    existing = [t.get("name", "") for t in pool.get("targets", [])]
+    existing = pool_names(args.base_dir)
 
     out = shortlist(djs, existing, genre, args.min_followers, args.limit)
     print(f"Release genre: {genre!r} | {len(out)} candidates not already in pool:\n")

@@ -106,24 +106,24 @@ def _upkeep(monkeypatch, day):
     return jobs
 
 
-@pytest.mark.parametrize("day", [date(2026, 11, 30), date(2026, 12, 2), date(2026, 12, 4), date(2026, 12, 5)])
+@pytest.mark.parametrize("day", [date(2026, 11, 30), date(2026, 12, 1), date(2026, 12, 2), date(2026, 12, 3), date(2026, 12, 4), date(2026, 12, 5)])   # Mon to Sat since 2026-12-16
 def test_lists_fetched_on_session_days(monkeypatch, day):
     jobs = _upkeep(monkeypatch, day)
     assert [j[0] for j in jobs] == ["SI follow flags", "follow-back verification"]
     assert jobs[0][1][-2:] == ["--fetch", "--lists-only"]
 
 
-@pytest.mark.parametrize("day", [date(2026, 11, 29), date(2026, 12, 1), date(2026, 12, 3)])
+@pytest.mark.parametrize("day", [date(2026, 11, 29), date(2026, 12, 6)])   # Sundays; Tue/Thu are session days since 2026-12-16
 def test_no_list_fetch_on_other_days(monkeypatch, day):
     assert _upkeep(monkeypatch, day) == []
 
 
 def test_every_day_again_when_the_switch_is_off_or_the_write_is_back(monkeypatch):
     monkeypatch.setattr(D, "FOLLOW_LISTS_SESSION_DAYS_ONLY", False)
-    assert len(_upkeep(monkeypatch, date(2026, 12, 1))) == 2
+    assert len(_upkeep(monkeypatch, date(2026, 12, 6))) == 2
     monkeypatch.setattr(D, "FOLLOW_LISTS_SESSION_DAYS_ONLY", True)
     monkeypatch.setattr(D, "FOLLOW_FLAGS_WRITE", True)
-    jobs = _upkeep(monkeypatch, date(2026, 12, 1))
+    jobs = _upkeep(monkeypatch, date(2026, 12, 6))
     assert jobs[0][1][-2:] == ["--fetch", "--apply"]
 
 
@@ -209,14 +209,14 @@ def test_settle_touches_only_the_newest_run_of_the_day(tmp_path):
 def test_dispatcher_passes_fill_budget_and_keeps_count_last(monkeypatch):
     monkeypatch.setattr(D, "_audit_fill_budget", lambda: True)
     for name, val in (("vetted_pool_depth", lambda: 5), ("unvetted_pending", lambda: 500),
-                      ("provider_requests_left", lambda: None), ("_provider_si_upkeep", lambda *a: False),
+                      ("provider_requests_left", lambda: None), ("_provider_si_upkeep", lambda *a, **k: False),
                       ("_local_hygiene", lambda *a: None), ("_run_alarms", lambda t: None)):
         monkeypatch.setattr(D, name, val)
     monkeypatch.setattr(D, "provider_plan", lambda *a: {"audit": 77, "builder": []})
     monkeypatch.setattr(D, "_log", lambda *a, **k: None)
     jobs = []
     monkeypatch.setattr(D, "_run_job", lambda cmd, label, dr: jobs.append(cmd) or "ok")
-    D._provider_day(date(2026, 12, 1), dry_run=True)
+    D._provider_day(date(2026, 12, 6), dry_run=True)   # a Sunday: no precheck job first
     assert jobs[0][-3:] == ["--fill-budget", "--count", "77"]
 
 

@@ -207,8 +207,18 @@ def _sc_refresh_token() -> str:
         )
         if r.status_code == 200:
             new_data = r.json()
+            # 2026-12-18: the engagement engine refreshes only when it finds
+            # obtained_at in this file. Saving without it left the engine on
+            # an expired token (401 on every SoundCloud call).
+            new_data["obtained_at"] = time.time()
+            if not new_data.get("refresh_token"):
+                new_data["refresh_token"] = refresh
             with open(SC_TOKEN_FILE, "w") as f:
                 json.dump(new_data, f, indent=2)
+            try:
+                os.chmod(SC_TOKEN_FILE, 0o600)
+            except OSError:
+                pass
             return new_data.get("access_token", "")
     except Exception:
         pass

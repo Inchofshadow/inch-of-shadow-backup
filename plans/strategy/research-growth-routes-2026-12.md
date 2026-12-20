@@ -54,7 +54,7 @@ New in this pass: Berlin public radio newcomer routes (Fritz Unsigned, radioeins
 | 10 | Paid curator platforms (Groover, SubmitHub) | Pay for a guaranteed listen, not a placement | Direct if a curator adds the song | About 20 to 60 per test (2 per Groover contact, OFFICIAL) | 1 to 3 weeks | OFFICIAL prices; CLAIMED add rate 4 to 7 percent | Spotify: "be highly skeptical" of paid consideration; SubmitHub data sharing | Medium: small capped test, genre tag pages checked first |
 | 11 | Playlist Push and similar campaigns | Bigger paid curator campaigns | Direct | From about 280 dollars (CLAIMED) | 2 to 4 weeks | CLAIMED | Expensive at our size; same Spotify warning | Low before data exists |
 | 12 | Bought streams, guaranteed placements, bot playlists | Services that promise streams or a spot | None that lasts: streams removed, no royalties | Spotify charges distributors a fee per flagged track (TuneCore passes on 10 euro per track per month, REPORTED); tracks can be removed, accounts closed | n/a | OFFICIAL (Spotify artificial streaming page); REPORTED (distributors) | High: banned | Never |
-| 13 | Berlin public radio newcomer shows | Fritz (rbb) "Unsigned": max 3 songs, demo to finished mix, no label deal allowed, Sunday 17:00 to 20:00, picked acts get a live slot and interview; radioeins Sessions: three songs recorded in a day at a Berlin studio, aired and pressed on vinyl | Indirect: Shazam, search, follows from local listeners (HYPOTHESIS) | 0 | Weeks to months | CLAIMED for Fritz (recordJet blog; check fritz.de); OFFICIAL for radioeins Sessions page (how to apply not found) | Fritz rule "no label deal" means apply before signing | High: Berlin act, sung songs, free |
+| 13 | Berlin public radio newcomer shows | Fritz (rbb) "Unsigned" (corrected 2026-12-14 from Fritz's own pages, see the note under this table): Sunday 20:00 to 22:00, music "from here and the area" that is "not to be found in the shop", by a band that has "no contract yet"; upload at unsigned.fritz.de with some info, or by mail or post; the show picks the most convincing songs each week; live videos of picked acts exist. The blog's "max 3 songs" and "17:00 to 20:00" are not on Fritz's pages; radioeins Sessions: three songs recorded in a day at a Berlin studio, aired and pressed on vinyl | Indirect: Shazam, search, follows from local listeners (HYPOTHESIS) | 0 | Weeks to months | OFFICIAL for Fritz (fritz.de show page, podcast page and FAQ, opened 2026-12-14); CLAIMED for the song limit (recordJet blog); OFFICIAL for radioeins Sessions page (how to apply not found) | Fritz's wording is "no contract yet"; it does not say what earlier releases on small labels mean. Not known | High: Berlin act, sung songs, free |
 | 14 | Berlin and German specialist radio | FluxFM Radar (newcomers, radar address or voice message), ByteFM Anstoß (status unchecked) | Indirect | 0 | Weeks | OFFICIAL (FluxFM); CLAIMED (ByteFM) | Low | High |
 | 15 | Community and web radio (Berlin and Europe) | Refuge Worldwide, THF Radio (Berlin), Kiosk Radio (Brussels, promo address), Noods (Bristol); hosts pick music | Indirect, small | 0 | Weeks | REPORTED (own files) | Most are DJ and electronic shows | Medium: pick wave and post-punk hosts |
 | 16 | International free radio | KEXP (Seattle, USA) takes digital submissions by email with links, focus track, bio; BBC Introducing is UK only | Indirect | 0 | Weeks to months | CLAIMED (listing sites, via search); REPORTED (BBC rule, own file) | Long shot | Medium for KEXP |
@@ -75,6 +75,16 @@ New in this pass: Berlin public radio newcomer routes (Fritz Unsigned, radioeins
 | 31 | The 80s cover single | A cover of an 80s song in our sound | Indirect and direct: search and nostalgia playlists | Licence cost (route on Symphonic Starter not checked) | Release week to years | REPORTED (own files: the most repeated breakout path in the scene, six-month plan call 4) | Licence route open | High; decision already open with Amir |
 | 32 | Owned list: email and Bandcamp | Fans we can reach without a feed | Indirect: day-one saves from real fans | 0 to small | Each release | REPORTED (own files) | None | High |
 
+**Route 13, Fritz "Unsigned": what Fritz's own pages say (checked 2026-12-14; written by Fable 5.2, not yet read by a second model).**
+- Show page (fritz.de/programm/sendungen/unsigned.html), in our translation: "Unsigned plays music from here and from the area that is not to be found in the shop and is still more than worth hearing. No matter what kind of music, no matter how it is made: if it sounds good and the band that makes it also has no contract yet, it is a case for Unsigned." Host: Christoph Schrag. "Always on Sundays. Always from 20 to 22." OFFICIAL
+- How to send: "Go to unsigned.fritz.de, upload your tracks there and best add some info about yourselves. Unsigned takes the most convincing songs from there every week." Or by mail or by post, keyword "Unsigned". OFFICIAL
+- Fritz's FAQ says of the show: the music is so new that some bands have no name yet, "and they do not have a record deal (yet) either". The show is also a podcast, is in ARD Sounds, and each edition stays online as a music stream for a month. Live videos "live bei FritzUnsigned" from 2026 are on the show page. OFFICIAL
+- The upload page (unsigned.fritz.de, which leads to fritz.de/musik/unsigned-fritz-de/upload.html) showed only this notice on 14 Dec 2026: "11.12.2026: there is currently a technical fault. An upload is not possible at the moment." So the form, any song limit, file formats and terms could not be read. OFFICIAL (the notice)
+- Opus gate 2026-12-16: fritz.de refused the second model's fetch tool, so this correction rests on the first read only.
+- What was wrong in our row before: the air time (the blog said Sunday 17:00 to 20:00; Fritz says 20 to 22) and the firmness of "max 3 songs" and "no label deal allowed", which came from a blog (blog.recordjet.com, CLAIMED). Fritz's pages give no number of songs.
+- The open question, "does 'no label deal' shut out an act with earlier releases on small labels?": Fritz's pages do not answer it. Two phrases matter. "No contract yet" speaks about now, not about the past. "Not to be found in the shop" would, read word for word, also shut out songs already on sale, whoever released them. Neither phrase is defined, and no terms page was found. HYPOTHESIS: an act with no running label contract that sends new, self-released or unreleased songs fits the wording; earlier releases under contract on small labels are a grey zone that only Fritz can settle. Fritz was not asked (no contact in this pass).
+- A regional focus is in Fritz's own words ("from here and from the area"), which fits a Berlin act. OFFICIAL
+
 ## The label route: manager first or label first?
 
 Building on `research-labels-signing-2026-12.md`.
@@ -89,7 +99,7 @@ Building on `research-labels-signing-2026-12.md`.
 - **Lawyer.** Not needed to send music; needed before signing anything (record, licence, management, publishing). Lawyers mostly no longer "shop" demos. CLAIMED
 - **A third path.** Artist-services deals (AWAL by application; The Orchard, Virgin, ADA mostly through labels) keep the masters with the artist and can lead to a label deal (first file). REPORTED and CLAIMED
 
-Order the sources support (HYPOTHESIS): numbers from 2 or 3 self-released singles first; then a manager (found through the scene, shows and referrals, with the numbers in hand); then labels through the manager or through warm scene contacts; a lawyer before any signature. Apply to Fritz Unsigned before any label deal, because it accepts only unsigned acts.
+Order the sources support (HYPOTHESIS): numbers from 2 or 3 self-released singles first; then a manager (found through the scene, shows and referrals, with the numbers in hand); then labels through the manager or through warm scene contacts; a lawyer before any signature. Apply to Fritz Unsigned before any label deal, because the show is for bands with "no contract yet" (Fritz's wording; whether earlier releases on small labels count against an act is not stated, see the note under the route table).
 
 ## Roadmap to 10,000 monthly listeners
 
@@ -113,7 +123,7 @@ All costs and effects carry their tag. Step names follow the release model in th
 | Step | Free | About 500 EUR per single | About 2,000 EUR per single | Number it should move | Tag |
 |---|---|---|---|---|---|
 | Bandcamp draft and Bandcamp Daily pitch, 8 weeks out | yes | yes | yes | Press, Bandcamp followers | OFFICIAL |
-| Submit to Fritz Unsigned, FluxFM Radar, ByteFM (unreleased or new songs) | yes | yes | yes | Radio plays, local follows | CLAIMED (Fritz route) and OFFICIAL (FluxFM) |
+| Submit to Fritz Unsigned, FluxFM Radar, ByteFM (unreleased or new songs) | yes | yes | yes | Radio plays, local follows | OFFICIAL (Fritz route, checked 2026-12-14; FluxFM) |
 | Spotify pitch and Amazon pitch on delivery day; video pitch if a video exists | yes | yes | yes | Editorial adds, Release Radar reach | OFFICIAL |
 | Warm curators and free-route curators | yes | yes | yes | Playlist adds | REPORTED (own data) |
 | Paid curator test, genre-checked, about 20 to 60 euro | no | yes | yes | Adds from paid platforms (expect 4 to 7 percent of contacts) | OFFICIAL price, CLAIMED rate |
@@ -222,7 +232,7 @@ What it changes for us (HYPOTHESIS):
 
 ## Not known
 
-- Current official rules for Fritz Unsigned (the source is a blog), how to apply for the radioeins Sessions, whether ByteFM Anstoß still runs.
+- Fritz Unsigned: checked on Fritz's own pages 2026-12-14 (note under the route table). Still not known: a song limit or file rules (the upload page was down), and whether an act with earlier releases on small labels counts as "no contract yet". Also not known: how to apply for the radioeins Sessions, whether ByteFM Anstoß still runs.
 - New-music submission routes at FM4 (Austria), 3FM (Netherlands), Radio Nova and FIP (France), Studio Brussel (Belgium): searches returned nothing usable.
 - Any independent price survey for pluggers or PR; any German PR price list.
 - A causal study of radio's effect on streams for small acts.
@@ -243,6 +253,7 @@ Official:
 - artists.spotify.com/en/blog/how-fans-also-like-works (via search)
 - artists.spotify.com/artificial-streaming (in own files)
 - radioeins.de/musik/die-radioeins-sessions/die-radioeins-sessions.html (via search)
+- fritz.de/programm/sendungen/unsigned.html ; fritz.de/programm/podcasts/unsigned.html ; fritz.de/alles-fritzen/eure-fragen/index.html ; fritz.de/musik/unsigned-fritz-de/upload.html (opened as text 2026-12-14)
 - musicboard-berlin.de/en/funding/ and /call-for-concepts-support-tour-funding-2026/ (via search)
 - Spotify, Amazon, Bandcamp, Side-Line, Post-Punk.com, FluxFM pages as listed in `research-pitch-2026-11-05.md`
 

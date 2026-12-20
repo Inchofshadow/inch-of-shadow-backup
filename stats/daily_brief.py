@@ -127,7 +127,7 @@ def ig_status(d: date) -> dict:
     text = _read(REPORTS / f"loop-close-ig-{d.isoformat()}.md")
     if text is None:
         if d.weekday() in IG_SESSION_DAYS:
-            return {"mark": "❌", "problems": ["IG session day, nothing logged · check the 15:00 session"]}
+            return {"mark": "❌", "problems": ["IG session day, nothing logged · check the 12:00 session"]}
         return {"mark": "⏸", "problems": []}
     s = _score(text)
     problems = []

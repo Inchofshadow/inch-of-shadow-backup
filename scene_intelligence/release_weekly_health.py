@@ -14,7 +14,8 @@ What it does, per release in releases/*.json:
   4. Flags drift: release date passed but stage still plan/prep,
      or outcomes empty at T+3 or later (capture overdue).
   5. Ingests promotion campaign status counts from promotion_log.json
-     into the release JSON under outcomes.stats.promo (merge-only;
+     (or, for a release with no campaign there, from the send log in
+     scene_intelligence/people/, System 116) into the release JSON under outcomes.stats.promo (merge-only;
      never touches outcomes.human).
   6. Generates docs/reports/release-health-<YYYYMMDD>.md.
 
@@ -48,6 +49,7 @@ REPORTS_DIR = BASE / "docs" / "reports"
 PROMOTION_LOG = BASE / "scene_intelligence" / "promotion_log.json"
 DJ_TARGETS = BASE / "scene_intelligence" / "dj_promo_targets.json"
 CURATOR_TARGETS = BASE / "scene_intelligence" / "playlist_curator_targets.json"
+PEOPLE_DIR = BASE / "scene_intelligence" / "people"  # people file + send log (System 116), read only
 
 CAPTURE_GRACE_DAYS = 3  # outcomes expected from T+3 onward
 
@@ -78,7 +80,24 @@ def _parse(d: str):
         return None
 
 
-def analyse_release(path: Path, today: date, promo_log: dict) -> dict:
+def send_log_counts(events: list, slug: str) -> dict:
+    """Promo counts for one release from the send log, per person (like the old
+    per-target counts): how many people were written to, and each person's latest
+    reply by date (no reply, or only 'none', counts as sent only)."""
+    send_ids = {e["id"]: e.get("person") for e in events
+                if e.get("type") == "send" and e.get("release") == slug}
+    if not send_ids:
+        return {}
+    counts = Counter({"sent": len(set(send_ids.values()))})
+    latest = {}
+    for e in sorted((e for e in events if e.get("type") == "reply" and e.get("send") in send_ids
+                     and e.get("outcome") != "none"), key=lambda e: (e.get("date", ""), e.get("id", ""))):
+        latest[send_ids[e["send"]]] = e["outcome"]
+    counts.update(latest.values())
+    return dict(counts)
+
+
+def analyse_release(path: Path, today: date, promo_log: dict, people_events: list = None) -> dict:
     rel = _load_json(path, {})
     slug = rel.get("slug", path.stem)
     rd = _parse(rel.get("release_date", ""))
@@ -109,6 +128,8 @@ def analyse_release(path: Path, today: date, promo_log: dict) -> dict:
     outcomes = rel.get("outcomes", {})
     campaign = (promo_log.get("campaigns") or {}).get(slug) or {}
     promo_counts = Counter(t.get("status", "unknown") for t in campaign.get("targets", []))
+    if not promo_counts:  # no campaign in the old log: the send log is the source (System 116)
+        promo_counts = Counter(send_log_counts(people_events or [], slug))
     capture_overdue = False
     if rd and (today - rd).days >= CAPTURE_GRACE_DAYS:
         if not outcomes.get("human"):
@@ -181,7 +202,7 @@ def generate_report(results: list, today: date, ingested: list) -> str:
                 lines.append(f"  - {due} {label}")
         if r["promo_counts"]:
             counts = ", ".join(f"{k}: {v}" for k, v in sorted(r["promo_counts"].items()))
-            lines.append(f"- Promo campaign (from promotion_log, read-only): {counts}")
+            lines.append(f"- Promo campaign (promotion_log or the send log, read-only): {counts}")
         if not (r["flags"] or r["overdue"] or r["upcoming"]):
             lines.append("- On track. Nothing due this week.")
         lines.append("")
@@ -220,10 +241,13 @@ def main() -> None:
 
     today = date.today()
     promo_log = _load_json(PROMOTION_LOG, {})
+    sys.path.insert(0, str(BASE / "tools"))
+    import people as people_tool  # tools/people.py, read only here
+    people_events = people_tool.load(PEOPLE_DIR)[1]
 
     results = []
     for path in iter_release_paths():
-        results.append(analyse_release(path, today, promo_log))
+        results.append(analyse_release(path, today, promo_log, people_events))
 
     ingested = []
     for r in results:

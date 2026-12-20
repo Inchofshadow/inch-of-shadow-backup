@@ -1,0 +1,2260 @@
+{
+ "dark-dream-pop": [
+  {
+   "act": "Ruby Haunt",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "The Radio Dept.",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "Men I Trust",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "dreampop",
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Beach Fossils",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "DIIV",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Cigarettes After Sex",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Day Wave",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Foxes In Fiction",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Japanese Breakfast",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Launder",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Lower Dens",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Real Estate",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Tanukichan",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Washed Out",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "dreampop-shoegaze",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Cryogeyser",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Cults",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Drug Store Romeos",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Far Caspian",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Jaguar Sun",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "she's green",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Still Corners",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "The Marías",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Tokyo Tea Room",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "trentemøller",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Vansire",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "dreampop",
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "CASTLEBEAT",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Alvvays",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Cathedral Bells",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "COOL HEAT",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Found Space",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Hibou",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "No Vacation",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Sonia Gadhia",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Turnover",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Wild Nothing",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Dream, Ivory",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Fazerdaze",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Grouper",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Fog Lake",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Asobi Seksu",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Best Coast",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Black Belt Eagle Scout",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Blonde Redhead",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Bodywash",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "BRONCHO",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Brothertiger",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Cemeteries",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "CQ Wrestling",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Craft Spells",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Crumb",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "deary",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Deerhunter",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Divine Sweater",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Dreams We've Had",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Ea Othilde",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Echo Lake",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Fanclub",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Film School",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "FLOOR CRY",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Frankie Rose",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Gardens & Villa",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Holy Motors",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Hoops",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "HOUNDSds",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Husbands",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Hush Valley",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Inner Wave",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Kelly No Brakes",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Made In Japan",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Marble Arch",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Melted Toys",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Memoryhouse",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Mew",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "Mia Joy",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Momma",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "dreampop-shoegaze"
+   ]
+  },
+  {
+   "act": "my bloody valentine",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  },
+  {
+   "act": "Nanna",
+   "ref": false,
+   "score": 2.0,
+   "lists": [
+    "ethereal-indie-dreampop"
+   ]
+  }
+ ],
+ "new-darkwave": [
+  {
+   "act": "R. Missing",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "The Cure",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "Boy Harsher",
+   "ref": false,
+   "score": 9.0,
+   "lists": [
+    "80s-dark-wave",
+    "cold-signal",
+    "modern-new-wave",
+    "modern-synthpop",
+    "post-punk-dream",
+    "post-punk-wave",
+    "romantic-goth",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "She Past Away",
+   "ref": false,
+   "score": 6.0,
+   "lists": [
+    "anna-st-ortiz",
+    "cold-signal",
+    "post-punk-dream",
+    "post-punk-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Rendez Vous",
+   "ref": false,
+   "score": 6.0,
+   "lists": [
+    "80s-dark-wave",
+    "cold-signal",
+    "post-punk-dream",
+    "post-punk-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Casket Cassette",
+   "ref": false,
+   "score": 6.0,
+   "lists": [
+    "cold-signal",
+    "modern-new-wave",
+    "modern-synthpop",
+    "post-punk-dream",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Buzz Kull",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "hedrick",
+    "post-punk-dream",
+    "post-punk-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Vioflesh",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "cold-signal",
+    "modern-new-wave",
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Joy Division",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "80s-dark-wave",
+    "anna-st-ortiz",
+    "post-punk-dream",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "Ethel Cain",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "all-new-indie",
+    "irl-angel"
+   ]
+  },
+  {
+   "act": "yeule",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "all-new-indie",
+    "irl-angel"
+   ]
+  },
+  {
+   "act": "Horse Vision",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "all-new-indie",
+    "irl-angel"
+   ]
+  },
+  {
+   "act": "Midwife",
+   "ref": false,
+   "score": 5.0,
+   "lists": [
+    "all-new-indie",
+    "irl-angel"
+   ]
+  },
+  {
+   "act": "French Police",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-dream",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "ACTORS",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "modern-new-wave",
+    "post-punk-dream",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "Balduvian Bears",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "cold-signal",
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Kontravoid",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "80s-dark-wave",
+    "cold-signal",
+    "modern-new-wave",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "The Spoiled",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "modern-new-wave",
+    "post-punk-dream",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "DECEITS",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-dream",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "Echoberyl",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "modern-new-wave",
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Male Tears",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Mica",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "post-punk-dream",
+    "post-punk-wave",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Jay Wires",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "modern-new-wave",
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Siouxsie and the Banshees",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "80s-dark-wave",
+    "anna-st-ortiz",
+    "post-punk-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Mackeeper",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "After Louise",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Beatrix",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Chloe Saavedra",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Eilish Constance",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Jia",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "mer marcum",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "mou",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Oxis",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "torr",
+   "ref": false,
+   "score": 4.0,
+   "lists": [
+    "all-new-indie",
+    "compact-cassette"
+   ]
+  },
+  {
+   "act": "Molchat Doma",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "80s-dark-wave",
+    "cold-signal",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "Color Theory",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "2DCAT",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "BLACKBOOK",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Blood Rave",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "post-punk-dream",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "Depeche Mode",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "80s-dark-wave",
+    "anna-st-ortiz",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Dionnysuss",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-wave",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Frozen Plasma",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Carrellee",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Clan of Xymox",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "anna-st-ortiz",
+    "modern-new-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Declaration",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Emmon",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Fragrance",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Houses of Heaven",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "new-synthpop",
+    "post-punk-wave"
+   ]
+  },
+  {
+   "act": "In Atlas",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Mass Minor",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Midi Memory",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Missing Words",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Nürnberg",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-dream"
+   ]
+  },
+  {
+   "act": "Tania Cassette",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "compact-cassette",
+    "modern-new-wave",
+    "modern-synthpop"
+   ]
+  },
+  {
+   "act": "Tempers",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "post-punk-dream"
+   ]
+  },
+  {
+   "act": "Vandal Moon",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Bauhaus",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "80s-dark-wave",
+    "anna-st-ortiz",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Corbeau Hangs",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-wave",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Modele",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Pink Turns Blue",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "post-punk-dream",
+    "romantic-goth"
+   ]
+  },
+  {
+   "act": "Twin Ritual",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "new-synthpop",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "BetaBlueX",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Blind Delon",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "post-punk-dream",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Breathes With Gills",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Chelsea Wolfe",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "anna-st-ortiz",
+    "cold-signal",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Computer Kill",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "post-punk-dream",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Cosmicity",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Danz CM",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Dayseeker",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Dev Lemons",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "compact-cassette",
+    "irl-angel"
+   ]
+  },
+  {
+   "act": "Dr Chrispy",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Dumaresq",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Guerra Fría",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "post-punk-wave",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "ilsantino",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Keep Shelly In Athens",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-new-wave",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Megan McDuffee",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "cold-signal",
+    "new-synthpop"
+   ]
+  },
+  {
+   "act": "Minute Taker",
+   "ref": false,
+   "score": 3.0,
+   "lists": [
+    "modern-synthpop",
+    "new-synthpop"
+   ]
+  }
+ ],
+ "witch-house": [
+  {
+   "act": "Crystal Castles",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "Sidewalks and Skeletons",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "WEB",
+   "ref": true,
+   "score": 0,
+   "lists": []
+  },
+  {
+   "act": "Mareux",
+   "ref": false,
+   "score": 42.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "cyberpunk-vibes",
+    "darkwave",
+    "gothic-house-music",
+    "hedrick",
+    "post-punk-wave",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Pastel Ghost",
+   "ref": false,
+   "score": 42.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "cyberpunk-vibes",
+    "forestspirits-ethereal",
+    "gothic-house-music",
+    "hedrick",
+    "post-punk-wave",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me",
+    "white-monster-effect",
+    "witch-house"
+   ]
+  },
+  {
+   "act": "Mr.Kitty",
+   "ref": false,
+   "score": 30.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "cyberpunk-vibes",
+    "gothic-house-music",
+    "hedrick",
+    "thoustra-kiss-me",
+    "white-monster-effect",
+    "witch-house-sami"
+   ]
+  },
+  {
+   "act": "MGMT",
+   "ref": false,
+   "score": 27.0,
+   "lists": [
+    "80s-dark-wave",
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "cyberpunk-vibes",
+    "darkwave",
+    "indie-sleaze",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Grimes",
+   "ref": false,
+   "score": 26.0,
+   "lists": [
+    "80s-dark-wave",
+    "blade-runner-2049",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "gothic-house-music",
+    "indie-sleaze",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Crim3s",
+   "ref": false,
+   "score": 25.0,
+   "lists": [
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "forestspirits-ethereal",
+    "goth-warehouse-rave",
+    "gothic-house-music",
+    "songs-like-genesis",
+    "thoustra-kiss-me",
+    "witch-house",
+    "witch-house-sami",
+    "witchhouse-darktrap"
+   ]
+  },
+  {
+   "act": "Goo Munday",
+   "ref": false,
+   "score": 25.0,
+   "lists": [
+    "blade-runner-vibes-ir",
+    "cyberpunk-vibes",
+    "darkwave",
+    "forestspirits-ethereal",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "thoustra-kiss-me",
+    "untitled-burial",
+    "witch-house"
+   ]
+  },
+  {
+   "act": "Portwave",
+   "ref": false,
+   "score": 24.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "cc-type-beat",
+    "cyberpunk-vibes",
+    "darkwave",
+    "pov-cyberpunk-city",
+    "witch-house-sami"
+   ]
+  },
+  {
+   "act": "akiaura",
+   "ref": false,
+   "score": 23.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Home",
+   "ref": false,
+   "score": 22.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "LONOWN",
+   "ref": false,
+   "score": 21.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "STM",
+   "ref": false,
+   "score": 21.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "HEALTH",
+   "ref": false,
+   "score": 21.0,
+   "lists": [
+    "after-dark",
+    "cc-type-beat",
+    "cyberpunk-vibes",
+    "darkwave-now",
+    "gothic-house-music",
+    "thoustra-kiss-me",
+    "witch-house"
+   ]
+  },
+  {
+   "act": "Lykke Li",
+   "ref": false,
+   "score": 20.0,
+   "lists": [
+    "cc-type-beat",
+    "cyberpunk-vibes",
+    "indie-sleaze",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "FrankJavCee",
+   "ref": false,
+   "score": 20.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Kavinsky",
+   "ref": false,
+   "score": 19.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-vibes-ir",
+    "crystal-castles-vibes",
+    "cyberpunk-vibes",
+    "darkwave",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "CASHFORGOLD",
+   "ref": false,
+   "score": 18.0,
+   "lists": [
+    "after-dark",
+    "crystal-castles-vibes",
+    "goth-warehouse-rave",
+    "gothic-house-music",
+    "hedrick",
+    "pov-cyberpunk-city",
+    "witch-house"
+   ]
+  },
+  {
+   "act": "Autoerotique",
+   "ref": false,
+   "score": 17.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Synthwave Goose",
+   "ref": false,
+   "score": 17.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "VSN7",
+   "ref": false,
+   "score": 17.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "goth-warehouse-rave",
+    "pov-cyberpunk-city",
+    "witch-house-sami"
+   ]
+  },
+  {
+   "act": "Brothel",
+   "ref": false,
+   "score": 16.0,
+   "lists": [
+    "after-dark",
+    "gothic-house-music",
+    "hedrick",
+    "pov-cyberpunk-city",
+    "untitled-burial",
+    "witch-house",
+    "witch-house-sami",
+    "witchhouse-darktrap"
+   ]
+  },
+  {
+   "act": "Lorn",
+   "ref": false,
+   "score": 16.0,
+   "lists": [
+    "blade-runner-2049",
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "Imogen Heap",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "indie-sleaze",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Clams Casino",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "indie-sleaze",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Snow Strippers",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "forestspirits-ethereal",
+    "indie-sleaze",
+    "pov-cyberpunk-city",
+    "songs-like-genesis",
+    "thoustra-kiss-me",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "DVRST",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "blade-runner-2049",
+    "cc-type-beat",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "M83",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "cyberpunk-vibes",
+    "indie-sleaze"
+   ]
+  },
+  {
+   "act": "ThxSoMch",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "darkwave",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "Flume",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Machine Girl",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Seekae",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "The Weeknd",
+   "ref": false,
+   "score": 15.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "blindheart",
+   "ref": false,
+   "score": 14.0,
+   "lists": [
+    "blade-runner-2049",
+    "hedrick",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "juno",
+   "ref": false,
+   "score": 14.0,
+   "lists": [
+    "blade-runner-2049",
+    "hedrick",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Memo Boy",
+   "ref": false,
+   "score": 14.0,
+   "lists": [
+    "blade-runner-2049",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "plenka",
+   "ref": false,
+   "score": 14.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "pathetic240px",
+   "ref": false,
+   "score": 14.0,
+   "lists": [
+    "cc-type-beat",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Asenssia",
+   "ref": false,
+   "score": 13.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city",
+    "witch-house-sami"
+   ]
+  },
+  {
+   "act": "Olya Holiday",
+   "ref": false,
+   "score": 13.0,
+   "lists": [
+    "after-dark",
+    "gothic-house-music",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "my!lane",
+   "ref": false,
+   "score": 13.0,
+   "lists": [
+    "after-dark",
+    "cc-type-beat",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "Vestron Vulture",
+   "ref": false,
+   "score": 13.0,
+   "lists": [
+    "after-dark",
+    "cyberpunk-vibes",
+    "hedrick"
+   ]
+  },
+  {
+   "act": "bow church",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "goth-warehouse-rave",
+    "gothic-house-music",
+    "witch-house",
+    "witch-house-sami",
+    "witchhouse-darktrap"
+   ]
+  },
+  {
+   "act": "Com Truise",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Labyrinth Ear",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "after-dark",
+    "crystal-castles-vibes",
+    "hedrick",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "BARNACLE BOI",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "after-dark",
+    "gothic-house-music",
+    "hedrick",
+    "pov-cyberpunk-city",
+    "witch-house"
+   ]
+  },
+  {
+   "act": "niteboi",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "gothic-house-music",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "ALEX",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "gothic-house-music"
+   ]
+  },
+  {
+   "act": "Hallie Coggins",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "Isabel LaRosa",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "gothic-house-music"
+   ]
+  },
+  {
+   "act": "New Order",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "80s-dark-wave",
+    "cyberpunk-vibes",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Perturbator",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "REDCHINAWAVE",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "Rosa Walton",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "pov-cyberpunk-city"
+   ]
+  },
+  {
+   "act": "THE AKUMA",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "gothic-house-music"
+   ]
+  },
+  {
+   "act": "TOKYO ROSE",
+   "ref": false,
+   "score": 12.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "gothic-house-music"
+   ]
+  },
+  {
+   "act": "Perpetualll",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "blade-runner-vibes-ir",
+    "darkwave",
+    "pov-cyberpunk-city",
+    "thoustra-kiss-me",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "TV Girl",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "songs-like-genesis",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Blvck Ceiling",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "goth-warehouse-rave",
+    "gothic-house-music",
+    "untitled-burial",
+    "witch-house-sami",
+    "witchhouse-darktrap"
+   ]
+  },
+  {
+   "act": "mikeeysmind",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "The Motion",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "songs-like-genesis",
+    "thoustra-kiss-me"
+   ]
+  },
+  {
+   "act": "Elita",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "hedrick",
+    "pov-cyberpunk-city",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Ezekiel",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "cc-type-beat",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "líue",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "after-dark",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "gothic-house-music",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Skeler",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "after-dark",
+    "gothic-house-music",
+    "pov-cyberpunk-city",
+    "witch-house-sami",
+    "witchhouse-darktrap"
+   ]
+  },
+  {
+   "act": "Maximum Love",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "after-dark",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "Stiig",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "after-dark",
+    "cyberpunk-vibes"
+   ]
+  },
+  {
+   "act": "The Toxic Avenger",
+   "ref": false,
+   "score": 11.0,
+   "lists": [
+    "cyberpunk-vibes",
+    "hedrick"
+   ]
+  },
+  {
+   "act": "Phantogram",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "blade-runner-vibes-ir",
+    "cc-type-beat",
+    "indie-sleaze",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Øneheart",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "pov-cyberpunk-city",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Narvent",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "pov-cyberpunk-city",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Tame Impala",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "blade-runner-2049",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "VØJ",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "blade-runner-2049",
+    "blade-runner-vibes-ir",
+    "pov-cyberpunk-city",
+    "white-monster-effect"
+   ]
+  },
+  {
+   "act": "Eyedress",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "after-dark",
+    "blade-runner-2049",
+    "cc-type-beat",
+    "crystal-castles-vibes"
+   ]
+  },
+  {
+   "act": "Ladytron",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "songs-like-genesis"
+   ]
+  },
+  {
+   "act": "Lebanon Hanover",
+   "ref": false,
+   "score": 10.0,
+   "lists": [
+    "80s-dark-wave",
+    "cc-type-beat",
+    "crystal-castles-vibes",
+    "darkwave",
+    "darkwave-now",
+    "post-punk-wave"
+   ]
+  }
+ ]
+}

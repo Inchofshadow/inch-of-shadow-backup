@@ -91,6 +91,10 @@ From the August file. Useful as things to TRY with trial reels and then measure:
   costs nothing (section 1), but that is two data points.
 - Engineered seamless loops (HyperFrames can make the last frame equal the first).
 - Duck or cut the track before the key moment and come back on the beat.
+- **Open and close loops (saved 12-09 and 12-10, two creators, same rule):** the hook is
+  only line 1. Every line after it answers the last question and opens a new one, so there
+  is no moment to leave. Write the line list before the edit; for music-only reels the
+  same chain runs as on-screen text. Effect record: `hook-open-close-loops` on /effects.
 - Words describing the content on screen, for Instagram search.
 - **Trial reels:** one build, the first 2 seconds swapped, 2 or 3 versions shown to
   non-followers, the winner goes out. This is in the fixed set (`formats.md`, object 4)

@@ -1,0 +1,304 @@
+[
+ {
+  "name": "Stacked slash-genre titles: Dark Techno / EBM / Industrial Bass",
+  "insight": "The most consistent search string in the set. One YouTube channel (Aim To Head) titles every mix as a slash stack: 'Dark Techno / EBM / Industrial Bass Mix', 'Dark Clubbing Mix', 'Techno Goth Vibes', 'Raw / Acid / Hard Industrial Techno'. Repeated 'Thx for this:' comments echo the full titles verbatim, so these exact strings get repeated in comment text. Commenters praise heavy, clean bass ('bass weight', 'distorted low end') and a 'dark & dirty' feel.",
+  "examples": [
+   "Dark Techno / EBM / Industrial Bass Mix",
+   "Dark Clubbing Mix",
+   "Techno Goth Vibes",
+   "Industrial Bass Music",
+   "Dark Techno Set",
+   "dark & dirty"
+  ],
+  "evidence_ids": [
+   103,
+   107,
+   112,
+   113,
+   125,
+   126,
+   129,
+   337,
+   351,
+   353,
+   354,
+   359
+  ],
+  "use": "Copy the slash-stack format into YouTube and SoundCloud titles and descriptions; 'Dark Techno' and 'EBM' work as SoundCloud and Bandcamp tags. 'Industrial Bass' is a channel-coined label, so use it in descriptions only. Avoid 'Hard' and 'Raw' as lead tags because they pull the hard-techno crowd.",
+  "strength": 5
+ },
+ {
+  "name": "Dark Dance / Gothic Dance / dark electronic dance (Book Club Radio sets)",
+  "insight": "Book Club Radio YouTube sets use 'Dark Dance' as the umbrella term: 'Post Punk & Dark Dance Mix', 'Gothic Dance & EBM Mix', 'Italo Synth & Dark Dance Mix', 'Synth Pop & Darkwave Mix'. Commenters pick the phrasing up themselves ('dark electronic dance set', 'dark sound', 'Dark dance, deep vibes', 'gothic bangers', 'goth set'). These are the highest-engagement threads in the sample, which makes this the closest public match to 'dark dance wave'.",
+  "examples": [
+   "Dark Dance Mix",
+   "Gothic Dance & EBM",
+   "dark electronic dance set",
+   "dark sound",
+   "gothic bangers",
+   "goth set",
+   "Dark dance"
+  ],
+  "evidence_ids": [
+   12,
+   18,
+   25,
+   209,
+   214,
+   239,
+   243,
+   450,
+   466
+  ],
+  "use": "Use 'dark dance' in bio copy and descriptions to own the 'dark dance wave' phrase. Pair it with 'EBM' or 'darkwave' in titles. 'Gothic dance' suits descriptions; it is not a Beatport genre.",
+  "strength": 5
+ },
+ {
+  "name": "dark disco + EBM + italo; dark italo disco",
+  "insight": "'dark disco, ebm, italo disco mix' is a long-running YouTube series (Marian), and DARKDISCO.ORG runs a HÖR set that a commenter calls 'dark and melodic'. 'Dark Italo Disco Rework' is a repeated title format for reworks of 80s hits. Collision warnings: 'Dark Disco' is also a Jerry Heil Eurovision pop single whose thread is full of Ukrainian pop fans. Plain 'Italo Disco' and 'new beat' searches surface nostalgic pop and EDM remix megamixes.",
+  "examples": [
+   "dark disco, ebm, italo disco",
+   "DARKDISCO.ORG",
+   "dark and melodic",
+   "Dark Italo Disco Rework",
+   "Italo Synth"
+  ],
+  "evidence_ids": [
+   0,
+   2,
+   96,
+   414,
+   418,
+   450,
+   466,
+   42,
+   47,
+   54,
+   427,
+   428,
+   382,
+   397
+  ],
+  "use": "Use 'dark disco' as a core SoundCloud and Bandcamp tag, but always pair it with 'EBM' or 'darkwave' in titles to escape the Jerry Heil pop collision. 'Italo' belongs in descriptions as an influence. Do not tag 'new beat' or plain 'italo disco', which pull pop remix audiences.",
+  "strength": 5
+ },
+ {
+  "name": "Post-Punk / Darkwave / Coldwave / Goth playlist labels (+ Synthwave)",
+  "insight": "Coldwave almost never appears alone. It is stacked with darkwave, post-punk and goth: 'Post-Punk / Darkwave / Coldwave Goth Mix', 'Goth, Synthwave, Coldwave', 'Darkwave Mix | Gothic, Coldwave'. Commenters speak in scene words ('goth scene', 'batcave feel', 'goth burnout', Russian post-punk). Spelling variants recur: 'DARK WAVE' vs 'darkwave', 'dark synth wave' / '#darksynthwave' / 'Dark Synth'.",
+  "examples": [
+   "Post-Punk / Darkwave / Coldwave",
+   "Goth, Synthwave, Coldwave",
+   "DARK WAVE",
+   "dark synth wave",
+   "#darksynthwave",
+   "batcave",
+   "goth scene",
+   "русский пост-панк"
+  ],
+  "evidence_ids": [
+   137,
+   144,
+   147,
+   148,
+   152,
+   157,
+   169,
+   203,
+   212,
+   237,
+   453
+  ],
+  "use": "Tag 'darkwave', 'coldwave', 'post-punk' and 'Synthwave' on Bandcamp and SoundCloud; for Synthwave, use that exact standard word, never 'Synth'. Write 'darkwave' as one word but mention 'dark wave' in descriptions to catch the variant. Post-punk fits the 2026 vocal songs best.",
+  "strength": 4
+ },
+ {
+  "name": "Melancholic / dark-but-cozy mood words",
+  "insight": "Across the darkwave and coldwave playlists, mood language is about sadness that still grooves. Recurring phrases include 'Melancholic' (a title tag), 'dark, sad and groovy', 'dark and cozy', joking about feeling depressed or a 'Pain Zone', and 'beautiful enough to die to' (German 'Zum Sterben schön'). People also mention wanting a track at their funeral, and goosebumps ('Gänsehaut') and 'atmosphere/Aura' come up repeatedly. Separately, people describe it as background for reading, studying or tabletop gaming.",
+  "examples": [
+   "Melancholic",
+   "Baritone Ritual",
+   "dark, sad and groovy",
+   "dark and cozy",
+   "goosebumps / Gänsehaut",
+   "Atmosphäre / Aura",
+   "Soundaether"
+  ],
+  "evidence_ids": [
+   144,
+   146,
+   150,
+   155,
+   167,
+   169,
+   171,
+   172,
+   175,
+   182,
+   185,
+   192,
+   162,
+   232
+  ],
+  "use": "Use in titles and descriptions ('melancholic dark dance', 'dark and melodic') and in bio copy. Mood words work as secondary SoundCloud tags ('melancholic'). This is the cinematic and melancholic edge, phrased the way listeners actually say it.",
+  "strength": 4
+ },
+ {
+  "name": "Vampire / Halloween / film-scene imagery as the 'cinematic' vocabulary",
+  "insight": "Listeners describe this sound through film and vampire scenes rather than the word 'cinematic'. References include 'vampire music', 'vampire party', Dracula's Castle, Blade's vampire rave ('Day walker dark'), Underworld, Buffy, and 'eerie'. There is cyberpunk framing too ('cyberpunk atmosphere', an Arasaka club, a VR fantasy), plus repeated requests for Halloween mixes. Goth self-labels recur: 'elder goth', 'baby bat', 'gothy'.",
+  "examples": [
+   "vampire music",
+   "vampire party",
+   "Blade vampire rave",
+   "Underworld movies",
+   "cyberpunk atmosphere",
+   "eerie",
+   "Halloween",
+   "elder goth",
+   "baby bat"
+  ],
+  "evidence_ids": [
+   13,
+   19,
+   30,
+   31,
+   40,
+   121,
+   122,
+   201,
+   204,
+   205,
+   230,
+   244,
+   249,
+   270,
+   351,
+   459
+  ],
+  "use": "Use in descriptions, video and visual concepts, and bio copy ('vampire-rave', 'cyberpunk' night imagery). Plan seasonal Halloween titles. These are not platform genre tags; 'cyberpunk' as a tag can pull gaming-darksynth listeners.",
+  "strength": 4
+ },
+ {
+  "name": "EBM / industrial heritage comparison artists and era words",
+  "insight": "Older listeners in particular anchor the sound with classic artists. Skinny Puppy and Lords of Acid are the most cited, with Nitzer Ebb, Depeche Mode, Ministry, Thrill Kill Cult and Front 242-era 'industrial dance floors' also named. They reference 80s/90s clubs ('Belgian clubs', 'Alchemy in DC', 'Industrial club'). 'Minimal wave, industrial and EBM classics & rarities' is a recurring mix format. 'New Wave' and 'New Romantics' appear only as nostalgic era words.",
+  "examples": [
+   "Skinny Puppy",
+   "Lords of Acid",
+   "Nitzer Ebb",
+   "Depeche Mode",
+   "Ministry",
+   "Minimal wave",
+   "industrial dance floors",
+   "Gothic, New Wave"
+  ],
+  "evidence_ids": [
+   34,
+   214,
+   229,
+   244,
+   248,
+   250,
+   252,
+   258,
+   261,
+   262,
+   269,
+   367,
+   368,
+   374,
+   171
+  ],
+  "use": "Put these artists in 'for fans of' description copy and press bio, not in platform tags. 'Minimal wave' works as a secondary Bandcamp tag. Keep 'new wave' strictly as an influence word in bio copy, never as a tag.",
+  "strength": 4
+ },
+ {
+  "name": "Contemporary dark-dance comparison artists ('sounds like')",
+  "insight": "For current acts, commenters and tracklists repeatedly name Boy Harsher, Kontravoid, Kompromat, I-F, Miss Kittin, Lebanon Hanover, She Past Away, Twin Tribes, Fever Ray and Crystal Castles. These are the names that appear right next to dark disco and darkwave mixes.",
+  "examples": [
+   "Boy Harsher",
+   "Kontravoid",
+   "Kompromat",
+   "I-F",
+   "Miss Kittin",
+   "Lebanon Hanover",
+   "She Past Away",
+   "Twin Tribes",
+   "Fever Ray",
+   "Crystal Castles"
+  ],
+  "evidence_ids": [
+   22,
+   80,
+   150,
+   156,
+   207,
+   214,
+   228,
+   229,
+   250,
+   456
+  ],
+  "use": "Use as 'for fans of' lines in Bandcamp and SoundCloud descriptions and pitch copy. Kompromat and Kontravoid are the closest fit for vocal EBM in 2026. Avoid stuffing names into tags.",
+  "strength": 4
+ },
+ {
+  "name": "Acid techno / Modern Acid Techno, with a hard-techno pull",
+  "insight": "Acid searches return 'ACID TECHNO Mix 2026', 'Modern Acid Techno', 'Acid Techno Mix / Dark Techno Music / Raw Hard Techno Set' and 'acid techno mix in Japanese sake brewery'. Praise words are 'hypnotic, emotional', 'acid will never die' and 'Acid Sets'. Many commenters use these mixes for the gym, workouts, work and driving, and some call them 'EDM mixes'. Nobody in the sample searches 'electro' as a genre.",
+  "examples": [
+   "acid techno",
+   "Modern Acid Techno",
+   "Acid Sets",
+   "acid will never die",
+   "hypnotic, emotional",
+   "Raw Hard Techno"
+  ],
+  "evidence_ids": [
+   278,
+   279,
+   291,
+   294,
+   296,
+   299,
+   302,
+   319,
+   328,
+   336,
+   341,
+   342,
+   348
+  ],
+  "use": "Use 'acid' as a descriptor tag on SoundCloud and Bandcamp ('acid', 'dark techno'). 'Raw/Hard Techno' and 'EDM' attract a fitness and peak-time crowd, which is a mismatch for melancholic dark dance. Never use 'trance'. 'Electro' showed no search pull here, so keep it secondary.",
+  "strength": 3
+ },
+ {
+  "name": "Track ID / tracklist / 'where can I buy it' requests",
+  "insight": "This is one of the most repeated behaviours across every source. People ask for the track at a timestamp, request a setlist or tracklist, and post timestamps themselves. They also ask for singles on Spotify, Beatport or Bandcamp and for MP3 downloads, and complain when they cannot find a track anywhere.",
+  "examples": [
+   "tracklist",
+   "setlist",
+   "track ID",
+   "what's name of song",
+   "on beatport or bandcamp",
+   "put on spotify",
+   "download"
+  ],
+  "evidence_ids": [
+   11,
+   16,
+   118,
+   140,
+   141,
+   143,
+   188,
+   191,
+   200,
+   207,
+   211,
+   225,
+   231,
+   280,
+   282
+  ],
+  "use": "Put full tracklists and timestamps in YouTube and SoundCloud descriptions with 'Inch of Shadow – Title' written out for searchability. Release mix-featured tracks as singles on Bandcamp and Beatport and link them from descriptions.",
+  "strength": 4
+ }
+]

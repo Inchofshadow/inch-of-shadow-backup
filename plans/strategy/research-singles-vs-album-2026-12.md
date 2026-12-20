@@ -106,10 +106,11 @@ Asked by Amir on 13 Dec: is the idea worth it. Spotify pages opened 2026-12-13.
 - On Spotify the EP is a fourth single with three songs attached. Its new song gets the pitch and the Release Radar slot. The three old songs get nothing new.
 - So the idea loses nothing against four singles: 4 songs, 4 pitches either way.
 - Pitches over 8 songs: his idea = 5 (3 singles, the EP's new song, the album's focus track). Three singles then the album = 4. Eight singles = 8, but the album then has no new song.
+- The fair comparison is four singles then the album: also 5 pitches. So the EP wins nothing in pitches over a fourth single; what it adds is the package below. (Opus gate 2026-12-16)
 - What the EP adds: one thing to buy on Bandcamp, one link to hand to a manager, booker or label, and listeners of the new song run on into the other three (distributor claim).
 - What it does not add: no review (Side-Line reviews albums, not EPs), and the Countdown Page should not be counted on (3,000 active listeners, and an EP of mostly released songs may read as a compilation).
 - Condition: the EP's new song is the one that gets pitched, so it must be a single-type song. The idea needs 4 single-type songs among the 8. With only 3, the better order is 3 singles, then the album.
-- One new song on the EP, not two: only one song per release can be pitched, a second new song would lose its own pitch.
+- One new song on the EP or two: a trade-off, not a rule. One keeps the second new song for its own pitch later. Two make the EP read more like a new release (the council asked for 2), and Release Radar can give a listener who already played the pitched song another track from the same release (OFFICIAL, section 1). (Opus gate 2026-12-16: the earlier line "one, not two" was too firm.)
 - Nothing has to be fixed early: the EP is only how the fourth song is packaged, decided when the third single is out.
 - Open with Symphonic (tickets T35, T37): that the three singles keep their recording codes inside the EP, and that a 4-track release is delivered as an EP.
 

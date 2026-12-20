@@ -33,6 +33,10 @@ about his taste. So:
 
 A pattern is written here only after Claude names it AND Amir confirms it with a 📌 answer.
 
+| Date | About | Pattern | His words |
+|---|---|---|---|
+| 2026-12-16 | Sound, not visuals: the playlist listening page (his note on Spotify's "night pop") | The 80s influence is welcome; it is in almost everything in these genres. He only holds back a little from a song that goes fully, heavily 80s. An 80s feel on a playlist is not a reason to cross it. | Note on the page: "the hheavily 80s direction its kinda something im tryng to avif ... but of course my songs also got some 80 influnces still". In chat, in Hebrew (my translation): "yes, but only a little; in the end these are huge genres, everything is influenced by the 80s". Read-back confirmed: "yes thats right". |
+
 ## Already known before this file
 
 These were decided earlier and live in their own files; listed so nothing is asked twice:

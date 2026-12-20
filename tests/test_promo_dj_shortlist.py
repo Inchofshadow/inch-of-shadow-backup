@@ -38,3 +38,19 @@ def test_shortlist_handles_string_numbers():
             "soundcloud_followers": "640", "relevance_score": "8", "category": "dj"}]
     out = ps.shortlist(djs, existing_names=[], release_genre="Techno", min_sc_followers=200)
     assert [c["name"] for c in out] == ["StrNums"]
+
+
+# --- "already in the pool" also means: already in the people file (System 116) ---
+
+def test_pool_names_come_from_the_dj_pool_and_the_people_file(tmp_path):
+    import json
+    si = tmp_path / "scene_intelligence"
+    (si / "people").mkdir(parents=True)
+    (si / "dj_promo_targets.json").write_text(json.dumps({"targets": [{"name": "Old Pool DJ"}]}))
+    (si / "people" / "persons.json").write_text(json.dumps({"version": 1, "persons": [
+        {"id": "p0001", "name": "New Wave DJ", "handles": {}}]}))
+    assert ps.pool_names(str(tmp_path)) == ["Old Pool DJ", "New Wave DJ"]
+
+
+def test_pool_names_without_any_file_is_empty(tmp_path):
+    assert ps.pool_names(str(tmp_path)) == []

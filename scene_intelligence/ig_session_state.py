@@ -39,7 +39,7 @@ def _age_days(stamp) -> str:
     return f"{(date.today() - d).days}d ago ({d.isoformat()})"
 
 
-ACTION_DAYS = {0, 2, 4, 5}  # Mon Wed Fri Sat
+ACTION_DAYS = {0, 1, 2, 3, 4, 5}  # Mon to Sat (2026-12-16: +Tue +Thu; was {0, 2, 4, 5})
 # Night-clicking cutoff, Berlin (hour, minute). 2026-12-07 Amir: "i want the
 # engine will stop at 23:30" (was 22:00).
 NIGHT_CUTOFF = (23, 30)
@@ -62,7 +62,7 @@ def gates(now: datetime | None = None) -> int:
 
     print(f"== NOW == {now:%A %Y-%m-%d %H:%M} Berlin")
     if now.weekday() not in ACTION_DAYS:
-        blocks.append(f"{now:%A} is not an action day (Mon/Wed/Fri/Sat)")
+        blocks.append(f"{now:%A} is not an action day (Mon to Sat)")
     if (now.hour, now.minute) >= NIGHT_CUTOFF:
         blocks.append(f"past the {NIGHT_CUTOFF[0]:02d}:{NIGHT_CUTOFF[1]:02d} night-clicking cutoff")
 

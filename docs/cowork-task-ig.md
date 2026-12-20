@@ -4,7 +4,7 @@
 read before a session.** (The 1.0 stack demanded ~3,200 lines across three
 docs before the first click.) `docs/ig-engagement-sop.md` stays the deep
 reference for WHY; this file is the WHAT. The scheduled task ("ig-engagement",
-daily 15:00 Berlin) reads this file at run time and executes the BODY —
+daily 12:00 Berlin since 2026-12-16, was 15:00) reads this file at run time and executes the BODY —
 edits here take effect on the next fire. Archived 1.0 playbook: git tag
 `ig-automation-1.0`.
 
@@ -17,11 +17,11 @@ never runs sessions (decommissioned 2026-08-27).
 
 ## BODY
 
-This task fires DAILY at 15:00 Berlin. First: check the day of week.
+This task fires DAILY at 12:00 Berlin (since 2026-12-16; was 15:00). First: check the day of week.
 
-DAY ROUTING — action days Mon/Wed/Fri/Sat; on Tue/Thu/Sun send Amir one
-line and stop: "Today is <day>. No IG engagement today — I run
-Mon/Wed/Fri/Sat at 15:00 Berlin."
+DAY ROUTING — action days Mon to Sat (since 2026-12-16; was Mon/Wed/Fri/Sat);
+on Sunday send Amir one line and stop: "Today is <day>. No IG engagement
+today — I run Mon to Sat at 12:00 Berlin."
 
 == ALLOWED TERMINAL COMMANDS (exactly these patterns, nothing else) ==
 
@@ -218,7 +218,7 @@ He reads, he clicks, you resume only on his explicit confirm.
     popup) in the last 72h → refuse (§4.2). API-surface throttles
     (429 / soft throttle on profile reads) do NOT block sessions —
     the engine's gate knows the difference (2026-09-06).
-[ ] Slot: 15:00 Berlin; late start acceptable to 23:30 (Amir 2026-12-07, was 22:00). After 23:30 → skip
+[ ] Slot: 12:00 Berlin (since 2026-12-16, was 15:00); late start acceptable to 23:30 (Amir 2026-12-07, was 22:00). After 23:30 → skip
     the day (night clicking is a bot pattern).
 [ ] Active pre-release campaign in promotion_log.json? (Engine handles
     promo priority; just note it.)
@@ -263,6 +263,12 @@ Live-check each candidate at follow time: public · 200-2,500 followers ·
 >=12 posts · bio present · ratio < 8:1 · last post <= 60 days (Amir, 2026-09-11:
 "two months is fine for a post"; config REACH.max_post_recency_days) · not verified · no Hebrew/Israeli signals.
 Fail → skip `filter_failed_at_runtime`, take the next pending.
+OFF-GENRE (Amir, 2026-12-18, after a lo-fi / J-pop label and a hand-drawn
+art account were followed): the bio or the latest posts clearly show another
+genre (lo-fi, J-pop, K-pop, hip hop, reggaeton, hardstyle, schranz, tech /
+progressive / afro house, melodic techno) or a non-musician (visual artist,
+illustrator, shop) → skip `filter_failed_at_runtime_off_genre`, take the
+next pending. Unsure = follow; this is for the clear cases only.
 
 FOLLOW BUTTON NOT RENDERED (IG desktop bug, real and current): no action
 button on the profile → reload the profile (typed URL, full reload), wait
@@ -392,6 +398,14 @@ on every line and froze the session for hours).
       --handle bovaflux --track reach --pre-warm --post-url <url>
   .venv/bin/python scene_intelligence/ig_log_action.py --action-type ig_follow \
       --handle bovaflux --track reach --source "<seed handles>"
+  .venv/bin/python scene_intelligence/ig_log_action.py --action-type ig_like \
+      --handle oldmammal --track scene --post-url <url> --tier T3 --category dj
+  .venv/bin/python scene_intelligence/ig_log_action.py --action-type ig_like \
+      --handle marsmandj --track prominent --post-url <url> --category dj
+      (prominent_like in the plan = track prominent. Added 2026-12-17, Amir:
+      on 12-17 the session did not know this, ran its own search of old
+      logs, sat on that permission prompt and stopped after 6 actions.
+      Never search files mid-session: the examples here are the whole set.)
   .venv/bin/python scene_intelligence/ig_log_action.py --action-type ig_skip \
       --handle nervecollect --track scene --reason <why> --tier T2 --category label
   .venv/bin/python scene_intelligence/ig_log_action.py --action-type session_halt \
@@ -450,7 +464,7 @@ Report to Amir, short (his rule): loop-closer score + any NEEDS-AMIR line
 verbatim · follows N/<plan> with sources · likes M/<plan> by tier + DJ/label
 split · unfollows U/<plan> + visual-guard aborts · notable skips by class ·
 private/Requested to retract · anomalies · duration · files written ·
-"Next session: next of Mon/Wed/Fri/Sat at 15:00 Berlin."
+"Next session: next of Mon to Sat at 12:00 Berlin."
 
 == THIS SESSION NEVER DOES ==
 

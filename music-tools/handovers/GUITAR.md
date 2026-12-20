@@ -380,3 +380,34 @@ Open:
 - Amir asked for the 2026 "Midwest goth emo" sound. Search found the Midwest emo revival but no goth crossover scene; darkest link = American Football LP4 (2026). Amir: "Use American Football".
 - Rigs (Premier Guitar Rig Rundown 2023, no LP4 gear list exists) + TONE3000 ids in `tone-library/midwest-goth-emo-2026-12-11.md`. Five preset ideas: Kinsella clean / push, Holmes clean / snarl, LP1 Holmes (Valvestate, trust B).
 - Nothing downloaded, no preset built.
+
+## Amir's references rig search (2026-12-14)
+- Searched Ruby Haunt, Acid Ghost, SDRE "Pillars" (from positioning.md Influences). Results: `tone-library/amir-references-2026-12-14.md`.
+- SDRE: already on file 12-05 (Hoerner Les Paul -> Marshall, no FX). Ruby Haunt + Acid Ghost: no gear documented anywhere. Nothing built.
+- Also this stretch: theory page got Midwest emo (D A E A C# E) + Drop D tunings (not committed); soft piano MIDIs in `music-tools/compose/`.
+
+## Duplicate preset cleanup (2026-12-15)
+- Read the captures inside all 50 presets; 5 groups had the exact same chain. Amir picked the keepers: Mogwai ATLC Clean ('65 Twin) · The Cure Seventeen Seconds Clean (JC-120) · Bass The Stone Roses (SVT-CL) · Bass Radiohead Colin 2019 (SansAmp + SVT-CL) · Bass Deftones SNW (PSA-1).
+- On his "Yes, move them": backup of all 50 in `tone-library/preset-backup-2026-12-15/`, then 9 moved to the Trash (not deleted): APC Eat the Elephant Clean, Gilmour On an Island Clean, Placebo WYIN Clean, Wild Nothing LoP Clean, Cure Songs of a Lost World Clean, Bass Interpol, Bass Placebo, Bass Pixies (plain; the RAT Drive stays), Bass Deftones era. 41 presets now.
+- Not checked: Placebo Crunch (Orange), Deftones SNW Clean (Chino), Cure Bass VI (my scan read only their cab).
+- Open: bass presets sort first ("Bass - ..."); the name is stored inside the file, so the fix is Save As in the plugin with the band first. Not done.
+- Build plan: Hoerner, Slowdive, Opeth clean, Beach Fossils are near-copies of existing chains (no decision yet).
+- TONE3000 v0.0.14 out 2026-12-15 (installed: 0.0.12). Not downloaded.
+
+## Bass presets renamed, band first (2026-12-16)
+- Done with the plugin's own rename (pencil in the preset list, inside Ableton), not by editing files. Same preset ids, file and internal name both changed, no leftovers. Still 41 presets.
+- New names: "<Band> - <Album/rig> - Bass" (drives: "... - Bass Drive (RAT)" / "(GT2)"). 9 presets: APC, Deftones SNW, Joy Division, Pixies RAT, Radiohead 2019 + Shin-ei, Stone Roses, Tool rig + GT2. Cure Bass VI already band-first.
+
+## All presets short names + bass batch last (2026-12-16)
+- Amir: no "..." in the list, bass as one batch at the end. Done via the plugin rename pencil in Ableton (25 renames), checked on disk: 41 presets, same files.
+- Rule for new presets: name max ~35 characters (list cuts longer names; a bigger plugin window does NOT help, the UI scales). Format "Band - Album/era - Clean/Drive/Fuzz".
+- Bass presets start with "~ Bass - Band - ...": "~" sorts after every letter in the plugin list. File names drop "~" and "/", the name inside the file keeps them.
+- Shortened: SNW = Saturday Night Wrist, WYIN = Without You I'm Nothing, Bends/OKC, Love Continues, Lost World, 1989 (Stone Roses), Faith era (Cure Bass VI stays with The Cure).
+
+## TONE3000 v0.0.14 upgrades (2026-12-16)
+- Plugin in Ableton = 0.0.14 (VST3/AU); the standalone app is still 0.0.12 (not used).
+- Puscifer Money Shot Clean + Drive: rebuilt as a blend ("Vibro-King blended with a Marshall", Mitchell, AltWire 2016). Drive = TS9 > FZ-2 > split > Vibro-King | JCM800 > merge (one TS9 and one FZ-2 now, were two of each). Clean = Vibro-King | JCM800 > merge. Merge sums to mono, fits the mono Gtr/Insert track.
+- How in the UI: click the wire between two blocks > Branch (blocks before are shared) or Merge (blocks after are shared). Click the dot again to remove.
+- Normalise: already ON for every block by default (Settings > Per-Block Normalization only shows a per-block off switch). The update dropped the +-24 dB limit, so presets level-match with no change needed.
+- Pedal gaps re-searched (search_gaps_recheck.py): none of the 18 missing pedals was uploaded since 12-05. All found ✅ pedals are already in presets.
+- Careful in Ableton: Escape closes the plugin window; typing when the plugin search is not focused goes to Live (space = play).

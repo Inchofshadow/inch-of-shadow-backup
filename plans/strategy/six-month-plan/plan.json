@@ -4,10 +4,10 @@
     "h1": "Into the songs era",
     "lead": "Three phases. Under each step: the big decisions you take there.",
     "status": [
-      "Draft 6 · 13 Dec 2026",
+      "Draft 7 · 17 Dec 2026",
       "Nothing is on the board yet"
     ],
-    "here": "Prepare. Half the Night comes out on Fri 11 Dec 2026."
+    "here": "Prepare. Half the Night came out on Fri 11 Dec 2026."
   },
   "phases_intro": "A phase ends when something happens, not when a month ends. Only the checkpoints carry dates, and a release date enters the plan only when a finished master exists. The plan never asks about the songs.",
   "phases": [
@@ -965,7 +965,7 @@
       "who": "🙋 Amir, with 🎃 Claude",
       "when": "when you say the time has come",
       "title": "Introduce the songs: one card per song",
-      "done": "For each song you choose to bring: a working title, the blend (its parts with a rough share, one reference artist or song per part), the feeling in one line, the lyrics, and your own description. You tell it or write it, I keep the card. It feeds the targets and the content ideas for that song. The lyrics and your description stay private working text. Nothing is asked before you open it.",
+      "done": "For each song you choose to bring: a working title, whether it is a single song or an album song, the blend (its parts with a rough share, one reference artist or song per part), the feeling in one line, the lyrics, and your own description. You tell it or write it, I keep the card. It feeds the targets and the content ideas for that song. The lyrics and your description stay private working text. Nothing is asked before you open it.",
       "links": "plans/song-era-ideas.md"
     },
     {
@@ -1022,6 +1022,17 @@
       "title": "Symphonic set-up for the songs",
       "done": "A short list of what to keep and what to change in Symphonic for the songs, read in the account (Chrome queue applies, nothing changed there): the label name on song releases (our files say Indigo Children Records, an old Symphonic answer says Symphonic Starter), the artist profiles (one name, same Spotify and Apple profiles), the genre per release, the store list (Beatport is for the dance lane), the SoundCloud partner tick, and whether Starter delivers Shorts Previews, more TikTok clips, Content ID for your channel and video to Spotify. The open questions go out in one support ticket together with T35. You decide each change.",
       "links": "inch-of-shadow-release-guide-songs.md (three open Symphonic questions); T35; board 🎬 Socials 35 (tools we pay for)"
+    },
+    {
+      "id": "T38",
+      "phase": "p1",
+      "stream": "year",
+      "area": "🎵 Release",
+      "who": "🎃 Claude, 🙋 Amir approves the seed artists",
+      "when": "now, after your OK on the seed artists; a short refresh run about 8 weeks before the first single (date open)",
+      "title": "YouTube channel finder for the songs",
+      "done": "Planned, not built or run yet. A small read-only script finds YouTube channels that upload tracks by artists close to the songs and adds them to the tastemaker list as new, unchecked rows, so the list is checked before the 8-week private pitch window of the first single. One run, then you decide whether it runs monthly. No sends, nothing in your voice.",
+      "links": "board 🎵 Release 28 (already on the board, your pick of 16 Dec: option A, one run); 🎵 Release 27; plans/strategy/tastemaker-list-2026-12.md"
     }
   ],
   "touched": [
@@ -1262,7 +1273,7 @@
       "kicker": "Release year",
       "q": "At which speed do we plan the first year?",
       "files": "Our own spacing rule gives a single every 4 weeks, about 13 a year; Spotify allows more. The advised range of 6 to 13 is advice, not measured. Nobody measured fatigue at our size.",
-      "read": "Plan at Steady and keep Maximum as an unlock.",
+      "read": "Plan at Steady: 3 singles, then the EP with 1 new song. Keep Maximum as an unlock.",
       "council": "4 to 5 singles is the realistic first year. Maximum only while two finished masters wait in the drawer.",
       "options": [
         "Light",
@@ -1274,7 +1285,7 @@
       "id": "15",
       "kicker": "The switch",
       "q": "Before release day, when may sung clips of the first song go out?",
-      "files": "Your words of 8 Dec: weekly content from January heats before the release, and the release is the official switch. The release guide puts a teaser with the chorus 4 weeks before release, and the pre-save 2 weeks before. Both follow your answer here. Private pitches go out in the 8 weeks either way.",
+      "files": "Your words of 8 Dec: weekly content from January heats before the release, and the release is the official switch. The release guide puts a teaser with the chorus 4 weeks before release, and the pre-save 2 weeks before. Both follow your answer here. Private pitches go out in the 8 weeks either way. A clip test of the songs on trial reels or TikTok (talked about on 14 Dec) would also be the public start of the songs, so it follows your answer here too.",
       "council": "Sung clips in January spend the switch. Hold them for the 8 dated weeks.",
       "options": [
         "Only in the last 8 weeks",
@@ -1356,10 +1367,10 @@
       },
       {
         "name": "Steady",
-        "singles": "5",
+        "singles": "3, then the EP brings the 4th song",
         "gap": "6 to 8 weeks",
         "addons": "1 remix by another artist, 1 electronic release",
-        "big": "an EP at the end, with at least 1 unreleased song (the council said 2)"
+        "big": "an EP with the 3 singles plus 1 new song (your idea of 12 Dec); the album later, with the 4 songs still unreleased"
       },
       {
         "name": "Maximum",
@@ -1421,6 +1432,7 @@
     ],
     "notes": [
       "From a finished master to release day takes about 8 weeks. That is the clock under every speed.",
+      "Steady changed on 14 Dec 2026 to your idea. Before it was 5 singles and an EP at the end. Checked against Spotify's own pages: only the EP's new song gets the pitch and the Release Radar slot, so the EP loses nothing against a fourth single, and 4 songs stay unreleased for the album. It needs 4 songs that work as singles. With only 3, the order is 3 singles, then the album. File: plans/strategy/research-singles-vs-album-2026-12.md, section 6.",
       "Advice in the sources, no study behind it: a single every 4 to 8 weeks, so 6 to 13 a year (hypothesis). Spotify itself would allow about 52 pitched singles a year (hypothesis).",
       "Council: 4 to 5 singles is the realistic first year, and no alternate versions.",
       "Not known: whether a remix can be pitched, and how Symphonic keeps the recording code when a single moves into an EP (ticket T35).",
@@ -1587,7 +1599,7 @@
       "name": "Prepare",
       "when": "December 2026",
       "current": true,
-      "what": "Half the Night comes out. I design the content desk: the weekly sheet that tells you what to make. Optional for you: one hands shoot.",
+      "what": "Half the Night is out. I design the content desk: the weekly sheet that tells you what to make. Optional for you: one hands shoot.",
       "ends": "when the first week sheet is ready.",
       "watch": "",
       "decisions": [
@@ -1620,15 +1632,15 @@
       "decisions": [
         {
           "q": "Which song comes first, and which second?",
-          "how": "You decide by ear. To help, there is a listening list of playlists ranked by your main references, R. Missing and Crystal Castles (https://claude.ai/artifact/WDLJyGYBWpprvBeJMufNXw): you listen and tick which ones you could make a song for. When you bring songs in, I keep one card per song. The council's view: the song closest to done goes first. The 80s cover as a single belongs to this choice (smaller question 4)."
+          "how": "You decide by ear; no research can pick the song. First sort the songs into two piles: single songs and album songs. Steady needs 4 single songs. My read: start with a single song you can stand behind, and do not save the catchy ones. The council's view: the song closest to done goes first. To help, the playlist listening list (https://claude.ai/artifact/WDLJyGYBWpprvBeJMufNXw). The 80s cover as a single belongs to this choice (smaller question 4)."
         },
         {
           "q": "Who do we target, and which playlists do we aim at?",
-          "how": "The playlist part is ready as a listening list (file: plans/strategy/playlist-listening-list-2026-12.md). The rest is parked by you since 11 Dec: who the Instagram and SoundCloud sessions follow for the songs, and whether SoundCloud stays electronic. It opens when you describe the songs: each song as a blend (parts with a rough share, one reference per part). Until then the sessions run as they are."
+          "how": "Neighbourhood: R. Missing, The Cure, Crystal Castles, Ruby Haunt, The Radio Dept., Sidewalks and Skeletons, WEB. Not final, each song is a bit different. Playlists: one list per single, by which way it leans. The listening list has three sides and 76 playlists, 37 with a way in, some of them paid; you ticked V on 5 so far (https://claude.ai/artifact/WDLJyGYBWpprvBeJMufNXw). Parked by you since 11 Dec: who the Instagram and SoundCloud sessions follow for the songs. It opens when you describe the songs. Until then the sessions run as they are."
         },
         {
           "q": "How do we bring listeners, and with how much money per single?",
-          "how": "Parked by you on 12 Dec: in the plan, to work on together later. The research is ready: 32 routes (Spotify, radio in Europe, curators, press, ads, live, Reddit, a manager before a label) and a roadmap toward 10,000 monthly listeners at three budgets per single: free, about EUR 500, about EUR 2,000. Two points are open in it: the rule 'money only behind a song that shows saves' has no yardstick yet, and the subreddits' own rules need a check in a browser. File: plans/strategy/research-growth-routes-2026-12.md."
+          "how": "Parked by you on 12 Dec. The research is ready: 32 routes and a roadmap toward 10,000 monthly listeners at three budgets per single (free, about EUR 500, about EUR 2,000). Open: the rule 'money only behind a song that shows saves' has no yardstick; my read is a small fixed test budget on the first single. Funding: the Musicboard Berlin scholarship pays for a release project, usually EUR 5,000 to 10,000; demos count; expected deadline 📅 1 Mar 2027. Files: plans/strategy/research-growth-routes-2026-12.md, research-labels-signing-2026-12.md."
         },
         {
           "call": "14",
@@ -1683,7 +1695,7 @@
       "phase": "3",
       "name": "",
       "when": "from then on",
-      "what": "Singles at your speed: Light is 3 a year, Steady is 5, Maximum is up to 13 by our own 4-week rule (your 8 songs give 8). Add-ons from the same songs, an EP or an album, and an electronic release from time to time.",
+      "what": "Singles at your speed: Light is 3 a year, Steady is 3 singles and then an EP with those 3 plus 1 new song, Maximum is up to 13 by our own 4-week rule (your 8 songs give 8). Add-ons from the same songs, the album later, and an electronic release from time to time.",
       "ends": "never. The review on Mon 31 May 2027 writes the next plan.",
       "watch": "Spotify followers and monthly listeners, the email list.",
       "decisions": [
@@ -1693,7 +1705,7 @@
         },
         {
           "q": "An EP or an album?",
-          "how": "Open until the singles show how it goes. An EP closes a Steady year, the album closes a Maximum year. Only its unreleased songs can be pitched. Your idea of 12 Dec: 3 singles, then an EP with the 3 plus 1 new song, and the album later with the songs still unreleased. Research: plans/strategy/research-singles-vs-album-2026-12.md."
+          "how": "Your idea of 12 Dec is now the Steady speed: 3 singles, then an EP with the 3 plus 1 new song, and the album later with the 4 songs still unreleased. Checked on 13 Dec: on Spotify only the EP's new song gets the pitch, so the EP costs nothing against a fourth single. It needs 4 songs that work as singles. With only 3, the album comes straight after the singles. Nothing is fixed early: you decide when the third single is out. Research: plans/strategy/research-singles-vs-album-2026-12.md, section 6."
         }
       ]
     }

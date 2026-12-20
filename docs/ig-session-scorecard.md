@@ -117,3 +117,8 @@ and a one-line verdict citing the rubric items that moved the score. Update the 
 | 2026-12-05 | Sat | **9** (auto) | 8 | 16 | 12 | -1 shortfall: ig_like 8/12 |
 | 2026-12-11 | Fri | **9** (auto) | 16 | 24 | 14 | -1 shortfall: ig_like 8/11 |
 | 2026-12-12 | Sat | **9** (auto) | 15 | 21 | 11 | -1 shortfall: ig_like 6/12 |
+| 2026-12-14 | Mon | **6** (auto) | 16 | 21 | 0 | -1 shortfall: ig_like 5/9; -3 severe shortfall: ig_unfollow 0/1 |
+| 2026-12-16 | Wed | **7** (auto) | 15 | 19 | 0 | -3 severe shortfall: ig_unfollow 0/1 |
+| 2026-12-17 | Thu | **7** (auto) | 2 | 5 | 0 | -3 severe shortfall: ig_follow 2/16 |
+| 2026-12-18 | Fri | **10** (auto) | 16 | 18 | 17 | clean auto-close |
+| 2026-12-19 | Sat | **9** (auto) | 15 | 19 | 13 | -1 work shortfall: 86% of planned work done (ig_follow 15/16, ig_like 4/7, ig_unfollow 13/13) |

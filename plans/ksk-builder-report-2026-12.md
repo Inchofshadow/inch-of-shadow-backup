@@ -16,6 +16,10 @@ One thing to know: my task brief allowed scratch downloads, so I fetched the 2 o
 
 Plain words: the tool is buildable in about 3 weeks, the legal line is manageable, and nobody sells one yet. But the market is small and shrinking, the first application is the only thing we can sell, buyers buy once, and the money comes through SEO, which takes 6 to 12 months. My middle case is about 200 EUR/month at month 6 and about 400 EUR/month at month 12, after roughly 800 to 2,000 EUR of start costs and a Gewerbe registration. An English-only tool cannot reach 500 EUR/month; it needs the German side too, where the big sites rank. So: do not build yet. Run the cheap test below. If it fails, drop the idea with almost nothing lost.
 
+**🅿️ Parked by Amir on 2026-12-17.**
+
+**🔴 Update 2026-12-17: stop.** The search volumes are in (table in part 5). The German form-intent cluster is about 920 searches a month and "ksk application" is 20. At rank 1 to 3 for all of them that is roughly 250 to 350 visits a month, and at 1 to 2% buying that is 3 to 7 sales, about 100 to 230 EUR a month at the very best [estimate]. The landing page test below is not worth running on these numbers. Only a second keyword tool showing clearly higher volumes would reopen it.
+
 **Cheapest test (under 2 weeks):**
 - One landing page in English + German: "The KSK form in plain English, step by step", a free mini version (the first 5 questions explained), a price button (39 EUR, "notify me at launch") and an email waitlist.
 - Traffic: posts in the 2 Facebook groups All About Berlin names (KSK group, Berlin Freelancers), plus an optional small Google Ads test on "ksk application" and "ksk antrag ausfüllen".
@@ -151,6 +155,40 @@ Crowding score: tools 0, content -1. The gap between "free guide" and "160 EUR c
 | DE form intent | ksk antrag, ksk antrag stellen, ksk antrag richtig ausfüllen, ksk antrag hilfe, ksk antragsformular, ksk antrag pdf, ksk fragebogen, ksk fragebogen ausfüllhinweise, ksk fragebogen zur anmeldung, künstlersozialkasse antrag tipps | 2,000 to 6,000 together |
 | DE process | ksk antrag dauer, ksk antrag bearbeitungsdauer, ksk antrag online, ksk antrag online einreichen | 500 to 1,500 together |
 | Head | künstlersozialkasse, ksk | large, but mixed intent ("KSK" is also the savings banks and the army special forces) |
+
+**Measured volumes, 2026-12-17** (searchvolume.io free tool, Germany, average monthly searches; one free source, run in Amir's Chrome)
+| Keyword | Searches / month |
+|---|---|
+| künstlersozialkasse | 22,200 |
+| ksk anmeldung | 320 |
+| ksk antrag | 260 |
+| künstlersozialkasse anmeldung | 170 |
+| künstlersozialkasse antrag | 110 |
+| ksk fragebogen | 50 |
+| ksk application | 20 |
+| ksk antragsformular | 10 |
+| ksk antrag online | 0 |
+| ksk antrag stellen | 0 |
+
+- German form-intent cluster = about 920 a month (the 8 form keywords). My guess above (2,000 to 6,000) was too high.
+- English: "ksk application" = 20 a month. My guess (300 to 1,200 for the cluster) was far too high.
+- Under the stop line of 2,000 set on 12-17. **Result: stop. See "Update 2026-12-17" under the verdict.**
+- Limits: one free tool, 10 keywords; the first run with 32 keywords hung. The head term (22,200) is mostly existing members and companies looking for the KSK site [my reading].
+
+**Second source: Semrush, 2026-12-17** (Amir's free account, Germany database; 7 single lookups, the free bulk view shows only 1 row)
+| Keyword | Semrush volume | KD | All variations together | Free tool said |
+|---|---|---|---|---|
+| ksk antrag | 170 | 23% | 460 (70 keywords) | 260 |
+| künstlersozialkasse antrag | 70 | 38% | 260 (35 keywords) | 110 |
+| künstlersozialkasse anmeldung | 140 | 15% | 330 (52 keywords) | 170 |
+| ksk anmeldung | 260 | 24% | 1,400 (149 keywords, mostly savings-bank logins such as "ksk diepholz anmelden") | 320 |
+| ksk fragebogen | 20 | n/a | 60 (21 keywords) | 50 |
+| ksk application | 170 | 25% | 190 (19 keywords) | 20 |
+
+- Clean German form-intent total (antrag + künstlersozialkasse anmeldung + fragebogen clusters): about 1,100 a month. With "ksk anmeldung" and "anmeldung ksk" (430, mixed with savings-bank logins): about 1,500.
+- English: about 190 a month. Higher than the free tool (20), still small.
+- All together about 1,300 to 1,700 a month. Under 2,000 and far under the 3,000 reopen line. **The park stands.**
+- The two sources agree on the size for German. They disagree on "ksk application" (20 vs 170).
 
 - No autocomplete at all for "ksk rejected" / "ksk abgelehnt": rejection searches are thin.
 

@@ -1,6 +1,16 @@
 # ⚙️ System · six-month plan (side chat, started 2026-12-07)
 
-## State (2026-12-10, draft 6)
+## State (2026-12-14, draft 7)
+
+- **Draft 7 is published (2026-12-14, page version 1797210167-8674), written by Fable on Amir's "ok so
+  update the plan first". Not gate-read yet: Opus reads it before it counts as ready.** Changes
+  against draft 6: Steady = 3 singles, then an EP with the 3 plus 1 new song, album later with the 4
+  unreleased songs (Amir's idea of 12 Dec, checked 13 Dec, needs 4 single-type songs; before: 5
+  singles plus an EP); call 14 read; "An EP or an album?"; "Which song comes first" (sort into single
+  songs and album songs); neighbourhood of five names and a playlist list per single; money decision
+  (test budget read, Musicboard Berlin); call 15 note on a clip test; T31 card field; Half the Night
+  lines now past tense. Ids and option texts unchanged. No new tickets on the page.
+- Draft 6 (2026-12-10, updated 13 Dec by the Fable gate) is the state described below.
 
 - **Draft 6 is published (2026-12-10): the content of draft 4 in a short high-level layout, plus the
   fixes of the Opus read of that layout (approve with fixes; 4 must and 11 of 12 should applied).
@@ -191,6 +201,11 @@ Still on the old wording, not edited (dated records): the career strategy (secti
   as HYPOTHESIS (2 or 3 single-type songs first, then an album holding the rest unreleased, with a focus
   track). Would change the plan's `year` section (Maximum = 8 singles leaves the album no new song). Not
   applied; his call. Fable gate pending.
+- 2026-12-16, his words: "release the tracks with no vocals/leads instead" (said with "pause", a random idea).
+  On file: the plan's release-types table says Instrumental gets no Release Radar slot (vendor claim, not
+  Spotify). Linked: the playlist chat read in his notes (17 Dec) that witch house lists carry little singing
+  and he thought of sending something without vocals there; Release 30 (Slowed + Reverb) is the other
+  alternate-version idea. Nothing started.
 
 ## Parked: targets and playlists research (Amir, 2026-12-11)
 
@@ -222,3 +237,71 @@ Still on the old wording, not edited (dated records): the career strategy (secti
 - Amir asked whether his idea (3 singles, then an EP with the 3 plus 1 new song, album later) is worth it before it goes into the plan.
 - Checked against our research and three Spotify pages: worth it if 4 of the 8 songs are single-type. Detail: `plans/strategy/research-singles-vs-album-2026-12.md` section 6.
 - NOT written into plan.json yet. It waits for his yes.
+
+## From the research side chat, 13 to 14 Dec (Amir asked it to send these; notes, not work orders)
+
+Files (checked on disk 2026-12-14): `plans/strategy/research-artist-paths-2026-12.md` (R. Missing, Crystal Castles, k0d4m4, echo angel), gate `plans/strategy/gates/2026-12-14-artist-paths.md` (Fable: approve with fixes, applied, 1f13566), `docs/brand/positioning.md` neighbourhood now R. Missing, The Cure, Crystal Castles, Ruby Haunt, The Radio Dept., "not final" (79cdeb9).
+
+What Amir said there (his words, as that chat reported them; not decisions):
+- He would be happy to sit among R. Missing, The Radio Dept. and Ruby Haunt; The Cure is "the godfather for all"; "nothing is final and each song is a bit different"; Ruby Haunt is "a good reference but still not enough".
+- He has guitar songs; some have a witch house vibe, some do not (one pool, not two worlds). "Some of my songs can be called dream pop."
+- One guitar song is close to Sunny Day Real Estate "Pillars": deep, sad lyrics; he is not sure it can be a single and does not want to promote it for a month.
+- He has poppy, catchy songs and wondered whether to save them; he finds it hard to decide which song goes first.
+- Collabs: nobody among his Berlin friends fits the new phase; phantom_head is a "maybe". His vocals are sung with lyrics, not chopped.
+- Playlists: a list per single, from playlists that hold R. Missing OR Ruby Haunt or other neighbourhood names, by which way the single leans.
+
+What touches this plan (my reading, nothing applied):
+- Section 6 of the singles research (3 singles, then an EP with 1 new song) needs 4 single-type songs. His "Pillars"-type song is a candidate for the album side, the catchy songs for the singles side. He sorts by ear.
+- R. Missing's December collection albums added new songs (2 in Dec 2026) and Crystal Castles' debut was earlier singles plus 3 new: both collect released songs and add new ones, the same shape as his EP and album idea. REPORTED in the artist paths file.
+- A clip test of songs would be the public start of the songs line. That is call 15 on the page ("When may sung clips of the first song go out?"), so no test before he answers it.
+- The existing playlist listening list ranks by R. Missing and Crystal Castles only; a per-single list with Ruby Haunt and The Radio Dept. is a new job, not started.
+
+Ticket ideas from that chat (for ⚙️ System; proposals only):
+- 🎵 Release, 🙋 Amir: sort the songs by ear (which pool, single-type or not).
+- 🎵 Release, 🎃 Claude: playlist list per single (playlists holding R. Missing, Ruby Haunt or other neighbourhood names).
+- 🎵 Release, 🎃 Claude, after the first single is out: remix or collab swap partners of our size.
+- 🎬 Socials, 🎃 Claude: clip test design, only after call 15 is answered.
+
+## From the artist references side chat, 14 Dec, second message (notes, not work orders)
+
+- `docs/brand/positioning.md`, section "Influences" (e77b044): guitar references for making the guitar songs, quick notes and not pinned taste rules: The Cure, Ruby Haunt, Sunny Day Real Estate ("Pillars", for one song), Acid Ghost (sound only), Deftones (the soft songs only). Not names for bios. The neighbourhood line (five names) is unchanged, so the plan page needs no change.
+- Acid Ghost is in `plans/strategy/research-artist-paths-2026-12.md` section 5 (590ab30) with a warning about public misconduct accusations (REPORTED via search, not judged by us). Written rule there: his name stays out of our pitches and public copy unless Amir decides otherwise. For this plan: he is not a playlist seed or pitch reference.
+- Amir's read, supported by that research: Acid Ghost's route is a 2015 story, not a model for 2026. What carries over: one person at home on his own release name can reach that size without a label.
+- Shadow Archive R-026 (Acid Ghost's profile picture as a look reference) sits uncommitted next to another chat's R-025 in `docs/brand/shadow-archive/`. Not mine; for ⚙️ System or the owning chat.
+- Collab partner ticket idea moves to "next, after the first single is out" (already listed that way above).
+- Still open and his: which song goes first, and when the songs line goes public (call 15).
+
+## Rule from Amir, 2026-12-14 (via the artist references chat): tag sources
+
+- Memory `tag-source-labels.md`: every genre or style word for an artist or a song says whose tag it is: our tag (Amir's words or Claude's wording), Spotify tag (only what Spotify itself shows), or another named database. Unknown = "Spotify tag: not known".
+- Reported by that chat: Spotify's API no longer returns genres, followers or popularity for artists, so a Spotify tag can only come from Spotify's own pages. With ⚙️ System as a ticket idea.
+- For this plan: any genre word written into the plan, a song card (T31 blend parts are our tags) or a playlist list gets its source. Checked 14 Dec: the plan text file has one genre mention, "a post-punk and darkwave playlist under Discovered on", which already names its source (a Spotify signal, not a tag). Nothing to relabel.
+
+## Overnight runs started 2026-12-14 (Amir: "Yes, start both")
+
+- Playlist chat (local_62df8ab2): the Ruby Haunt and The Radio Dept. side of the listening list, route first, side tags on the phone page. Brief sent, turn started.
+- Artist references chat (local_acad4ade): paths of Ruby Haunt and The Radio Dept. in the artist paths file, plus two checks: Musicboard Berlin 2027 dates and rules, and the real Fritz "Unsigned" rule. Brief sent, turn started.
+- Both: public pages only, text only, no API, nobody contacted, tag-source rule, local commits. Each result needs a second-model read. When they report: check the files and commits before telling Amir; then the plan decision "Who do we target, and which playlists" and the money decision (Musicboard, Fritz) may need a line each.
+
+## Overnight runs: results, 2026-12-14 (files and commits checked on disk)
+
+- Playlist chat, commit 81fd05e: the Ruby Haunt side is in `plans/strategy/playlist-listening-list-2026-12.md` (Table E, plus Table F witch house) and on the phone page: 62 rows, 33 with a way in, 18 without, 11 by contact; sides rm 28, cc 10, rh 9, all 8, rm+cc 4, rm+rh 3 (counted from the page source). Its report also carries own-playlist work (proposal, network plan) that Amir runs in that chat; not part of this plan. That chat is waiting for Amir.
+- Artist references chat, commit 4c8098d: Ruby Haunt (album first, about one a year, self-released) and The Radio Dept. (single, EP, then album; the rights lesson: own the recordings and license them) are sections 6 and 7 of `plans/strategy/research-artist-paths-2026-12.md`, with a closing block on the release order: small releases first and the album later has two old examples and one current one; the sample supports no rule.
+- Musicboard Berlin, in `plans/strategy/research-labels-signing-2026-12.md` (OFFICIAL, own pages): scholarship ask 5,000 to 10,000 euro, project uses include production, video and promotion, three mp3s (demos allowed), main residence registered in Berlin; expected deadline 1 March 2027, not published yet. Support tour up to 3,500 euro with a confirmed opening slot, 3 dates outside Berlin.
+- Fritz "Unsigned" corrected in `plans/strategy/research-growth-routes-2026-12.md` route 13: Sunday 20:00 to 22:00; "no contract yet", music "not to be found in the shop"; the song limit and the small-label question stay unanswered (upload page was down).
+- Plan page updated (version 1797222651-0bf4, still draft 7): the playlist line now says three sides, 62 playlists, 33 with a way in; the money line carries the Musicboard scholarship with 📅 1 Mar 2027 expected.
+- None of it is read by a second model yet (all written by Fable): Opus reads draft 7 and these research additions.
+- Ticket idea for ⚙️ System: 💶 Income or 🎵 Release, 🎃 Claude then 🙋 Amir: Musicboard Berlin scholarship, decide whether to apply; 📅 1 Mar 2027 expected. Needs his registration status (his own knowledge) and three mp3s (demos allowed).
+
+## Opus gate, 2026-12-16 (Amir switched to Opus)
+
+- Draft 7 and the overnight research read: approve with fixes, all applied. File: `plans/strategy/gates/2026-12-16-draft7-and-overnight-research.md`. Page version 1797380500-c74f (status "Draft 7 · 16 Dec 2026").
+- Told to Amir wrongly before and corrected: The Radio Dept. is not "the same shape" as his plan (their first EP was four demo songs, not a collection); Ruby Haunt "album first" is not certain; the EP gives the same pitches as a fourth single, not more.
+- Open and his: Musicboard scholarship (expected 📅 1 Mar 2027); Light vs Steady now differ by one song; which song first.
+
+
+- 2026-12-16, added by the ⚙️ System chat on Amir's word in the Half the Night EP chat ("msg system to tick this in the six month plan"): new ticket row T38 "YouTube channel finder for the songs" (🎵 Release, stream year, phase 1; already on the board as 🎵 Release 28; planned, not built or run). Only plan.json changed, then build.py. Page version 1797394160-eff1. No other row, id or option text touched. Not gate-read (one row).
+
+- 2026-12-16, added by the ⚙️ System chat on Amir's "Yes, add it": the neighbourhood line on the plan now ends with Sidewalks and Skeletons (his reference of 16 Dec, already in docs/brand/positioning.md, commit 6d73652; Spotify tag: not known). Only plan.json changed, then build.py. Page version 1797425539-1e3f. Not gate-read (one name).
+
+- 2026-12-16, added by the ⚙️ System chat: the neighbourhood line on the plan now also names WEB (Amir's reference of 16 Dec, his "Add and check" in the playlist chat; Spotify artist id 2P64joyhsQaekrBR6LZRQ3; in docs/brand/positioning.md too). Done to keep the page in step with positioning.md after his "Yes, add it" for Sidewalks and Skeletons; he was not asked again for this name. Page version 1797430445-dc6a. Not gate-read (one name).

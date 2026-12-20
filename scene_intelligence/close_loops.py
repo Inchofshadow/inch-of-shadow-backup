@@ -154,7 +154,8 @@ def save_state(state: dict) -> None:
 
 def record_score(state: dict, platform: str, day: str, score: int,
                  immediate_pause: str | None,
-                 counts_for_trend: bool = True) -> str | None:
+                 counts_for_trend: bool = True,
+                 trend_score: int | None = None) -> str | None:
     """Record a score, apply escalation rules. Returns pause reason or None.
 
     counts_for_trend=False records the score but keeps it out of the TREND
@@ -162,6 +163,8 @@ def record_score(state: dict, platform: str, day: str, score: int,
     honest low score, not a failing trend, and freezing SC over it would stop
     the automation without Amir's approval (his 2026-09-09 law)."""
     rec = {"date": day, "platform": platform, "score": score}
+    if trend_score is not None and trend_score != score:
+        rec["trend_score"] = trend_score
     if not counts_for_trend:
         rec["trend"] = False
     state["recent"].append(rec)
@@ -174,7 +177,7 @@ def record_score(state: dict, platform: str, day: str, score: int,
         }
         return immediate_pause
 
-    same = [r["score"] for r in state["recent"]
+    same = [r.get("trend_score", r["score"]) for r in state["recent"]
             if r["platform"] == platform and r.get("trend", True)]
     if (len(same) >= TREND_PAUSE_COUNT
             and all(s <= TREND_PAUSE_THRESHOLD
@@ -264,6 +267,54 @@ def _target_shortfall(counts: dict[str, int], targets: dict[str, int]) -> list[s
         elif ratio < 0.8:
             out.append(f"-1 shortfall: {action} {got}/{target}")
     return out
+
+
+# 2026-12-18 (Amir: "i dont like the ranking system, how we get 7 if we follow
+# only 2?", then "Yes, share of work"): the IG score is the share of the
+# planned work done, follows weighted most, minus the rule deductions. The old
+# flat -3 per missed target scored 2/16 follows as 7/10 and 15/15 follows with
+# one missed unfollow also as 7/10. SC keeps _target_shortfall.
+IG_WORK_WEIGHTS = {"ig_follow": 0.6, "ig_like": 0.25, "ig_unfollow": 0.15}
+VOLUME_TAG = "work shortfall"
+
+
+def _ig_work_share(counts: dict[str, int], targets: dict[str, int]) -> tuple[float, str]:
+    """(share 0..1, 'ig_follow 2/16, ig_like 5/9') over actions with a target."""
+    parts, total_w, done = [], 0.0, 0.0
+    for action, w in IG_WORK_WEIGHTS.items():
+        target = int(targets.get(action, 0) or 0)
+        if target <= 0:
+            continue
+        got = int(counts.get(action, 0) or 0)
+        total_w += w
+        done += w * min(1.0, got / target)
+        parts.append(f"{action} {got}/{target}")
+    if total_w == 0:
+        return 1.0, ""
+    return done / total_w, ", ".join(parts)
+
+
+def volume_penalty(deductions: list[str]) -> int:
+    """Points the work-share rule took off (0 when none)."""
+    for d in deductions:
+        if VOLUME_TAG in d:
+            return int(d.split()[0].lstrip("-"))
+    return 0
+
+
+def rule_score(deductions: list[str]) -> int:
+    """Score from the rule deductions alone (no work-share points), 0..10.
+    2026-12-18 Fable read: adding the volume points back to the clamped score
+    read a -5 rule / -7 volume day as 7 instead of 5."""
+    lost = 0
+    for d in deductions:
+        if VOLUME_TAG in d or not d.startswith("-"):
+            continue
+        try:
+            lost += int(d.split()[0].lstrip("-"))
+        except ValueError:
+            continue
+    return max(0, 10 - lost)
 
 
 def ig_caps() -> dict[str, int]:
@@ -526,9 +577,12 @@ def score_ig_session(events: list[dict], pre_reciprocators: set[str],
             f"note: session halted ({halt_stop}) -- protocol-compliant stop, "
             f"volume targets not scored (T-006 rule, precedents 08-07/08-17/"
             f"08-26/08-28)")
-    for d in ([] if protocol_stop else _target_shortfall(shortfall_counts, targets)):
-        score -= int(d.split()[0].lstrip("-"))
-        deductions.append(d)
+    if not protocol_stop:
+        share, detail = _ig_work_share(shortfall_counts, targets)
+        lost = 10 - int(10 * share + 0.5)   # half rounds up (round() goes to even)
+        if lost > 0:
+            score -= lost
+            deductions.append(f"-{lost} {VOLUME_TAG}: {round(100 * share)}% of planned work done ({detail})")
 
     return max(0, score), deductions, immediate
 
@@ -814,7 +868,10 @@ def close_ig(day: str, state: dict) -> tuple[int, str]:
                   f"schedule a queue refresh.**" if depth <= POOL_DEPTH_WARN
                   else f"Pool depth: {depth} vetted targets.")
 
-    pause_reason = record_score(state, "ig", day, score, immediate)
+    # The trend pause stays a SAFETY signal: it reads the score without the
+    # work-share points, so two low-volume days cannot freeze IG on their own.
+    pause_reason = record_score(state, "ig", day, score, immediate,
+                                trend_score=rule_score(deductions))
     if pause_reason:
         notify_mac("IG loop — NEEDS AMIR", pause_reason)
     if zero_click_halt(events):

@@ -1,0 +1,230 @@
+[
+ {
+  "name": "Book Club Radio",
+  "insight": "YouTube channel and party series that films DJ sets at themed events, such as a vampire party at 'Dracula's Castle'. It covers post-punk, dark dance, new wave, gothic dance and EBM, with DJs Tinzo, Jojo Lorenzo and Georgi. Fans call these episodes 'book clubs' and follow the channel itself, not just single mixes.",
+  "examples": [
+   "A commenter loves the horror-themed Book Club Radios and praises Jojo's dark sound",
+   "A viewer says they have followed 'book club' for a while and regrets missing the SF event",
+   "A fan says both of Georgi's book clubs are amazing",
+   "A viewer thanks Book club radio for the sound",
+   "The channel says high-quality downloads of all mixes are on its Patreon"
+  ],
+  "evidence_ids": [
+   6,
+   79,
+   136,
+   146,
+   132,
+   74,
+   140
+  ],
+  "use": "The posts only mention listening on YouTube and downloading mixes from the channel's Patreon; for anything else, check the outlet's own page.",
+  "strength": 5
+ },
+ {
+  "name": "Tinzo + Jojo",
+  "insight": "Touring dark dance / post-punk / new wave party run by DJs Tinzo and Jojo Lorenzo (the 'Dark Library tour'). The posts mention stops or shows in LA, San Francisco, Montreal, Phoenix, Chicago and Paris, plus a Brooklyn regular crowd. The LA set was at Don Quixote. Fans in France and Portugal ask them to come and play.",
+  "examples": [
+   "Fans mention attending in Montreal, SF and LA (Don Quixote)",
+   "Others plan to go in Phoenix and Chicago",
+   "A Belgian fan in his 60s regrets missing Paris on Nov 14",
+   "French and Portuguese fans beg them to come",
+   "A fan compares the SF crowd to the Brooklyn regulars"
+  ],
+  "evidence_ids": [
+   0,
+   24,
+   66,
+   67,
+   71,
+   75,
+   76,
+   77,
+   81,
+   87,
+   88,
+   89,
+   92
+  ],
+  "use": "Attend: the posts point to tinzoandjojo.com for party dates in your city.",
+  "strength": 5
+ },
+ {
+  "name": "Georgi",
+  "insight": "DJ in the Book Club Radio circle. Her 'Gothic Dance & EBM Mix Inside Dracula's Castle' mixes darker dance and new-wave tracks (e.g. Moderna, Cabaret Nocturne, Scratch Massive, Comfort Cure) with classic industrial such as Skinny Puppy and Lords of Acid. Viewers rewatch her set and go back through her catalogue.",
+  "examples": [
+   "A viewer has watched the set five days in a row",
+   "A newcomer is catching up on all her content",
+   "A fan calls her elite and praises her crowd interaction",
+   "Even a Tinzo-only commenter praises this set",
+   "Many cheer the Skinny Puppy and Lords of Acid transitions"
+  ],
+  "evidence_ids": [
+   133,
+   134,
+   136,
+   140,
+   144,
+   148,
+   158,
+   160,
+   143,
+   145
+  ],
+  "use": "check the outlet's own page",
+  "strength": 4
+ },
+ {
+  "name": "Márian (dark disco, ebm, italo disco mix series)",
+  "insight": "YouTube channel posting a numbered mix series (now at XV) of dark disco, EBM and italo disco. Fans play every new upload start to finish, use it as work music, and share it with friends.",
+  "examples": [
+   "Fans say a new Márian upload is an instant play",
+   "One fan has shown the mixes to many friends",
+   "Another listens to the mixes while working",
+   "Fans celebrate the long new episode"
+  ],
+  "evidence_ids": [
+   96,
+   97,
+   98,
+   100,
+   101,
+   104,
+   105
+  ],
+  "use": "check the outlet's own page",
+  "strength": 4
+ },
+ {
+  "name": "Midnight Goth radio",
+  "insight": "YouTube darkwave / post-punk / goth / coldwave radio channel. It runs long streams such as 'Vampira's Friday Playlist' and '12 Hours Darkwave', and labels them 'NO AI MUSIC'. Fans value that it is human-made because AI playlists are flooding the genre. A Liverpool listener and a Mexican listener comment; the Mexican listener complains about frequent ads.",
+  "examples": [
+   "A fan calls it their most favorite channel",
+   "Listeners thank it for real human-made music",
+   "Others are fed up with AI playlists elsewhere",
+   "One fan is used to channels hiding AI",
+   "A listener asks for the playlist on YouTube Music",
+   "A listener asks for a logo shirt shop"
+  ],
+  "evidence_ids": [
+   108,
+   109,
+   115,
+   116,
+   121,
+   123,
+   125,
+   130
+  ],
+  "use": "check the outlet's own page",
+  "strength": 4
+ },
+ {
+  "name": "SECTION.",
+  "insight": "YouTube channel posting House & EBM DJ sets, e.g. by CHLOÉ and Belaria. Commenters are largely French-speaking and cheer the French dark electro scene.",
+  "examples": [
+   "A viewer asks the channel for more EBM and house",
+   "A fan likes that EBM stays under the radar",
+   "Viewers trade track IDs in the CHLOÉ set",
+   "A commenter cheers the French dark electro scene"
+  ],
+  "evidence_ids": [
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "Post-Punk / Darkwave / Coldwave Goth Mix Playlist",
+  "insight": "YouTube goth mix playlist channel that blends post-punk, darkwave and coldwave, including Russian post-punk and lesser-known bands next to Lebanon Hanover, She Past Away and Twin Tribes. It draws an international audience: Russian, Spanish, Portuguese and Polish speakers.",
+  "examples": [
+   "Russian listeners are glad Russian post-punk is included",
+   "A fan thanks it for adding unknown acts",
+   "A viewer asks for more playlists like this",
+   "Another channel says it keeps being recommended next to them",
+   "A fan suggests adding the band Crimson Leaves"
+  ],
+  "evidence_ids": [
+   176,
+   179,
+   180,
+   184,
+   189,
+   194,
+   181,
+   187
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "Nabihah Iqbal",
+  "insight": "DJ and artist whose 'Post-Punk, New Wave & No Wave Selections' mix is praised for its eclectic deep cuts: Mercenarias, Wipers, Blurt, Konk and Maximum Joy. Listeners also point to her own music. One commenter met her at Bunker Club.",
+  "examples": [
+   "Listeners add many tracks to their own playlists",
+   "Brazilian fans celebrate Mercenarias",
+   "One commenter met her on the door at bunker club",
+   "Fans urge others to check out her own music",
+   "A listener asks when her new album is coming"
+  ],
+  "evidence_ids": [
+   215,
+   216,
+   217,
+   220,
+   222,
+   226,
+   229,
+   232,
+   235,
+   237
+  ],
+  "use": "check the outlet's own page",
+  "strength": 3
+ },
+ {
+  "name": "DJ Chris (\"Electroclash Was Good, Actually\" vinyl mixes)",
+  "insight": "YouTube DJ posting all-vinyl electroclash mixes of 2000s tracks (e.g. Ladytron). Listeners come back for more of his vinyl mixes and say he introduces them to new music. One fan is reminded of Luxx in Brooklyn.",
+  "examples": [
+   "A listener returns after discovering him the night before",
+   "Fans say he opens their mind to new music",
+   "One fan now plays electroclash at parties",
+   "Another recalls Luxx in Brooklyn in 2002"
+  ],
+  "evidence_ids": [
+   202,
+   203,
+   204,
+   206,
+   211
+  ],
+  "use": "check the outlet's own page",
+  "strength": 2
+ },
+ {
+  "name": "Toldem (CHARGE mix)",
+  "insight": "YouTube producer/channel releasing long dark techno / EBM / industrial bass mixes such as 'CHARGE'. Regulars follow recurring tracks across mixes; one long-time listener complains the output sounds repetitive.",
+  "examples": [
+   "A listener says Toldem grows on them",
+   "A fan cheers the Stormwind track on its third appearance",
+   "One asks him to bring back older tracks",
+   "A critic threatens to unsubscribe over sameness"
+  ],
+  "evidence_ids": [
+   240,
+   241,
+   246,
+   248
+  ],
+  "use": "check the outlet's own page",
+  "strength": 2
+ }
+]

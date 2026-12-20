@@ -6,5 +6,8 @@
   "tests/test_score_board.py::test_score_on_pace_behind_and_collecting": true,
   "archive/rm-promotion/test_email_outreach_hardening.py": true,
   "tests/test_tickets.py::test_tickets_route_orders_sections_and_priorities": true,
-  "tests/test_stats_collect_skip.py::test_readings_carry_provenance_and_skip_the_skipped_block": true
+  "tests/test_stats_collect_skip.py::test_readings_carry_provenance_and_skip_the_skipped_block": true,
+  "tests/test_sc_reciprocator_seeds.py::test_assemble_seeds_reciprocators_first_then_labels": true,
+  "tests/test_ig_alarms_and_call_savers.py::test_no_list_fetch_on_other_days[day2]": true,
+  "tests/test_ig_merge_session_day_gate.py::test_tuesday_session_refused": true
 }

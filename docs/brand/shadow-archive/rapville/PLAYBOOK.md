@@ -120,6 +120,7 @@ Coverage: all 38 long YouTube videos read 2026-10-11: 34 from YouTube captions, 
 - Early on, stay in one musical space to build reputation; generic music makes a mainstream audience hard, so own a niche community. [Guru vs 10 artists](videos/music-guru-vs-10-upcoming-artists--v8H8EQQD4D0.md)
 
 ---
+- **Silhouette test (IG 12-12):** the biggest artists are known by one feature even with the face covered (hair, garment, colour). Fan profile first (who, listens to, wears, hangs out), then every look decision for that fan, then the same location/outfits/characters so the world reads in half a second. [Visual identity](videos/ig-visual-identity-fans-recognise--Dg2iFy-AUgP.md)
 
 ## 3. Finding ideas
 
@@ -404,6 +405,8 @@ He calls it 12 formats; the note lists 13. "Emotion-driven content always gets m
 - Story arcs across videos: viral videos reach strangers, so episodes rarely spread (exception: Citizen's arc). [100k streams 2026](videos/if-i-wanted-to-grow-to-100-000-streams-in-2026-i-d-do-this--OzWEmDIMe3s.md)
 
 ---
+- **4 edits per video (IG 12-11):** 15 videos edited 4 ways = 60 trial reels to new fans only; the winning formats build the second strategy. [Paid $13k](videos/ig-paid-13k-to-blow-up-an-artist--Dg0I_-9EfE8.md)
+- **Change one element and repost as a trial reel (IG 12-04):** 6M first try, 30M after one change (claimed). [Industry plant](videos/ig-blow-up-like-an-industry-plant--DgiWih_NFpf.md)
 
 ## 9. Turning views into streams
 
@@ -493,6 +496,7 @@ He calls it 12 formats; the note lists 13. "Emotion-driven content always gets m
 - On AI music: people won't pay to see an AI artist live; an artist is the world they build and the feeling of belonging. [Guru vs 10 artists](videos/music-guru-vs-10-upcoming-artists--v8H8EQQD4D0.md)
 
 ---
+- **A first line built to be shared (IG 12-04):** so bold people can't help sharing it; the video hook matches that lyric. [Industry plant](videos/ig-blow-up-like-an-industry-plant--DgiWih_NFpf.md)
 
 ## 11. Where he contradicts himself or numbers don't add up
 
@@ -619,3 +623,11 @@ Almost every video ends in the same funnel: a case study or free lesson, then "y
 | [Getting Eric Bellinger 25M views on the first post](videos/getting-eric-bellinger-25m-views-on-the-first-post--kzUPJ2vQKbQ.md) | 3:46 | 2,588 | Picture the comment section you want; adapt a controversial format; rinse and repeat. |
 | [We Filmed 30 Viral Reels in 1 Day With Eric Bellinger](videos/we-filmed-30-viral-reels-in-1-day-with-eric-bellinger--Inal5brfEJA.md) | 2:58 | 554 | Testimonial: batch a month of content right before a release. |
 | [Is It Possible To Film 30 Viral Music Reels In 8 Hours](videos/is-it-possible-to-film-30-viral-music-reels-in-8-hours--9O2WKs8SC0I.md) | 2:16 | 383 | Testimonial: planned ideas + briefed videographer compress the shoot to one day. |
+
+### Instagram posts Amir saved (read 2026-12-14)
+
+| Post | Format | Date | Core idea |
+|---|---|---|---|
+| [Visual identity fans recognise](videos/ig-visual-identity-fans-recognise--Dg2iFy-AUgP.md) | carousel, 7 slides | 2026-12-12 | Silhouette test: one signature feature; fan profile, then every look decision, then a world. |
+| [Paid $13k to blow up an artist](videos/ig-paid-13k-to-blow-up-an-artist--Dg0I_-9EfE8.md) | carousel | 2026-12-11 | 15 videos x 4 edits = 60 trial reels; winners build the second strategy. |
+| [Blow up like an industry plant](videos/ig-blow-up-like-an-industry-plant--DgiWih_NFpf.md) | post | 2026-12-04 | Bold first line built to share; 5 formats; change one element and repost as a trial reel. |

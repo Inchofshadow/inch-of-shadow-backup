@@ -1,0 +1,288 @@
+[
+ {
+  "name": "Timestamp track ID requests",
+  "insight": "The most common question across mixes is what is playing at a given minute. People ask it in English and Spanish, and other commenters answer with a timestamp, artist and title. Unfound Shazams and calls for the 'tracklist guy' show that people expect an ID hunt.",
+  "examples": [
+   "track in the 1:50?",
+   "la rola del minuto 23",
+   "cual es la cancion del minuto 27",
+   "tracklist guy where are you",
+   "un-successful Shazams",
+   "36:10 Boy Harsher remix"
+  ],
+  "evidence_ids": [
+   11,
+   308,
+   309,
+   310,
+   229,
+   209,
+   134,
+   336,
+   335,
+   80,
+   305,
+   137
+  ],
+  "use": "Someone always asks what plays at the second drop. It is mine, unreleased, and it gets a name this week.",
+  "strength": 5
+ },
+ {
+  "name": "Setlist and release begging",
+  "insight": "Listeners ask for a full tracklist and want unreleased edits made available on stores. Uploaders and commenters answer with long pasted tracklists. Requests for alternate versions also recur, such as a symphonic or orchestral cut or a higher quality rip.",
+  "examples": [
+   "Setlist please!",
+   "please post these track lists",
+   "puedes poner el track list",
+   "waiting on beatport or bandcamp",
+   "PLEASE release these",
+   "orchestral version"
+  ],
+  "evidence_ids": [
+   16,
+   116,
+   307,
+   109,
+   217,
+   333,
+   48,
+   51,
+   132,
+   165,
+   230,
+   334,
+   250
+  ],
+  "use": "Full tracklist below. The two IDs near the end are mine, and they come out on Bandcamp first.",
+  "strength": 5
+ },
+ {
+  "name": "Nostalgia and stating your age",
+  "insight": "Older listeners say how old they are and describe what the music brings back: 80s and 90s industrial floors, radio shows, mixtapes and goth clubs from decades ago. The stock phrases are 'takes me back', 'nostalgia pura' and similar. Genre classics trigger this most strongly.",
+  "examples": [
+   "takes me back",
+   "nostalgia pura",
+   "a mis 52 años",
+   "55 old dj",
+   "26 years ago",
+   "on a TDK tape",
+   "brings me back"
+  ],
+  "evidence_ids": [
+   17,
+   15,
+   143,
+   147,
+   156,
+   225,
+   252,
+   281,
+   285,
+   289,
+   290,
+   293,
+   299,
+   300,
+   321,
+   322,
+   323
+  ],
+  "use": "Built on a drum machine older than some of you. Made for the ones who remember the small clubs, and the ones who missed them.",
+  "strength": 5
+ },
+ {
+  "name": "The mix as soundtrack to daily life",
+  "insight": "People describe what they were doing while listening. Cleaning the house comes up repeatedly, along with work, the gym, running, cardio and driving. The listener turns a chore into a small private club.",
+  "examples": [
+   "clean my house",
+   "my house had no idea how clean",
+   "listen while I work",
+   "gym session",
+   "per fer running",
+   "pour le cardio",
+   "crash my car one day"
+  ],
+  "evidence_ids": [
+   32,
+   87,
+   154,
+   9,
+   234,
+   241,
+   169,
+   173,
+   192,
+   79,
+   124,
+   313
+  ],
+  "use": "For cleaning the flat at 1 am, or for walking home the long way. Tell me where this one finds you.",
+  "strength": 5
+ },
+ {
+  "name": "Darkness as comfort and late night refuge",
+  "insight": "In EBM and darkwave especially, people describe the music as somewhere to put anger and sadness. They talk about late night listening and feeling lighter or wanting to live again. Some leave gentle wishes for strangers reading the comments. Dark sound is framed as consoling, not bleak.",
+  "examples": [
+   "listening late at night",
+   "feel a little lighter",
+   "somewhere to put the anger",
+   "makes me wanna live",
+   "comforting like a second home",
+   "no pain at Dracula's castle"
+  ],
+  "evidence_ids": [
+   117,
+   120,
+   338,
+   339,
+   257,
+   50,
+   13,
+   29,
+   344
+  ],
+  "use": "Dark music was never about despair for me. It is where I put the things I do not say out loud.",
+  "strength": 4
+ },
+ {
+  "name": "Wishing to be there and asking the artist to come",
+  "insight": "Viewers describe wanting to be at the party. They say they would fly in, admit to FOMO, or want more crowd shots. They also name their own city or country and ask the artist to play there, Berlin included.",
+  "examples": [
+   "would sacrifice a toe to be there",
+   "FOMO for the first time",
+   "getting a plane ticket",
+   "come to Greece",
+   "hope you will be in munich",
+   "come and play in Berlin"
+  ],
+  "evidence_ids": [
+   26,
+   41,
+   100,
+   215,
+   276,
+   47,
+   187,
+   199,
+   247,
+   254,
+   90,
+   167
+  ],
+  "use": "Recorded in a room in Berlin with the lights almost off. Which city should hear it next?",
+  "strength": 4
+ },
+ {
+  "name": "Greetings from my country",
+  "insight": "Many comments are just a location plus love: Chile, Argentina, Guatemala, Barcelona, Colombia, Mexico, Slovakia and others. Local pride shows up when the artist comes from the commenter's region. Creators who ask where people are from get exactly this kind of reply.",
+  "examples": [
+   "Saludos desde Guatemala",
+   "from Santiago - Chile",
+   "Greetings from Slovakia",
+   "del Perú para el mundo",
+   "Love from Finland",
+   "where are you from?"
+  ],
+  "evidence_ids": [
+   92,
+   95,
+   99,
+   101,
+   174,
+   190,
+   58,
+   69,
+   72,
+   27,
+   89,
+   91,
+   312
+  ],
+  "use": "Made in Berlin, played in a few other cities so far. Where are you hearing it from tonight?",
+  "strength": 4
+ },
+ {
+  "name": "Pointing at a moment: transitions and drops",
+  "insight": "Besides asking for IDs, people timestamp their favourite moment, such as the best transition, a remix or a drop. They notice craft details like mixing without headphones or manual beatsync, and sometimes complain about poor beatmatching. Real gear questions are rare. Curiosity about how it was made comes out as praise for the mixing, not as questions about synths.",
+  "examples": [
+   "39:00 best transition",
+   "13:14 this part is fire",
+   "the build up, the blending",
+   "no headphones",
+   "manually beatsync",
+   "would sound good beatmatched"
+  ],
+  "evidence_ids": [
+   129,
+   181,
+   245,
+   263,
+   110,
+   145,
+   160,
+   168,
+   142,
+   158,
+   330,
+   340
+  ],
+  "use": "The moment at 0:12 is one take on the 303 with the filter opening by hand. No edit.",
+  "strength": 4
+ },
+ {
+  "name": "Feeling words: darker, journey, another world",
+  "insight": "The approving vocabulary repeats. Fans say 'darker the better' or 'faster, darker, more intense', and use 'dark and melodic', 'eerie' and 'vibe'. They also describe the set as a journey that takes them to another world. 'Banger' and 'fire' are the generic praise.",
+  "examples": [
+   "the darker the better",
+   "faster, darker, more intense",
+   "dark and melodic",
+   "eerie music",
+   "another great journey",
+   "takes you to another world"
+  ],
+  "evidence_ids": [
+   25,
+   127,
+   96,
+   30,
+   40,
+   155,
+   184,
+   72,
+   337,
+   39,
+   107,
+   122,
+   206
+  ],
+  "use": "Darker than the last one, and a little faster. Somewhere between a club and a long night drive.",
+  "strength": 3
+ },
+ {
+  "name": "Watching the crowd, and wanting the music left alone",
+  "insight": "On filmed sets, commenters single out dancers by outfit or move, praise crowds that give the DJ space, and ask for more footage of the room. They also complain about anything talking over the music, such as a host, and side with the DJ who tells people to put the phone down and dance.",
+  "examples": [
+   "lady with the fan",
+   "guy in the crazy jumper",
+   "locked in the whole set",
+   "crowd respected the dj",
+   "host talking over the set",
+   "put your phone down and dance"
+  ],
+  "evidence_ids": [
+   253,
+   259,
+   270,
+   277,
+   280,
+   255,
+   41,
+   163,
+   164,
+   177,
+   161
+  ],
+  "use": "No talking over it, no phones up front. Just the people who came to move.",
+  "strength": 3
+ }
+]

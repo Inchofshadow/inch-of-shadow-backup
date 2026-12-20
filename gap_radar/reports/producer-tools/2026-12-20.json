@@ -1,0 +1,187 @@
+[
+ {
+  "name": "Lost work: no undo, sync overwrites and crashes that wipe projects",
+  "pain": "Paid music apps lose hours of work. Users report no universal undo, cloud sync replacing new projects with older versions, recordings disappearing, plugin settings resetting to init, and crashes deleting work in progress.",
+  "who_pays": "Mobile and desktop producers who already paid for Koala, Ableton Note, AUM or Drambo-style grooveboxes",
+  "evidence_ids": [
+   4,
+   9,
+   11,
+   14,
+   28,
+   37,
+   43,
+   45,
+   47
+  ],
+  "pay_signal": "Complaints come from paying customers. One says they wished they had known before spending the money (4). Another has an MPC but starts 90% of ideas in Koala (9). Several report lost days of work in paid apps (37, 45).",
+  "product_idea": "Build it: a small desktop watcher that auto-snapshots Ableton .als files and their samples on every save, with a timeline, diff notes and one-click restore. Use it: iOS users can keep manual AudioShare/Files backups meanwhile. Amir can run it on his own sets first.",
+  "build_weeks": 3,
+  "fit_for_us": 4,
+  "known_competitors": "Ableton's built-in Backup folder, Time Machine, Git LFS setups, the discontinued Splice Studio",
+  "check_next": "Check how many Ableton users on forums and Reddit ask for set versioning since Splice Studio closed, and whether Live 12 backups already cover the need."
+ },
+ {
+  "name": "Better-designed Max for Live analysis utilities (key finder plus compact meter)",
+  "pain": "The only M4L key finder people know has a bad interface, so they rarely use it. Users who bought a meter device want key detection built in and a slim layout. MIDI Simpler-style devices also still need work.",
+  "who_pays": "Ableton producers who already buy paid M4L utilities",
+  "evidence_ids": [
+   175,
+   166,
+   171,
+   177
+  ],
+  "pay_signal": "Bought Swiss Army Meter a few days ago and is asking for more features (175). Says the JB KeyFinder interface is too poor to use often (175).",
+  "product_idea": "Build it: a slim M4L device combining key/scale detection, LUFS, low-end mono check and a correlation meter, styled for a narrow device-chain footprint. Amir would use it in his own mixing and mastering.",
+  "build_weeks": 3,
+  "fit_for_us": 5,
+  "known_competitors": "Noir Labs Swiss Army Meter, JB KeyFinder, Mixed In Key, Ableton 12 scale tools",
+  "check_next": "Test how accurate Max-native key detection is on dark disco/EBM loops, and check pricing and reviews of Swiss Army Meter on its store."
+ },
+ {
+  "name": "Genre-specific EBM / dark disco racks and project files",
+  "pain": "EBM and dark-electro producers say there is a huge lack of focused teaching and tools. They want ready racks and project files that open with the devices they actually own.",
+  "who_pays": "Hobby and semi-pro EBM, dark disco and acid producers using Ableton",
+  "evidence_ids": [
+   153,
+   154,
+   156,
+   161,
+   163,
+   136,
+   137,
+   139
+  ],
+  "pay_signal": "Studio Brootle sells EBM racks with discount codes (153). Viewers value free project files (139). One viewer asks for files that work with Operator because they lack Wavetable (137).",
+  "product_idea": "Build it: an Inch of Shadow pack of EBM bass, dark disco and coldwave racks built only on Live Standard stock devices, plus one stem-ready project file. Sell it on Gumroad or Bandcamp. Amir already makes these sounds himself.",
+  "build_weeks": 2,
+  "fit_for_us": 5,
+  "known_competitors": "Studio Brootle racks, Loopmasters/Black Octopus EBM packs, Patreon project-file channels",
+  "check_next": "Look at Studio Brootle's pricing and sales signals, and check which edition of Live (Intro, Standard or Suite) most buyers own."
+ },
+ {
+  "name": "Arrangement guidance and templates for EBM / dark dance tracks",
+  "pain": "Producers get stuck turning loops into finished EBM tracks. They ask specifically for arrangement tips and full start-to-finish walkthroughs.",
+  "who_pays": "Intermediate EBM and dark electro producers",
+  "evidence_ids": [
+   151,
+   154,
+   156,
+   176
+  ],
+  "pay_signal": "The demand is explicit, but the pay signal is indirect: viewers ask for more videos (156) and arrangement-extension content (176). No one states a price.",
+  "product_idea": "Build it: arrangement templates with locators, plus annotated structure maps of reference-style tracks, sold as an add-on to the racks pack. Use it: Ableton's arrangement extension for the scaffolding.",
+  "build_weeks": 2,
+  "fit_for_us": 4,
+  "known_competitors": "YouTube tutorial channels, generic techno arrangement templates on Loopmasters",
+  "check_next": "Run a small poll or post in EBM producer communities to see whether people would pay for templates on their own, without the racks."
+ },
+ {
+  "name": "Low-end, phase and club-mastering confidence check",
+  "pain": "Producers are unsure whether to cut lows on bass and kick, find phasing confusing, and want guidance on mastering hardware jams for a club system.",
+  "who_pays": "Hardware and DAW producers who mix and master their own club tracks",
+  "evidence_ids": [
+   118,
+   159,
+   160,
+   157
+  ],
+  "pay_signal": "Users already buy meter utilities (175). They ask directly for club-mastering videos (118) and phase tutorials (160).",
+  "product_idea": "Build it: an M4L or web 'club check' that flags kick/bass phase conflicts, sub mono issues, low-mid balance against genre references, and loudness for club playback. Amir can use it on his own masters.",
+  "build_weeks": 4,
+  "fit_for_us": 4,
+  "known_competitors": "Mastering The Mix (Bassroom, Levels), iZotope Tonal Balance, Voxengo Correlometer",
+  "check_next": "Compare what Bassroom and Levels already cover, and test whether a genre-reference target curve adds value for dark disco/EBM."
+ },
+ {
+  "name": "Elektron kits and live-set mute planning",
+  "pain": "Digitakt users look for ready kits and preset pools, are confused by sidechain-track setups, and plan pattern-mute transitions on paper before live sets.",
+  "who_pays": "Elektron owners (Digitakt II, Syntakt, Tonverk) playing live",
+  "evidence_ids": [
+   105,
+   114,
+   115,
+   125,
+   131,
+   112
+  ],
+  "pay_signal": "Users join a creator's Patreon (111) and buy multiple Elektron boxes (112). They ask whether kits are self-made or found online (105). The pay signal for kits themselves is moderate.",
+  "product_idea": "Build it: Digitakt II dark disco/EBM kit packs, plus a free web 'mute map' planner for pattern-to-pattern transitions that works as a lead magnet. Use it only if Amir plays Elektron hardware live.",
+  "build_weeks": 2,
+  "fit_for_us": 3,
+  "known_competitors": "Elektron sound packs, Samples From Mars, Patreon kit sellers",
+  "check_next": "Check Elektron sound-pack prices and whether Digitakt II kit packs sell for dark genres specifically."
+ },
+ {
+  "name": "Acid 303 lines with stock or free tools",
+  "pain": "Producers want a classic 303 acid sound without the hardware. They recommend free VSTs and want acid project files built on stock Ableton devices like Operator.",
+  "who_pays": "Acid techno and electro producers in Ableton",
+  "evidence_ids": [
+   134,
+   135,
+   137,
+   138,
+   141
+  ],
+  "pay_signal": "Weak. One user bought an MC-303 to get back into acid (141). Stock-device project files are requested (137). Most cited tools are free (134).",
+  "product_idea": "Build it: an M4L acid pattern generator with slide/accent randomisation and a scale lock, bundled with Operator-based 303 racks. Amir would use it for his own acid parts.",
+  "build_weeks": 3,
+  "fit_for_us": 4,
+  "known_competitors": "Phoscyon, ABL3, Dolphin (free), the various existing M4L acid sequencers",
+  "check_next": "Count existing M4L acid sequencers on maxforlive.com and check prices and reviews to find a gap."
+ },
+ {
+  "name": "Preset and device organisation in the DAW",
+  "pain": "Navigating presets is a headache in paid synths, downloaded patches often fail to open, and Ableton users compare paid launchers to find better folder and tab organisation.",
+  "who_pays": "Ableton users with large preset and device libraries",
+  "evidence_ids": [
+   69,
+   50,
+   168
+  ],
+  "pay_signal": "A user compares two paid launchers, ANFIL and Quick Launcher, and chose ANFIL partly because it is half the price (168). Another complains about expensive preset packs while the UI stays unfixed (69).",
+  "product_idea": "Use it: ANFIL or Quick Launcher. Build it: a tagging and favourites browser for racks and presets as an M4L device or Live extension. This only makes sense if the existing options fall short.",
+  "build_weeks": 4,
+  "fit_for_us": 3,
+  "known_competitors": "ANFIL, Quick Launcher, Live 12 tags and collections",
+  "check_next": "Try ANFIL against Live 12's built-in tags to see if any gap remains."
+ },
+ {
+  "name": "AUv3 host sync, MIDI mapping and footswitch control utilities",
+  "pain": "On iOS, transport restarts don't reset sequencers, MIDI clock doesn't track, mappings collide across plugin instances, and there is no exclusive channel switching from a footswitch or custom virtual controls.",
+  "who_pays": "iPad producers using AUM, Koala and AUv3 hosts with hardware",
+  "evidence_ids": [
+   3,
+   6,
+   29,
+   30,
+   32
+  ],
+  "pay_signal": "These users paid around $20 for AUM and still hit the limits (33, 35). They write detailed feature requests from professional use (6, 32).",
+  "product_idea": "Use it: Mozaic or StreamByter scripts, or Loopy Pro. Build it: a small AUv3 MIDI utility for exclusive solo, transport reset and controls. This is outside Amir's main workflow.",
+  "build_weeks": 6,
+  "fit_for_us": 2,
+  "known_competitors": "Mozaic, StreamByter, MIDI Route, Loopy Pro",
+  "check_next": "Search Audiobus forum threads for existing Mozaic scripts that already solve exclusive switching and transport reset."
+ },
+ {
+  "name": "Phone idea capture that reliably moves into the main studio",
+  "pain": "Producers start ideas on the train in mobile apps but hit missing step entry, missing voice-memo import, very short sample previews and unreliable sync to their desktop setup.",
+  "who_pays": "Producers who sketch on phone and finish in Ableton or on an MPC",
+  "evidence_ids": [
+   9,
+   13,
+   17,
+   24,
+   25,
+   11,
+   14
+  ],
+  "pay_signal": "Paid Ableton Note users complain about missing features and ask for refunds (26). One user starts 90% of ideas in a mobile app (9).",
+  "product_idea": "Use it: Koala or Ableton Note with manual export. Build it is hard: a full mobile app is too big. A small web tool that turns voice memos into tempo-tagged clips could be feasible.",
+  "build_weeks": 5,
+  "fit_for_us": 2,
+  "known_competitors": "Ableton Note, Koala, Loopy Pro, BandLab, Logic Remote/GarageBand",
+  "check_next": "Check whether Amir himself sketches on his phone, and test how well voice-memo-to-MIDI tools handle hummed bass and vocal ideas."
+ }
+]

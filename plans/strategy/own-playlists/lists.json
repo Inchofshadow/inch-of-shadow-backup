@@ -1,0 +1,2971 @@
+{
+ "lists": {
+  "dark-dream-pop": [
+   {
+    "act": "Ruby Haunt",
+    "song": "Desire",
+    "year": "2015",
+    "id": "6mcfZIZhkEmNkh2ezmecvb",
+    "known": false,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "The Radio Dept.",
+    "song": "Strange Things Will Happen",
+    "year": "2004",
+    "id": "1eOfirkC7FIVqcPtO5r5Df",
+    "known": false,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "Day Wave",
+    "song": "Where Do You Go",
+    "year": "2021",
+    "id": "6fFV8yGBRnXRYkXDzXLgQG",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Foxes In Fiction",
+    "song": "Ontario Gothic",
+    "year": "2014",
+    "id": "3Sq4Op2zmLwjTMLv5lSR28",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Launder",
+    "song": "Annie Blue",
+    "year": "2018",
+    "id": "2CL9DIH08V6ZrpsmDMcZxM",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Men I Trust",
+    "song": "Show Me How",
+    "year": "2018",
+    "id": "75IQVo8hqI1iwVZyvkN2VT",
+    "known": true,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "dreampop",
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Tanukichan",
+    "song": "It Gets Easier",
+    "year": "2024",
+    "id": "1MQEKSXSTGvm88qIkx4b83",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Cryogeyser",
+    "song": "Leach",
+    "year": "2019",
+    "id": "4JCPc8nCOMCbtonSM9O7Dy",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Drug Store Romeos",
+    "song": "Wondrous Place",
+    "year": "2022",
+    "id": "0oXJQ8CyDcQJXASZiCSNGa",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Beach Fossils",
+    "song": "Down the Line",
+    "year": "2017",
+    "id": "05ZUxHiGT7VR6ShJjhwJxn",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Far Caspian",
+    "song": "Let's Go Outside",
+    "year": "2018",
+    "id": "7bKflYjDNza5uPgfGhC4lC",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Jaguar Sun",
+    "song": "Forever and More",
+    "year": "2019",
+    "id": "1xhkbc481N3PiE28jj4pmN",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "she's green",
+    "song": "graze",
+    "year": "2025",
+    "id": "1nud9LcFASdfF0aXdBWu8Q",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "DIIV",
+    "song": "Dare Me",
+    "year": "2026",
+    "id": "7hXHa6zkI2g4UEe5LEN3fE",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Tokyo Tea Room",
+    "song": "Tell Me How",
+    "year": "2025",
+    "id": "051DhNFTui0IItRIRL5Mvj",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Vansire",
+    "song": "The Latter Teens",
+    "year": "2020",
+    "id": "6qr6qpP9J9YBBYsVmJFd5c",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "CASTLEBEAT",
+    "song": "Looking For Something",
+    "year": "2022",
+    "id": "3igEfREloyWh3Y8m4cS8QB",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Cigarettes After Sex",
+    "song": "Nothing's Gonna Hurt You Baby",
+    "year": "2012",
+    "id": "3W7KHojYGgYaoX9ogKO9hU",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Cathedral Bells",
+    "song": "Dayflower",
+    "year": "2021",
+    "id": "7xYQZUWkPOlo7yYqQLdjPc",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "COOL HEAT",
+    "song": "Not The Same",
+    "year": "2026",
+    "id": "4zPtlu0OmsHJHauw43DPJV",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Found Space",
+    "song": "Turning Over a New Leaf",
+    "year": "2024",
+    "id": "1ixXNc8iCkRniJhICf9xpy",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Japanese Breakfast",
+    "song": "Be Sweet",
+    "year": "2021",
+    "id": "0dpyzcT3RMNNSd2xKBf35I",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Hibou",
+    "song": "As Always",
+    "year": "2019",
+    "id": "5z3sCPq43HaareGBJzJKZo",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "No Vacation",
+    "song": "Yam Yam",
+    "year": "2017",
+    "id": "0cM751o5JLWKvlskFhAlo2",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Sonia Gadhia",
+    "song": "Prism",
+    "year": "2025",
+    "id": "1vI66nucJlOmt0MExFHmn3",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Lower Dens",
+    "song": "Brains",
+    "year": "2012",
+    "id": "3ww9gVoQ48FTEgYKgkVbBf",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Dream, Ivory",
+    "song": "welcome and goodbye",
+    "year": "2018",
+    "id": "00RLNHc2jkEjUoCUlFgPVT",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Fazerdaze",
+    "song": "Lucky Girl",
+    "year": "2017",
+    "id": "5eEXenmmeqBnXqVTbdyGNI",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Fog Lake",
+    "song": "Catacombs",
+    "year": "2021",
+    "id": "0BmIi2KQJGJxx4nsiZilfu",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Real Estate",
+    "song": "It's Real",
+    "year": "2011",
+    "id": "1K9YlxsaqEDqTaGHOdPVRJ",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Asobi Seksu",
+    "song": "Thursday",
+    "year": "2006",
+    "id": "3DiCOFDPnyUIU03qdmURN0",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Black Belt Eagle Scout",
+    "song": "Soft Stud",
+    "year": "2018",
+    "id": "7lC4mFmC4yHqoGmWCl6hwk",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "BRONCHO",
+    "song": "Get in My Car",
+    "year": "2018",
+    "id": "5EMrRVZBUnGkpgkuzyfoqW",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Washed Out",
+    "song": "Amor Fati",
+    "year": "2011",
+    "id": "4XYxBgTd33PjJeiXnwVLwL",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "dreampop-shoegaze",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Brothertiger",
+    "song": "This Must Be the Place (Naive Melody)",
+    "year": "2014",
+    "id": "0oXsSXaICwrpFlPa3kZ4O2",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Cemeteries",
+    "song": "Sodus",
+    "year": "2015",
+    "id": "7aLY6B54haJSNbcu5vM8r1",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "CQ Wrestling",
+    "song": "The Rift",
+    "year": "2020",
+    "id": "3vUHrmHxjsngAXKvxRJ6nc",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Cults",
+    "song": "Gilded Lily",
+    "year": "2022",
+    "id": "3Z0qLOS0cqWKPHXkbTXmNF",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Craft Spells",
+    "song": "Our Park By Night",
+    "year": "2015",
+    "id": "7IiwRpJlubcfPQDi35mKt2",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "deary",
+    "song": "Blue Ribbon",
+    "year": "2026",
+    "id": "75w3nkenr61vGPG0GUqoEz",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Divine Sweater",
+    "song": "I Knew You Better",
+    "year": "2021",
+    "id": "5mRmgO9FPE1F9FSqKvzVtw",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Still Corners",
+    "song": "Far Rider",
+    "year": "2022",
+    "id": "3xVLARLWM40eEePrgyuKn6",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Dreams We've Had",
+    "song": "Perfectly Out Of Place",
+    "year": "2019",
+    "id": "5jtbhF7zGZR4YRMxhLV4V8",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Ea Othilde",
+    "song": "Florence",
+    "year": "2026",
+    "id": "4vNf1qqBHno9dM6PcgVBHj",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Echo Lake",
+    "song": "Waves",
+    "year": "2015",
+    "id": "3AgYsaL3sM226DIJEJWY8G",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "The Marías",
+    "song": "No One Noticed",
+    "year": "2024",
+    "id": "3siwsiaEoU4Kuuc9WKMUy5",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Film School",
+    "song": "Crushin",
+    "year": "2018",
+    "id": "7zycM9Qcin9tyU4xB0Jj3I",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "FLOOR CRY",
+    "song": "Happy Together",
+    "year": "2018",
+    "id": "18ddEEUakSawjPxXMxN4Ml",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Frankie Rose",
+    "song": "Pair Of Wings",
+    "year": "2024",
+    "id": "5iKQKAN2yQT0ls10IhFVS5",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "trentemøller",
+    "song": "Take Me Into Your Skin",
+    "year": "2006",
+    "id": "45b6CK69TpYsaaRz8XLNpM",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "dreampop",
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Gardens & Villa",
+    "song": "Black Hills",
+    "year": "2011",
+    "id": "0yGPurznh6Yvwm4uLzSGuB",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Holy Motors",
+    "song": "Honeymooning",
+    "year": "2018",
+    "id": "4UHy17Ftkl0xQIP3l00fPx",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "HOUNDSds",
+    "song": "Conduct 2",
+    "year": "2013",
+    "id": "4jXk0iIhcLulPYZ5HU2K8P",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Alvvays",
+    "song": "Archie, Marry Me",
+    "year": "2014",
+    "id": "5GAB1X0AJq2EZjxXP9zMFt",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Husbands",
+    "song": "You, Me, Cellphones",
+    "year": "2013",
+    "id": "1MGgMHOctupULVzZajQyjS",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Hush Valley",
+    "song": "To You, By You",
+    "year": "2024",
+    "id": "784ZfsRqz6wVWRnY2Nae56",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Inner Wave",
+    "song": "Take 3",
+    "year": "2021",
+    "id": "6PnOrZaQR29E7Y5KPuSYUn",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Turnover",
+    "song": "Dizzy On the Comedown",
+    "year": "2015",
+    "id": "3vkj94FiLgUz3ysZcmIXPx",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Kelly No Brakes",
+    "song": "Kelly",
+    "year": "2026",
+    "id": "5zg2SLq4J1w0y7n9TWP8s4",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Made In Japan",
+    "song": "Instant Hit",
+    "year": "2016",
+    "id": "7w2OUZJxahZT14MHrOuEr5",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   }
+  ],
+  "new-darkwave": [
+   {
+    "act": "R. Missing",
+    "song": "New Present City",
+    "year": "2026",
+    "id": "2AmPrYVqoxdlG9SPpzOEUL",
+    "known": false,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "The Cure",
+    "song": "A Forest",
+    "year": "1980",
+    "id": "00Amd2EiGo17YoZyOjk3VV",
+    "known": true,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "Rendez Vous",
+    "song": "Distance",
+    "year": "2016",
+    "id": "7eiC7fCOH73X1lpeFuuIef",
+    "known": false,
+    "ref": false,
+    "score": 6.0,
+    "lists": [
+     "80s-dark-wave",
+     "cold-signal",
+     "post-punk-dream",
+     "post-punk-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Casket Cassette",
+    "song": "Kiss Me Awake",
+    "year": "2026",
+    "id": "3u3M53M75c0YADQ03hgtZw",
+    "known": false,
+    "ref": false,
+    "score": 6.0,
+    "lists": [
+     "cold-signal",
+     "modern-new-wave",
+     "modern-synthpop",
+     "post-punk-dream",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Buzz Kull",
+    "song": "Into the Void",
+    "year": "2017",
+    "id": "6gounPqYOVyM8cMqYk3YeT",
+    "known": false,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "hedrick",
+     "post-punk-dream",
+     "post-punk-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Boy Harsher",
+    "song": "Hard Beat",
+    "year": "2026",
+    "id": "5PE9c9ubXE1TeU4S2DlTZ5",
+    "known": true,
+    "ref": false,
+    "score": 9.0,
+    "lists": [
+     "80s-dark-wave",
+     "cold-signal",
+     "modern-new-wave",
+     "modern-synthpop",
+     "post-punk-dream",
+     "post-punk-wave",
+     "romantic-goth",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Vioflesh",
+    "song": "Inmortal",
+    "year": "2026",
+    "id": "1nugIeJGA1sNTGiYktPoxb",
+    "known": false,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "cold-signal",
+     "modern-new-wave",
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Horse Vision",
+    "song": "Proud Of Me",
+    "year": "2026",
+    "id": "6yOCbu1kRjLxoABaN5N6Ov",
+    "known": false,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "all-new-indie",
+     "irl-angel"
+    ]
+   },
+   {
+    "act": "Midwife",
+    "song": "Autoluminescent",
+    "year": "2024",
+    "id": "3Sl2z4TkK0lYJiMB7kXnz6",
+    "known": false,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "all-new-indie",
+     "irl-angel"
+    ]
+   },
+   {
+    "act": "She Past Away",
+    "song": "Mizantrop",
+    "year": "2026",
+    "id": "2cRdX6mRkBRFOnM050fQa9",
+    "known": true,
+    "ref": false,
+    "score": 6.0,
+    "lists": [
+     "anna-st-ortiz",
+     "cold-signal",
+     "post-punk-dream",
+     "post-punk-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "French Police",
+    "song": "FRENCH TIPS",
+    "year": "2025",
+    "id": "2XvsjccIW6F1ZHRcc8rxdU",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-dream",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "ACTORS",
+    "song": "Post Traumatic Love",
+    "year": "2022",
+    "id": "1cRSQdnN1TZ6jQ5tuf2yu7",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "modern-new-wave",
+     "post-punk-dream",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Balduvian Bears",
+    "song": "Lamentations",
+    "year": "2026",
+    "id": "4y8etInTYy5ShbojdKOGa4",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "cold-signal",
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Joy Division",
+    "song": "Love Will Tear Us Apart",
+    "year": "2008",
+    "id": "2JO3HwMRPeya8bXbtbyPcf",
+    "known": true,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "80s-dark-wave",
+     "anna-st-ortiz",
+     "post-punk-dream",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Kontravoid",
+    "song": "Without",
+    "year": "2026",
+    "id": "6w778OZtLVwd6ncNcZ7vvK",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "80s-dark-wave",
+     "cold-signal",
+     "modern-new-wave",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "The Spoiled",
+    "song": "Love Is Pain",
+    "year": "2025",
+    "id": "0n8jkvZ7LtRh4B846yC1nc",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "modern-new-wave",
+     "post-punk-dream",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "DECEITS",
+    "song": "Please, Wake Up",
+    "year": "2025",
+    "id": "5uaDveMzUmS4Pso3eJTbT4",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-dream",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Ethel Cain",
+    "song": "Punish II",
+    "year": "2026",
+    "id": "7rLOWKi53xGQhlUSZYDy42",
+    "known": true,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "all-new-indie",
+     "irl-angel"
+    ]
+   },
+   {
+    "act": "Echoberyl",
+    "song": "Weird Boy",
+    "year": "2024",
+    "id": "7Lj0w3kS0iJsmiNAEPzXsJ",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "modern-new-wave",
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Male Tears",
+    "song": "Hit Me",
+    "year": "2021",
+    "id": "3h7kHYAyGJfuRYlExGlFMa",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Jay Wires",
+    "song": "Wheel",
+    "year": "2026",
+    "id": "1B4u6hM68By9MaAFzhnw4u",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "modern-new-wave",
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "yeule",
+    "song": "Click",
+    "year": "2026",
+    "id": "4LqTXIGuJSEyj3ndM9ttsD",
+    "known": true,
+    "ref": false,
+    "score": 5.0,
+    "lists": [
+     "all-new-indie",
+     "irl-angel"
+    ]
+   },
+   {
+    "act": "Mackeeper",
+    "song": "Amazing Grace",
+    "year": "2026",
+    "id": "7wdVWU0mWfXieiORD0PNh6",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "After Louise",
+    "song": "Big Ideas",
+    "year": "2026",
+    "id": "2RtBuwRZCLyTsYdMHBb58C",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "Chloe Saavedra",
+    "song": "Haunt Me",
+    "year": "2026",
+    "id": "4w4RKlbtqzwp3tF0zmdw97",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "Siouxsie and the Banshees",
+    "song": "The Passenger",
+    "year": "1987",
+    "id": "6EZDbjz2X5XzgIZCtbsrXh",
+    "known": true,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "80s-dark-wave",
+     "anna-st-ortiz",
+     "post-punk-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Eilish Constance",
+    "song": "New York baby",
+    "year": "2026",
+    "id": "4TcagcYHZvgTdXdvpSRU84",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "mer marcum",
+    "song": "You'd Like it if I Did",
+    "year": "2026",
+    "id": "5AUJ5hvPAHF2OW0FSE1mmV",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "Oxis",
+    "song": "Sawfish",
+    "year": "2026",
+    "id": "3V7w0wuHTcTXJtMvC3Nq9e",
+    "known": false,
+    "ref": false,
+    "score": 4.0,
+    "lists": [
+     "all-new-indie",
+     "compact-cassette"
+    ]
+   },
+   {
+    "act": "Molchat Doma",
+    "song": "Судно (Борис Рыжий)",
+    "year": "2018",
+    "id": "1SHB1hp6267UK9bJQUxYvO",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "80s-dark-wave",
+     "cold-signal",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Color Theory",
+    "song": "Before the Afterthought",
+    "year": "2026",
+    "id": "60pa5V0Iy80GPLN6WhzYNt",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "2DCAT",
+    "song": "Love and Life",
+    "year": "2020",
+    "id": "511uiewHEw2UGKEPj7Xxc8",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "BLACKBOOK",
+    "song": "Slowlove",
+    "year": "2022",
+    "id": "2yrOCoZHYchtADkltlo5rY",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Depeche Mode",
+    "song": "Enjoy the Silence",
+    "year": "1998",
+    "id": "6WK9dVrRABMkUXFLNlgWFh",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "80s-dark-wave",
+     "anna-st-ortiz",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Blood Rave",
+    "song": "Ghost in the Wind",
+    "year": "2026",
+    "id": "00QRtkI9roQ5QQQvo4V7t4",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "post-punk-dream",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Dionnysuss",
+    "song": "Scars",
+    "year": "2024",
+    "id": "2Ohgdwzy5DGcvzRLJKUN5O",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-wave",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Frozen Plasma",
+    "song": "Why Don't You Go",
+    "year": "2026",
+    "id": "6aSrW2OouYZXp0twk4xT7a",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Clan of Xymox",
+    "song": "A Forest",
+    "year": "2012",
+    "id": "1yrSRBixSBiXlQt1uZ5ZwV",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "anna-st-ortiz",
+     "modern-new-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Carrellee",
+    "song": "Captain",
+    "year": "2025",
+    "id": "5gr1RlTm7pv60h6XY3Wfof",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Declaration",
+    "song": "Burden",
+    "year": "2026",
+    "id": "5ryJtWFFYyFB2hMggAMMjd",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Emmon",
+    "song": "Machines",
+    "year": "2022",
+    "id": "0jMMKg6hPpRNqGea8BEz75",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Bauhaus",
+    "song": "Bite My Hip",
+    "year": "2018",
+    "id": "0pLkzqxSvANeRdX3zxsHeJ",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "80s-dark-wave",
+     "anna-st-ortiz",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Fragrance",
+    "song": "Sharon's Dive",
+    "year": "2026",
+    "id": "0RleOElvGTBglf5o0qOdUx",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Houses of Heaven",
+    "song": "Liaison",
+    "year": "2026",
+    "id": "6OW0qg9XfZIh0MBhFsEBVI",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "new-synthpop",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "In Atlas",
+    "song": "History Is Memory",
+    "year": "2026",
+    "id": "1jlVFMHkpuvbiuRC8yH78y",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Chelsea Wolfe",
+    "song": "Death Is Not The End",
+    "year": "2026",
+    "id": "5C0QxQX44FdZNr6v44QWGL",
+    "known": true,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "anna-st-ortiz",
+     "cold-signal",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Mass Minor",
+    "song": "Always Honesty",
+    "year": "2026",
+    "id": "1u63fRwhjEoEs0qqnj2uw8",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Midi Memory",
+    "song": "nocturne shadow",
+    "year": "2026",
+    "id": "2tzWhR664v2ANexgHudqCY",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Missing Words",
+    "song": "Lately",
+    "year": "2026",
+    "id": "0827oyztke8S1eTa15OlEN",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Nürnberg",
+    "song": "Žorstka",
+    "year": "2018",
+    "id": "6rt95RTSYtqYGpGzarreji",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-dream"
+    ]
+   },
+   {
+    "act": "Tania Cassette",
+    "song": "The Flame",
+    "year": "2026",
+    "id": "35LOzAkAPPz7Bn3hIP0yHe",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "compact-cassette",
+     "modern-new-wave",
+     "modern-synthpop"
+    ]
+   },
+   {
+    "act": "Tempers",
+    "song": "Who Says",
+    "year": "2026",
+    "id": "000p6bRXjLRLJXYhqGNKgZ",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "post-punk-dream"
+    ]
+   },
+   {
+    "act": "Vandal Moon",
+    "song": "Poison Cigarettes",
+    "year": "2026",
+    "id": "1SpjrvNKAvcVyaTdOZKWhd",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Corbeau Hangs",
+    "song": "Modular",
+    "year": "2025",
+    "id": "6GxT5TyL637irJiea2b4Sp",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-wave",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Modele",
+    "song": "In Death",
+    "year": "2026",
+    "id": "5ThdtwqYbVdyL1DoDlZ59n",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Pink Turns Blue",
+    "song": "Walking on both Sides",
+    "year": "1987",
+    "id": "5rgDxInkX1WQJNUA7RASwi",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "post-punk-dream",
+     "romantic-goth"
+    ]
+   },
+   {
+    "act": "Twin Ritual",
+    "song": "Move to the Music",
+    "year": "2026",
+    "id": "0ygbRDDwwlBOVcn0KNsIUI",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "new-synthpop",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "BetaBlueX",
+    "song": "Kiss Me Slowly",
+    "year": "2026",
+    "id": "4lelhKiuUkMz9sf9zIImZN",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Blind Delon",
+    "song": "House Of Self-Undoing",
+    "year": "2026",
+    "id": "4tA9db50Jp8rNwG3gyHZ5r",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "post-punk-dream",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Breathes With Gills",
+    "song": "One More Scar",
+    "year": "2026",
+    "id": "78fOsqMYOgmOLRxfLxIzoQ",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   }
+  ],
+  "witch-house": [
+   {
+    "act": "Crystal Castles",
+    "song": "Kerosene",
+    "year": "2012",
+    "id": "2K70ZV0Ls65Kkj0WUEfHlz",
+    "known": true,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "Sidewalks and Skeletons",
+    "song": "Goth",
+    "year": "2015",
+    "id": "0uMZbmAAgOhdMrv25iPEH6",
+    "known": true,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "WEB",
+    "song": "You're Talking Bullets",
+    "year": "2025",
+    "id": "4gotB92g5OxhvWbiD0o33i",
+    "known": false,
+    "ref": true,
+    "score": 0,
+    "lists": []
+   },
+   {
+    "act": "Mareux",
+    "song": "The Perfect Girl",
+    "year": "2021",
+    "id": "5RBOcBpJXaNnHCGViJmYhh",
+    "known": false,
+    "ref": false,
+    "score": 42.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "cyberpunk-vibes",
+     "darkwave",
+     "gothic-house-music",
+     "hedrick",
+     "post-punk-wave",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Pastel Ghost",
+    "song": "When You Sleep",
+    "year": "2024",
+    "id": "1hbciWy4syeBJeWubluRoX",
+    "known": false,
+    "ref": false,
+    "score": 42.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "cyberpunk-vibes",
+     "forestspirits-ethereal",
+     "gothic-house-music",
+     "hedrick",
+     "post-punk-wave",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me",
+     "white-monster-effect",
+     "witch-house"
+    ]
+   },
+   {
+    "act": "Crim3s",
+    "song": "Lost",
+    "year": "2013",
+    "id": "3xd4GVGAuzJGdVZLEKvWea",
+    "known": false,
+    "ref": false,
+    "score": 25.0,
+    "lists": [
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "forestspirits-ethereal",
+     "goth-warehouse-rave",
+     "gothic-house-music",
+     "songs-like-genesis",
+     "thoustra-kiss-me",
+     "witch-house",
+     "witch-house-sami",
+     "witchhouse-darktrap"
+    ]
+   },
+   {
+    "act": "Mr.Kitty",
+    "song": "After Dark",
+    "year": "2014",
+    "id": "2LKOHdMsL0K9KwcPRlJK2v",
+    "known": true,
+    "ref": false,
+    "score": 30.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "cyberpunk-vibes",
+     "gothic-house-music",
+     "hedrick",
+     "thoustra-kiss-me",
+     "white-monster-effect",
+     "witch-house-sami"
+    ]
+   },
+   {
+    "act": "Goo Munday",
+    "song": "Real Time",
+    "year": "2025",
+    "id": "6XZtvy87YxmnMvrzDHhPjh",
+    "known": false,
+    "ref": false,
+    "score": 25.0,
+    "lists": [
+     "blade-runner-vibes-ir",
+     "cyberpunk-vibes",
+     "darkwave",
+     "forestspirits-ethereal",
+     "gothic-house-music",
+     "pov-cyberpunk-city",
+     "thoustra-kiss-me",
+     "untitled-burial",
+     "witch-house"
+    ]
+   },
+   {
+    "act": "Portwave",
+    "song": "Shadow Lady",
+    "year": "2014",
+    "id": "4yx91SkOX4OWjUmhEj4rDl",
+    "known": false,
+    "ref": false,
+    "score": 24.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "cc-type-beat",
+     "cyberpunk-vibes",
+     "darkwave",
+     "pov-cyberpunk-city",
+     "witch-house-sami"
+    ]
+   },
+   {
+    "act": "akiaura",
+    "song": "Deathwish",
+    "year": "2025",
+    "id": "5bCIZEh1zBUnVQO8TqoqSc",
+    "known": false,
+    "ref": false,
+    "score": 23.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "gothic-house-music",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "MGMT",
+    "song": "Kids",
+    "year": "2007",
+    "id": "1jJci4qxiYcOHhQR247rEU",
+    "known": true,
+    "ref": false,
+    "score": 27.0,
+    "lists": [
+     "80s-dark-wave",
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "cyberpunk-vibes",
+     "darkwave",
+     "indie-sleaze",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Home",
+    "song": "Resonance",
+    "year": "2014",
+    "id": "2NHkwSwm6C6eAX3z6xm7Uy",
+    "known": false,
+    "ref": false,
+    "score": 22.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "cyberpunk-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "LONOWN",
+    "song": "addiction",
+    "year": "2026",
+    "id": "2T3vYzsy7BuHDR8bhwxyIp",
+    "known": false,
+    "ref": false,
+    "score": 21.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "gothic-house-music",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "CASHFORGOLD",
+    "song": "Char",
+    "year": "2020",
+    "id": "6Q3tu7bZDiq5NZFuZgo7Ae",
+    "known": false,
+    "ref": false,
+    "score": 18.0,
+    "lists": [
+     "after-dark",
+     "crystal-castles-vibes",
+     "goth-warehouse-rave",
+     "gothic-house-music",
+     "hedrick",
+     "pov-cyberpunk-city",
+     "witch-house"
+    ]
+   },
+   {
+    "act": "Grimes",
+    "song": "KILLING GOD WITH COMPUTERS",
+    "year": "2026",
+    "id": "45wasIhGDIplDfMXXAaiEJ",
+    "known": true,
+    "ref": false,
+    "score": 26.0,
+    "lists": [
+     "80s-dark-wave",
+     "blade-runner-2049",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "gothic-house-music",
+     "indie-sleaze",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Autoerotique",
+    "song": "OTF",
+    "year": "2016",
+    "id": "5tY63ehp1vvuJHUjOLfkjP",
+    "known": false,
+    "ref": false,
+    "score": 17.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "VSN7",
+    "song": "Приворот",
+    "year": "2021",
+    "id": "5FEIQzXG0J0xEkNolFbgHu",
+    "known": false,
+    "ref": false,
+    "score": 17.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "goth-warehouse-rave",
+     "pov-cyberpunk-city",
+     "witch-house-sami"
+    ]
+   },
+   {
+    "act": "Brothel",
+    "song": "static damage.",
+    "year": "2026",
+    "id": "7fhjZLWKO1Lms8QxSGRVy1",
+    "known": false,
+    "ref": false,
+    "score": 16.0,
+    "lists": [
+     "after-dark",
+     "gothic-house-music",
+     "hedrick",
+     "pov-cyberpunk-city",
+     "untitled-burial",
+     "witch-house",
+     "witch-house-sami",
+     "witchhouse-darktrap"
+    ]
+   },
+   {
+    "act": "HEALTH",
+    "song": "NIGHTMARE",
+    "year": "2026",
+    "id": "3sz7nEH1eweg88MElOXHoa",
+    "known": true,
+    "ref": false,
+    "score": 21.0,
+    "lists": [
+     "after-dark",
+     "cc-type-beat",
+     "cyberpunk-vibes",
+     "darkwave-now",
+     "gothic-house-music",
+     "thoustra-kiss-me",
+     "witch-house"
+    ]
+   },
+   {
+    "act": "Lorn",
+    "song": "Acid Rain",
+    "year": "2015",
+    "id": "7pM9cLbrgRGX1hHElTX92m",
+    "known": false,
+    "ref": false,
+    "score": 16.0,
+    "lists": [
+     "blade-runner-2049",
+     "cyberpunk-vibes",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "DVRST",
+    "song": "Close Eyes",
+    "year": "2021",
+    "id": "3CLSHJv5aUROAN2vfOyCOh",
+    "known": false,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "blade-runner-2049",
+     "cc-type-beat",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "ThxSoMch",
+    "song": "KillingOnMyMind",
+    "year": "2026",
+    "id": "6bCYN6hUp2VPgSe80Gt4q3",
+    "known": false,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "darkwave",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "Lykke Li",
+    "song": "I Follow Rivers",
+    "year": "2011",
+    "id": "3WlVUkLgGYByiGj8gF4erq",
+    "known": true,
+    "ref": false,
+    "score": 20.0,
+    "lists": [
+     "cc-type-beat",
+     "cyberpunk-vibes",
+     "indie-sleaze",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Seekae",
+    "song": "Test & Recognise",
+    "year": "2014",
+    "id": "2AyouiqAr0MtEwlsD6eQkk",
+    "known": false,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "blindheart",
+    "song": "ethereal",
+    "year": "2026",
+    "id": "37qBVNmHvix7U2dGhaaPI1",
+    "known": false,
+    "ref": false,
+    "score": 14.0,
+    "lists": [
+     "blade-runner-2049",
+     "hedrick",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "juno",
+    "song": "Solitude",
+    "year": "2024",
+    "id": "6Q06JnZvvGpivyuLdD404e",
+    "known": false,
+    "ref": false,
+    "score": 14.0,
+    "lists": [
+     "blade-runner-2049",
+     "hedrick",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Kavinsky",
+    "song": "Nightcall",
+    "year": "2024",
+    "id": "2KejCKgm7l3uefW9cFt8cH",
+    "known": true,
+    "ref": false,
+    "score": 19.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-vibes-ir",
+     "crystal-castles-vibes",
+     "cyberpunk-vibes",
+     "darkwave",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Memo Boy",
+    "song": "Brian is the Most Beautiful",
+    "year": "2021",
+    "id": "2uSz9QqoJZsvi2QqgwDqqZ",
+    "known": false,
+    "ref": false,
+    "score": 14.0,
+    "lists": [
+     "blade-runner-2049",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "plenka",
+    "song": "Failure",
+    "year": "2026",
+    "id": "7F8EKJ1uLaMmzfhSNAQHIc",
+    "known": false,
+    "ref": false,
+    "score": 14.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "pathetic240px",
+    "song": "Dancing Nihilist",
+    "year": "2023",
+    "id": "0NDwFmgihsIRmkblqpI6BY",
+    "known": false,
+    "ref": false,
+    "score": 14.0,
+    "lists": [
+     "cc-type-beat",
+     "gothic-house-music",
+     "pov-cyberpunk-city",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Imogen Heap",
+    "song": "The Happy Song",
+    "year": "2016",
+    "id": "6snoOAATGyud5oaIT9gwws",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "indie-sleaze",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Asenssia",
+    "song": "Снова ты мне снишься",
+    "year": "2019",
+    "id": "6rzAisR3zCWJZoe5AZHQkF",
+    "known": false,
+    "ref": false,
+    "score": 13.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "pov-cyberpunk-city",
+     "witch-house-sami"
+    ]
+   },
+   {
+    "act": "Olya Holiday",
+    "song": "Fire",
+    "year": "2023",
+    "id": "0ZoWTmLbIN0cJBhlq5ZHSo",
+    "known": false,
+    "ref": false,
+    "score": 13.0,
+    "lists": [
+     "after-dark",
+     "gothic-house-music",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "my!lane",
+    "song": "This Feeling",
+    "year": "2021",
+    "id": "3vefdW0Zsk57Qn0qxXeVCI",
+    "known": false,
+    "ref": false,
+    "score": 13.0,
+    "lists": [
+     "after-dark",
+     "cc-type-beat",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "Clams Casino",
+    "song": "I'm God",
+    "year": "2020",
+    "id": "0FVuyC9RP5MACjp4lgU3qZ",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "indie-sleaze",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Vestron Vulture",
+    "song": "Judas Effect",
+    "year": "2020",
+    "id": "5ybk0RVtJLh63xcoMyLoTQ",
+    "known": false,
+    "ref": false,
+    "score": 13.0,
+    "lists": [
+     "after-dark",
+     "cyberpunk-vibes",
+     "hedrick"
+    ]
+   },
+   {
+    "act": "bow church",
+    "song": "Winter Falls",
+    "year": "2015",
+    "id": "1DHfCDZSrzqXoVW7ajPrUc",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "goth-warehouse-rave",
+     "gothic-house-music",
+     "witch-house",
+     "witch-house-sami",
+     "witchhouse-darktrap"
+    ]
+   },
+   {
+    "act": "Labyrinth Ear",
+    "song": "Snow White",
+    "year": "2024",
+    "id": "5i3fHWH9m9f59ffmA6cU9U",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "after-dark",
+     "crystal-castles-vibes",
+     "hedrick",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Snow Strippers",
+    "song": "So What If I'm A Freak",
+    "year": "2024",
+    "id": "2tRhu4ertbGFQPzq5rfqgd",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "forestspirits-ethereal",
+     "indie-sleaze",
+     "pov-cyberpunk-city",
+     "songs-like-genesis",
+     "thoustra-kiss-me",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "BARNACLE BOI",
+    "song": "Move On",
+    "year": "2025",
+    "id": "7Bw37KCDkEu4DY2kqRHDO4",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "after-dark",
+     "gothic-house-music",
+     "hedrick",
+     "pov-cyberpunk-city",
+     "witch-house"
+    ]
+   },
+   {
+    "act": "niteboi",
+    "song": "u.",
+    "year": "2017",
+    "id": "3bwIVaOlLSX4rInoLgB3uX",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "gothic-house-music",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "REDCHINAWAVE",
+    "song": "Не гори",
+    "year": "2026",
+    "id": "0gnngWfG0qqIhqCqzh6IQZ",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "M83",
+    "song": "Outro",
+    "year": "2011",
+    "id": "1s9i7W8zx7Nxx78MUIsvjV",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "cyberpunk-vibes",
+     "indie-sleaze"
+    ]
+   },
+   {
+    "act": "Rosa Walton",
+    "song": "Tell Me It's A Dream",
+    "year": "2026",
+    "id": "5regdMVPWTbIsRO7q7y59s",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "TOKYO ROSE",
+    "song": "GRIT",
+    "year": "2026",
+    "id": "6GBB6CjL6wg8IiI8WjsSVr",
+    "known": false,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "gothic-house-music"
+    ]
+   },
+   {
+    "act": "Perpetualll",
+    "song": "Ritual",
+    "year": "2025",
+    "id": "0uOsEbMsCI9qBgSqDSJ0OD",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "blade-runner-vibes-ir",
+     "darkwave",
+     "pov-cyberpunk-city",
+     "thoustra-kiss-me",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Flume",
+    "song": "Never Be Like You",
+    "year": "2016",
+    "id": "476j7IDRIDRvv1Xu71EVc8",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Blvck Ceiling",
+    "song": "Boats",
+    "year": "2026",
+    "id": "3DZXerGw3I8KpBlJ830fQY",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "goth-warehouse-rave",
+     "gothic-house-music",
+     "untitled-burial",
+     "witch-house-sami",
+     "witchhouse-darktrap"
+    ]
+   },
+   {
+    "act": "The Motion",
+    "song": "Static",
+    "year": "2025",
+    "id": "0O20mEKJKYAJRgknFj4NEt",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "songs-like-genesis",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Elita",
+    "song": "Sour Switchblade",
+    "year": "2021",
+    "id": "5efTda0aHZNWNB5srlwFmK",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "hedrick",
+     "pov-cyberpunk-city",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Machine Girl",
+    "song": "うずまき",
+    "year": "2017",
+    "id": "3UANIYGMJWzsFTKLWgDJIb",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Ezekiel",
+    "song": "help_urself",
+    "year": "2021",
+    "id": "1lethytswFEKkvfNIjdCC1",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "cc-type-beat",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "líue",
+    "song": "Suffer With Me",
+    "year": "2019",
+    "id": "3nfj9Fdbl30TvcZE9sU0Vx",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "after-dark",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "gothic-house-music",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Skeler",
+    "song": "For You",
+    "year": "2024",
+    "id": "230aqsx3uijNpsmFBoriYK",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "after-dark",
+     "gothic-house-music",
+     "pov-cyberpunk-city",
+     "witch-house-sami",
+     "witchhouse-darktrap"
+    ]
+   },
+   {
+    "act": "The Weeknd",
+    "song": "Timeless (feat Playboi Carti)",
+    "year": "2025",
+    "id": "0FIDCNYYjNvPVimz5icugS",
+    "known": true,
+    "ref": false,
+    "score": 15.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Maximum Love",
+    "song": "Calling on a Feeling",
+    "year": "2024",
+    "id": "7t7wrIuTEDYbjt6cPZMKVg",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "after-dark",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "Stiig",
+    "song": "Blue Loop",
+    "year": "2019",
+    "id": "5j0Bg0pl3V5bRVMShfCIHJ",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "after-dark",
+     "cyberpunk-vibes"
+    ]
+   },
+   {
+    "act": "The Toxic Avenger",
+    "song": "Make This Right",
+    "year": "2016",
+    "id": "7mSmt2yar5VUXZNBV4AnpE",
+    "known": false,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "hedrick"
+    ]
+   },
+   {
+    "act": "Com Truise",
+    "song": "4 Morant (Better Luck Next Time)",
+    "year": "2023",
+    "id": "3XOmSRuEEq7rK4XNzWQdyT",
+    "known": true,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Øneheart",
+    "song": "snowfall",
+    "year": "2022",
+    "id": "4xF4ZBGPZKxECeDFrqSAG4",
+    "known": false,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "pov-cyberpunk-city",
+     "white-monster-effect"
+    ]
+   }
+  ]
+ },
+ "reserve": {
+  "dark-dream-pop": [
+   {
+    "act": "Wild Nothing",
+    "song": "Chinatown",
+    "year": "2010",
+    "id": "5MpmUj1loMkDRFqRqcgd6H",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Grouper",
+    "song": "Poison Tree",
+    "year": "2008",
+    "id": "6Q5uDNuuFYa8ToL3CCoHPC",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Best Coast",
+    "song": "Little Saint Nick",
+    "year": "2019",
+    "id": "1YgtNMaefny7I9KJPa577i",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Blonde Redhead",
+    "song": "For the Damaged Coda",
+    "year": "2000",
+    "id": "6lvJDlBrtabJWiBlMTGxKs",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Crumb",
+    "song": "Locket",
+    "year": "2017",
+    "id": "2vfPsGhqMbqmhjMGQ52dYf",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Deerhunter",
+    "song": "Desire Lines",
+    "year": "2010",
+    "id": "34OYZJDVLJC0HS401190FN",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "my bloody valentine",
+    "song": "when you sleep",
+    "year": "1991",
+    "id": "2KylN9C0wNbzLgZNTG9oiU",
+    "known": true,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Marble Arch",
+    "song": "Instant Love",
+    "year": "2019",
+    "id": "3QdYYz4ytFyTsCaJI2k3wf",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Melted Toys",
+    "song": "Always",
+    "year": "2014",
+    "id": "1BXpnp0q07kPmBkMstG55s",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   },
+   {
+    "act": "Memoryhouse",
+    "song": "To The Lighthouse",
+    "year": "2011",
+    "id": "01QSBYTirR29euGFWaMxWX",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Mia Joy",
+    "song": "Circle",
+    "year": "2026",
+    "id": "0QW8MvDVCfKFp90B0Qvj5b",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "ethereal-indie-dreampop"
+    ]
+   },
+   {
+    "act": "Momma",
+    "song": "I Want You (Fever)",
+    "year": "2025",
+    "id": "1s2t8mpGkaar5VErp1xLqd",
+    "known": false,
+    "ref": false,
+    "score": 2.0,
+    "lists": [
+     "dreampop-shoegaze"
+    ]
+   }
+  ],
+  "new-darkwave": [
+   {
+    "act": "Computer Kill",
+    "song": "i think i'm going blind",
+    "year": "2026",
+    "id": "7EDTx1bCXoF0HFII9ci8WL",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "post-punk-dream",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "Cosmicity",
+    "song": "You Wonder",
+    "year": "2026",
+    "id": "5Fg7hWPxFLd3KoS9SnOmCU",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Danz CM",
+    "song": "Ruler of Nothing",
+    "year": "2026",
+    "id": "76Sa6udkBnSoP2a4I1mqRR",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Dayseeker",
+    "song": "Crawl Back To My Coffin",
+    "year": "2025",
+    "id": "7rhDDCVryx9frLUnXSgrZ5",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Dev Lemons",
+    "song": "let you",
+    "year": "2026",
+    "id": "42ft9mAcIe4HYTKnNahsY9",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "compact-cassette",
+     "irl-angel"
+    ]
+   },
+   {
+    "act": "Dr Chrispy",
+    "song": "Dreams Are Enough",
+    "year": "2026",
+    "id": "0b3JmqtbYNJMoJJR0yWyoL",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Dumaresq",
+    "song": "Give It All Away",
+    "year": "2026",
+    "id": "6jevxbWWJRpozrtpbNljMR",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Guerra Fría",
+    "song": "En Mi Tumba",
+    "year": "2024",
+    "id": "2qXfUujEzrEhyt5AfPPHX4",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "post-punk-wave",
+     "thoustra-kiss-me"
+    ]
+   },
+   {
+    "act": "ilsantino",
+    "song": "Still",
+    "year": "2026",
+    "id": "4FajgpCbQfstlNBYjIhkRf",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Keep Shelly In Athens",
+    "song": "2010",
+    "year": "2026",
+    "id": "4kL6RSuWkQosMYcdDjOM8h",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-new-wave",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Megan McDuffee",
+    "song": "The Cliffs",
+    "year": "2026",
+    "id": "1vLZkbdCxKOo36HkP3IfoM",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "cold-signal",
+     "new-synthpop"
+    ]
+   },
+   {
+    "act": "Minute Taker",
+    "song": "Losing Self-Control",
+    "year": "2026",
+    "id": "0QzZLBDTmDktAqaFGdYtnq",
+    "known": false,
+    "ref": false,
+    "score": 3.0,
+    "lists": [
+     "modern-synthpop",
+     "new-synthpop"
+    ]
+   }
+  ],
+  "witch-house": [
+   {
+    "act": "Isabel LaRosa",
+    "song": "Favorite",
+    "year": "2024",
+    "id": "3QJsSWa0Xo8MfaRn1gr4Be",
+    "known": true,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "gothic-house-music"
+    ]
+   },
+   {
+    "act": "New Order",
+    "song": "Blue Monday",
+    "year": "1987",
+    "id": "6hHc7Pks7wtBIW8Z6A0iFq",
+    "known": true,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "80s-dark-wave",
+     "cyberpunk-vibes",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Perturbator",
+    "song": "Future Club",
+    "year": "2014",
+    "id": "20ztml2STRF7Sq1UaBB6ox",
+    "known": true,
+    "ref": false,
+    "score": 12.0,
+    "lists": [
+     "cyberpunk-vibes",
+     "pov-cyberpunk-city"
+    ]
+   },
+   {
+    "act": "TV Girl",
+    "song": "Louise",
+    "year": "2014",
+    "id": "263KsGZODTZouh3RFGNaLX",
+    "known": true,
+    "ref": false,
+    "score": 11.0,
+    "lists": [
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "songs-like-genesis",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Phantogram",
+    "song": "When I'm Small",
+    "year": "2010",
+    "id": "3y1EzRl5UEQxxd1f6Bv2aN",
+    "known": true,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "blade-runner-vibes-ir",
+     "cc-type-beat",
+     "indie-sleaze",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Tame Impala",
+    "song": "Loser",
+    "year": "2025",
+    "id": "7bxaFZ1O3cHkgLKMsdC3xR",
+    "known": true,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "blade-runner-2049",
+     "songs-like-genesis"
+    ]
+   },
+   {
+    "act": "Eyedress",
+    "song": "Jealous",
+    "year": "2020",
+    "id": "0bhudMmr0XdtBOjFbjq8R0",
+    "known": true,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "after-dark",
+     "blade-runner-2049",
+     "cc-type-beat",
+     "crystal-castles-vibes"
+    ]
+   },
+   {
+    "act": "Lebanon Hanover",
+    "song": "Still Sad",
+    "year": "2026",
+    "id": "3X0YPYazmxvm1xTq4BB3Ae",
+    "known": true,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "80s-dark-wave",
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "darkwave",
+     "darkwave-now",
+     "post-punk-wave"
+    ]
+   },
+   {
+    "act": "Narvent",
+    "song": "Recall",
+    "year": "2026",
+    "id": "32H8ug3gbZiVz34u29WGMz",
+    "known": false,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "pov-cyberpunk-city",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "VØJ",
+    "song": "Memory Reboot",
+    "year": "2023",
+    "id": "1A7qPfbcyRVEdcZiwTFhZI",
+    "known": false,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "blade-runner-2049",
+     "blade-runner-vibes-ir",
+     "pov-cyberpunk-city",
+     "white-monster-effect"
+    ]
+   },
+   {
+    "act": "Ladytron",
+    "song": "Seventeen",
+    "year": "2002",
+    "id": "7qHMaeWBGykUXtoMQLkIC4",
+    "known": false,
+    "ref": false,
+    "score": 10.0,
+    "lists": [
+     "cc-type-beat",
+     "crystal-castles-vibes",
+     "songs-like-genesis"
+    ]
+   }
+  ]
+ }
+}

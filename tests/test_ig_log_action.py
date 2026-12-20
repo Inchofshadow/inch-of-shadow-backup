@@ -158,7 +158,7 @@ def test_gates_stop_on_pause(monkeypatch, tmp_path, capsys):
 
 def test_gates_stop_on_off_day_and_night(monkeypatch, tmp_path):
     _gate_env(monkeypatch, tmp_path)
-    assert ss.gates(now=_dt(2026, 9, 22, 15, 4, tzinfo=_B)) == 3  # Tuesday
+    assert ss.gates(now=_dt(2026, 9, 20, 15, 4, tzinfo=_B)) == 3  # Sunday (Tue/Thu are action days since 2026-12-16)
     assert ss.gates(now=_dt(2026, 9, 21, 23, 30, tzinfo=_B)) == 3  # at the 23:30 cutoff (Amir 2026-12-07, was 22:00)
     assert ss.gates(now=_dt(2026, 9, 21, 23, 29, tzinfo=_B)) == 0  # one minute before: still clear
 

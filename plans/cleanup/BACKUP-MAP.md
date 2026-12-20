@@ -20,7 +20,7 @@ Files with other people's emails, phones or handle lists. About 160 tracked file
 
 | Folder | Files with emails/phones | Biggest |
 |---|---|---|
-| scene_intelligence (SI data) | 14 + people lists | enriched_contacts 2.5 MB, engagement_log 1.7 MB, ig_target_list 1.2 MB, contact_index, sc/ig_follow_tracker, ig_enriched_contacts, raw_contacts, promotion_log, booking_targets, ig_follower_roster, label_tiers |
+| scene_intelligence (SI data) | 14 + people lists | enriched_contacts 2.5 MB, engagement_log 1.7 MB, ig_target_list 1.2 MB, contact_index, sc/ig_follow_tracker, ig_enriched_contacts, raw_contacts, promotion_log, booking_targets, ig_follower_roster, label_tiers, people/ (persons.json + sends.jsonl, System 116, 12-16: classed LOCKED, checked) |
 | scene_intelligence/backups (97 tracked) | 34 | old sweep copies |
 | plans/outreach-page | 55 | outreach research + batches |
 | plans (root) | 23 | sc-follow-contacts, sc-sweep, outreach-batches |

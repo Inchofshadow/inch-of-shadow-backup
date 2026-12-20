@@ -1,6 +1,6 @@
 """Pre-confirm flag for the scheduled IG session (added 2026-09-17).
 
-Why: the 15:00 scheduled routine waits for Amir's two confirms (pre-flight
+Why: the scheduled session routine (12:00 since 2026-12-16, was 15:00) waits for Amir's two confirms (pre-flight
 and after action #1) inside ITS OWN run window. Confirms typed in the
 normal chat never reach it -- on 2026-09-16 the run stalled four hours on
 the action-#1 confirm and ended with one click.
@@ -35,7 +35,7 @@ FLAG_PATH = SI_DIR / "ig_session_confirm.json"
 STANDING_PATH = SI_DIR / "ig_standing_confirm.json"
 BERLIN = ZoneInfo("Europe/Berlin")
 SCOPE = ["preflight", "action_1"]
-ACTION_DAYS = {0, 2, 4, 5}  # Mon Wed Fri Sat
+ACTION_DAYS = {0, 1, 2, 3, 4, 5}  # Mon to Sat (2026-12-16: +Tue +Thu; was {0, 2, 4, 5})
 
 
 def _now() -> datetime:

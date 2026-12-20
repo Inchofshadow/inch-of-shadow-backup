@@ -12,9 +12,9 @@ Checks:
      within MAX_SILENT_HOURS (default 30h -- the dispatcher logs every
      morning, run or skip, so >30h of silence means launchd died, the Mac
      slept through 09:30 repeatedly, or the script is crashing before _log).
-  2. Session cadence: on the evening of an action day (Mon/Wed/Fri/Sat),
+  2. Session cadence: on the evening of an action day (Mon/Tue/Wed/Thu/Fri/Sat),
      autonomy_state.json processed.ig should contain today or the scorecard
-     a row -- if the last processed session is > 4 days old, sessions have
+     a row -- if the last processed session is > MAX_SESSION_GAP_DAYS old, sessions have
      been silently failing (task disabled, permission-stalled, browser gone).
   3. Test suite: runs pytest -q (fast, ~0.5s). A red suite at night is a
      broken tool discovered before the morning dispatcher uses it.
@@ -36,8 +36,12 @@ REPO = SI_DIR.parent
 DISPATCH_LOG = REPO / "docs" / "reports" / "dispatch-log.md"
 STATE = SI_DIR / "autonomy_state.json"
 MAX_SILENT_HOURS = 30
-MAX_SESSION_GAP_DAYS = 4
-SESSION_DAYS = {"Monday", "Wednesday", "Friday", "Saturday"}
+# 2026-12-16 (Amir "Yes, fix both"): 4 -> 1. With sessions Mon to Sat the longest
+# normal gap is 1 day at the 22:30 check (Sunday evening after a Saturday
+# session), so a gap of 2 means a session was missed. Old value 4 fit the
+# 4-day week and would now let four sessions fail before the alarm.
+MAX_SESSION_GAP_DAYS = 1
+SESSION_DAYS = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"}  # 2026-12-16: +Tue +Thu; documentation only, not read
 
 
 def _notify(msg: str) -> None:

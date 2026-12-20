@@ -13,10 +13,10 @@ Decision rules, in priority order (all state-driven):
   2. Export freshness: if the newest IG data export is older than
      EXPORT_CADENCE_DAYS (30), notify Amir to pull one (zero-API path).
      This replaces the retired routine follow-back checker.
-  3. Session day (Mon/Wed/Fri/Sat): reserve the day for the 15:00 browser
+  3. Session day (Mon/Tue/Wed/Thu/Fri/Sat since 2026-12-16; old direct-API path only): reserve the day for the 12:00 browser
      session — no API job runs. (Sessions spend zero API budget.)
-  4. Quiet day (Tue/Thu): exactly ONE maintenance job, by need:
-       a. vetted reach pool < POOL_MIN (30) -> freshness audit, sized to the
+  4. Quiet day (old direct-API path; none in a normal week since 2026-12-16): exactly ONE maintenance job, by need:
+       a. vetted reach pool < POOL_MIN (48) -> freshness audit, sized to the
           profile_reads budget
        b. else queue builder age > BUILDER_MAX_AGE_DAYS (14) -> queue builder
        c. else nothing ("nothing needed" is a valid, logged decision)
@@ -47,9 +47,12 @@ QUEUE_PATH = SI_DIR / "ig_target_list.json"
 EXPORTS_GLOB = "instagram-inch_of_shadow-*"
 DATA_DIR = REPO / "data"
 
-SESSION_DAYS = {"Monday", "Wednesday", "Friday", "Saturday"}
-QUIET_DAYS = {"Tuesday", "Thursday"}
-POOL_MIN = 30
+SESSION_DAYS = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"}  # 2026-12-16 Amir: +Tue +Thu (was Mon/Wed/Fri/Sat)
+QUIET_DAYS = {"Sunday"}  # was {"Tuesday", "Thursday"} until 2026-12-16; not read anywhere
+# 2026-12-16 (Amir "Yes, both"): 30 -> 48 = three sessions of 16 follows. With six
+# sessions a week the pool sat at exactly 30 on 12-14, 12-15 and 12-16, so the audit
+# did not run for three mornings and the 12-16 session left 15. Old value 30.
+POOL_MIN = 48
 BUILDER_MAX_AGE_DAYS = 14
 EXPORT_CADENCE_DAYS = 30
 AUDIT_MAX_COUNT = 30  # = profile_reads daily budget
@@ -81,15 +84,21 @@ REENRICH_STALE_DAYS = 90
 REENRICH_MIN_BATCH = 5       # below this the re-check waits for a roomier day
 FOLLOW_LISTS_MAX_AGE_DAYS = 7   # M-13: weekly, so follow-back verification stays fresh for the sweep (was 30, M-12)
 FOLLOW_FLAGS_CALLS = 50         # = si_follow_flags.FETCH_BUDGET (claim size); old value 85 (fix B 11-28)
+# 2026-12-16 (Amir "Yes, fix both", after the Opus read of the 6-day change): on a
+# day the follower-list fetch is due, the audit is cut so 50 calls stay free for
+# it. Without this the 80-name audit (160) + builder (72) + precheck (22) left 45
+# and the fetch was skipped without a log line. Estimates of the other claims:
+PRECHECK_CALLS_EST = 22         # ig_unfollow_precheck: names (16 + 4 spare) + 2
+BUILDER_CALLS_PER_SEED_EST = 9  # ig_queue_builder: 1 + 200 // 25 per seed
 # Fix B (2026-11-28, option 1): the flag write fails every day ("followers list
 # incomplete"), so it is paused until that is fixed. The follower-list fetch
 # still runs: ig_reciprocity_from_lists needs it for routine unfollows.
 # True = the old `--fetch --apply`.
 FOLLOW_FLAGS_WRITE = False
 # Call saver (2026-11-29): while the flag write is paused, the follower list is
-# fetched on session days only (Mon/Wed/Fri/Sat). The follow-back check needs
+# fetched on session days only (Mon/Tue/Wed/Thu/Fri/Sat). The follow-back check needs
 # it only before an unfollow, and unfollows happen only in sessions. Saves
-# about 48 calls on each of the 3 other days. False = every day (old).
+# about 48 calls on the other day (Sunday; 3 days until 2026-12-16). False = every day (old).
 FOLLOW_LISTS_SESSION_DAYS_ONLY = True
 # Alarms (2026-11-29): read the dispatch log only, zero calls.
 ALARM_BUILDER_MIN_NEW = 5      # builder adds fewer than this ...
@@ -433,6 +442,23 @@ def provider_requests_left() -> int | None:
         return None
 
 
+def lists_fetch_due(today: date) -> bool:
+    """True when _provider_si_upkeep would fetch the own follower lists today."""
+    lists_today = (FOLLOW_FLAGS_WRITE or not FOLLOW_LISTS_SESSION_DAYS_ONLY
+                   or today.strftime("%A") in SESSION_DAYS)
+    if not lists_today:
+        return False
+    age = follow_lists_age_days(today)
+    return age is None or age >= FOLLOW_LISTS_MAX_AGE_DAYS
+
+
+def audit_after_lists_reserve(today: date, audit: int, builder_seeds: int, left: int) -> int:
+    """Audit size that still leaves FOLLOW_FLAGS_CALLS for the list fetch."""
+    precheck = PRECHECK_CALLS_EST if today.strftime("%A") in SESSION_DAYS else 0
+    room = left - precheck - BUILDER_CALLS_PER_SEED_EST * builder_seeds - FOLLOW_FLAGS_CALLS
+    return max(0, min(audit, room // 2))
+
+
 def _provider_day(today: date, dry_run: bool) -> int:
     """Provider-mode day (2026-09-14): reads never touch Instagram as Amir, so
     no cooldown, no daytime, no rest day, no session-day reservation. Both
@@ -461,6 +487,15 @@ def _provider_day(today: date, dry_run: bool) -> int:
         _log("note", f"IG sweep day: audit {plan['audit']} -> {cut} names "
                      f"(calls kept for the 16:00 sweep fetch)")
         plan["audit"] = cut
+    # Keep room for the follower-list fetch (2026-12-16): it guards the
+    # unfollows, so it outranks the last audit names on the day it is due.
+    if plan["audit"] and lists_fetch_due(today):
+        cut = audit_after_lists_reserve(today, plan["audit"], len(plan["builder"]),
+                                        provider_budget_left(today))
+        if cut < plan["audit"]:
+            _log("note", f"follower-list fetch due today: audit {plan['audit']} -> {cut} names "
+                         f"({FOLLOW_FLAGS_CALLS} calls kept for the fetch)")
+            plan["audit"] = cut
     # Balance guard (2026-09-14): shrink the day to what is paid for, and say
     # so, instead of dying halfway. 2 calls per audited candidate, ~10 per seed.
     remaining = provider_requests_left()
@@ -476,6 +511,20 @@ def _provider_day(today: date, dry_run: bool) -> int:
             _notify("IG dispatcher", msg)
             _log("notify-amir", msg)
     ran = False
+    lists_done = False
+    lists_tried = False   # fetch decided here (ran or noted), upkeep leaves it alone
+    # 2026-12-16 (Amir "reorder the morning run so unfollows resume sooner"):
+    # on a session day the weekly follower-list fetch runs BEFORE the precheck.
+    # It stamps follow-back verification on the tracker, and the precheck only
+    # picks candidates whose verification is 21+ days after the follow; run
+    # after it, the first unfollows waited one more session.
+    if today.strftime("%A") in SESSION_DAYS and lists_fetch_due(today):
+        left_now = provider_budget_left(today)
+        if remaining is not None:
+            left_now = min(left_now, remaining)
+        lists_done = _provider_lists_fetch(today, dry_run, left_now)
+        lists_tried = True
+        ran = ran or lists_done
     # 2026-11-15: live follow-back check of today's unfollow candidates on
     # session days, FIRST, so the audit cannot take its few calls.
     if today.strftime("%A") in SESSION_DAYS:
@@ -503,8 +552,11 @@ def _provider_day(today: date, dry_run: bool) -> int:
         _log("run: freshness audit (provider)", why, outcome)
         ran = True
     spent = 2 * plan["audit"] + 10 * len(plan["builder"])
+    if lists_done:
+        spent += FOLLOW_FLAGS_CALLS
     ran = _provider_si_upkeep(today, dry_run,
-                              None if remaining is None else max(0, remaining - spent)) or ran
+                              None if remaining is None else max(0, remaining - spent),
+                              lists_done=lists_tried) or ran
     if not ran:
         _log("skip", f"provider mode — pool {pool} >= {POOL_MIN} and unchecked {unv} above floor; nothing to do")
     _run_alarms(today)
@@ -597,15 +649,9 @@ def follow_lists_age_days(today: date) -> int | None:
     return lists_age_days(today)
 
 
-def _provider_si_upkeep(today: date, dry_run: bool, balance: int | None) -> bool:
-    """SI-01/SI-02 (2026-11-04, Amir "y"): after the queue jobs, spend what the
-    day's cap leaves on keeping Scene Intelligence fresh. Monthly own-list
-    fetch + follow flags first (small, ~50 calls), then the contact re-check
-    (1 call per contact, up to REENRICH_BATCH). Never above the cap."""
-    ran = False
-    left = provider_budget_left(today)
-    if balance is not None:
-        left = min(left, balance)
+def _provider_lists_fetch(today: date, dry_run: bool, left: int) -> bool:
+    """Own follower-list fetch + follow-back verification from it, when due.
+    Returns True when it ran. Logs a note when due but the calls are short."""
     age = follow_lists_age_days(today)
     lists_today = (FOLLOW_FLAGS_WRITE or not FOLLOW_LISTS_SESSION_DAYS_ONLY
                    or today.strftime("%A") in SESSION_DAYS)
@@ -624,6 +670,27 @@ def _provider_si_upkeep(today: date, dry_run: bool, balance: int | None) -> bool
         rec = _run_job([sys.executable, "scene_intelligence/ig_reciprocity_from_lists.py",
                         "--apply"], "follow-back verification", dry_run)
         _log("run: follow-back verification (from lists)", "fresh follower list -> tracker (0 calls)", rec)
+        return True
+    if lists_today and (age is None or age >= FOLLOW_LISTS_MAX_AGE_DAYS):
+        # 2026-12-16: this skip was silent; stale lists stop the unfollows.
+        _log("note", f"own follower lists {age if age is not None else 'missing'}d old but only "
+                     f"{left} provider calls left (need {FOLLOW_FLAGS_CALLS}) — list fetch waits")
+    return False
+
+
+def _provider_si_upkeep(today: date, dry_run: bool, balance: int | None,
+                        lists_done: bool = False) -> bool:
+    """SI-01/SI-02 (2026-11-04, Amir "y"): after the queue jobs, spend what the
+    day's cap leaves on keeping Scene Intelligence fresh. Monthly own-list
+    fetch + follow flags first (small, ~50 calls), then the contact re-check
+    (1 call per contact, up to REENRICH_BATCH). Never above the cap."""
+    ran = False
+    left = provider_budget_left(today)
+    if balance is not None:
+        left = min(left, balance)
+    # 2026-12-16: on a session day the fetch runs first in _provider_day
+    # (lists_done=True), so the unfollow precheck sees today's verification.
+    if not lists_done and _provider_lists_fetch(today, dry_run, left):
         left -= FOLLOW_FLAGS_CALLS
         ran = True
     if is_sweep_day(today):
@@ -712,7 +779,7 @@ def decide_and_run(now: datetime | None = None, dry_run: bool = False) -> int:
         _log("skip", "Sunday — off day")
         return 0
     if weekday in SESSION_DAYS and not pause:
-        _log("skip", "session day — day reserved for the 15:00 browser "
+        _log("skip", "session day — day reserved for the 12:00 browser "
                      "session; no API job")
         return 0
 

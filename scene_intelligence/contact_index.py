@@ -5,6 +5,7 @@ Joins, by Instagram handle, then SoundCloud slug, then name:
   - scene_intelligence/enriched_contacts.json   (SI master)
   - scene_intelligence/booking_targets.json     (booking targets)
   - plans/outreach-batches.json                 (outreach batches + status)
+  - scene_intelligence/people/                  (people file + send log, System 116)
 and annotates each row with:
   - scene_intelligence/ig_follow_tracker.json   (automation follows on IG)
   - scene_intelligence/sc_follow_tracker.json   (automation follows on SC)
@@ -22,11 +23,16 @@ import argparse
 import glob
 import json
 import re
+import sys
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import people as people_tool  # noqa: E402  (tools/people.py, read only here)
+
+PEOPLE_DIR = ROOT / "scene_intelligence" / "people"
 SI = ROOT / "scene_intelligence" / "enriched_contacts.json"
 BOOKING = ROOT / "scene_intelligence" / "booking_targets.json"
 OUTREACH = ROOT / "plans" / "outreach-batches.json"
@@ -141,6 +147,22 @@ def outreach_records(data) -> list[dict]:
     return out
 
 
+def people_records(persons, events) -> list[dict]:
+    """One record per person in the people file, with the send count and the last outcome."""
+    out = []
+    for p in persons:
+        handles = p.get("handles") or {}
+        sends = [e for e in events if e.get("type") == "send" and e.get("person") == p["id"]]
+        replies = sorted((e for e in events if e.get("type") == "reply" and e.get("person") == p["id"]
+                          and e.get("outcome") != "none"), key=lambda e: (e.get("date", ""), e.get("id", "")))
+        out.append({"name": p.get("name", ""),
+                    "ig": (handles.get("instagram") or [""])[0], "sc": (handles.get("soundcloud") or [""])[0],
+                    "id": p["id"], "sends": len(sends),
+                    "last_send": max((e.get("date", "") for e in sends), default=""),
+                    "last_outcome": replies[-1]["outcome"] if replies else ""})
+    return out
+
+
 def ig_tracker_map(data) -> dict:
     """handle -> 'active' | 'followed_back' | 'unfollowed'."""
     m = {}
@@ -186,7 +208,7 @@ def own_lists(path: str | None):
 
 # --- join ---------------------------------------------------------------------
 
-def build(si, booking, outreach, igt, sct, followers, following) -> list[dict]:
+def build(si, booking, outreach, igt, sct, followers, following, people=None) -> list[dict]:
     rows: list[dict] = []
     by_ig, by_sc, by_name = {}, {}, {}
 
@@ -212,7 +234,7 @@ def build(si, booking, outreach, igt, sct, followers, following) -> list[dict]:
         i = find(rec)
         if i is None:
             rows.append({"name": rec.get("name", ""), "ig": rec.get("ig", ""), "sc": rec.get("sc", ""),
-                         "in": [], "booking": [], "outreach": []})
+                         "in": [], "booking": [], "outreach": [], "people": []})
             i = len(rows) - 1
         row = rows[i]
         if not row["ig"] and rec.get("ig"):
@@ -233,6 +255,8 @@ def build(si, booking, outreach, igt, sct, followers, following) -> list[dict]:
         attach(r, "booking", ("name", "type", "city", "status", "in_si_flag"))
     for r in outreach:
         attach(r, "outreach", ("name", "batch", "status", "channel"))
+    for r in people or []:
+        attach(r, "people", ("id", "name", "sends", "last_send", "last_outcome"))
 
     for row in rows:
         ig, sc = row["ig"], row["sc"]
@@ -254,6 +278,7 @@ def summary(rows: list[dict]) -> dict:
         "booking_not_in_si": n(lambda r: "booking" in r["in"] and "si" not in r["in"]),
         "outreach": n(lambda r: "outreach" in r["in"]),
         "outreach_not_in_si": n(lambda r: "outreach" in r["in"] and "si" not in r["in"]),
+        "people": n(lambda r: "people" in r["in"]),
         "with_ig": n(lambda r: r["ig"]),
         "follows_amir": n(lambda r: r["follows_amir"]),
         "amir_follows": n(lambda r: r["amir_follows"]),
@@ -271,11 +296,12 @@ def main() -> int:
     fol, fwg, lists_name = own_lists(newest_own_lists())
     rows = build(si_records(_load(SI, [])), booking_records(_load(BOOKING, {})),
                  outreach_records(_load(OUTREACH, {})), ig_tracker_map(_load(IG_TRACKER, {})),
-                 sc_tracker_map(_load(SC_TRACKER, {})), fol, fwg)
+                 sc_tracker_map(_load(SC_TRACKER, {})), fol, fwg,
+                 people=people_records(*people_tool.load(PEOPLE_DIR)))
     s = summary(rows)
     out = {"built": datetime.now().isoformat(timespec="seconds"),
            "read_only_view": True,
-           "sources": [str(p.relative_to(ROOT)) for p in (SI, BOOKING, OUTREACH, IG_TRACKER, SC_TRACKER)] + [lists_name],
+           "sources": [str(p.relative_to(ROOT)) for p in (SI, BOOKING, OUTREACH, PEOPLE_DIR, IG_TRACKER, SC_TRACKER)] + [lists_name],
            "summary": s, "rows": rows}
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     print(f"[contact_index] wrote {OUT.relative_to(ROOT)}")

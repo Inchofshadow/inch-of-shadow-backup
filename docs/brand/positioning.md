@@ -40,7 +40,7 @@ then the plan was about 2 months before the first song, career strategy, section
 - **Name:** from "one inch of love is one inch of shadow": light and shadow as one thing.
 - **Sound in a sentence:** sung songs around 110 BPM with a new wave and post-punk beat,
   hip hop and electro in the low end, hooks you can sing back, poetic lyrics.
-- **Neighbourhood (pitches, playlists, never bios):** R. Missing, The Cure, Crystal Castles.
+- **Neighbourhood (pitches, playlists, never bios):** R. Missing, The Cure, Crystal Castles, Ruby Haunt, The Radio Dept., Sidewalks and Skeletons, WEB. Not final; each song leans a bit differently.
 - **Mood words:** romantic, melancholic, mysterious, dreamy, nostalgic, restless, warm,
   vulnerable, confused, sexy, confident. Dark and light together, never only dark.
 - **Coined phrase, both lanes:** "dark dance wave". It sits on top of the real tags and
@@ -92,7 +92,7 @@ hip hop and electro balance per song. The sound is still being explored, so the 
 rides on the voice and the writing, not on a genre. Not heavy metal, not folk.
 
 **Neighbourhood** (for pitches and playlists, not for bios): R. Missing, The Cure,
-Crystal Castles. Closer references come per release and per song, from Amir.
+Crystal Castles, Ruby Haunt, The Radio Dept., Sidewalks and Skeletons, WEB (Ruby Haunt and The Radio Dept. added by Amir 2026-12-13: Spotify lists R. Missing and The Radio Dept. among Ruby Haunt's "Fans also like", and Amir places his guitar songs between R. Missing and Ruby Haunt; Sidewalks and Skeletons added by Amir 2026-12-16, his words: "they can also be a ref like r misiing and crytsal castles. same world"; Spotify tag: not known; WEB (Spotify artist id 2P64joyhsQaekrBR6LZRQ3, the name is common so the id matters) added by Amir 2026-12-16, his words: "good ref for crytsal caskets, skelton vibe (a bit less R misiing. R msiing is more soft)"; Spotify tag: not known). Not final: each song leans a bit differently. Closer references come per release and per song, from Amir.
 
 RULE, two different jobs: artistic words (dark dance wave, songwriter, poetry, the
 influences) go in bios, captions and interviews. Platform tags (darkwave, synth-pop,
@@ -119,6 +119,20 @@ visual identity to copy: sacred geometry is not a house style (Amir, 2026-09-19)
 In the writing: Cohen, Dylan, Morrison, Lennon, and plain directness when a song needs
 it, like The Cure. In the sound world: The Cure, Crystal Castles, R. Missing. Post-punk
 and new wave arrive as culture and attitude, not as guitars.
+
+Guitar references, for the guitar songs (Amir, chat notes of 13 and 14 Dec 2026; quick notes, not
+pinned taste rules; the short descriptions are Claude's wording, which he called "mainly right",
+and the list may grow or get more exact):
+- The Cure: the root of it all ("the godfather for all").
+- Ruby Haunt: dreamy, moody guitar.
+- Sunny Day Real Estate ("Pillars"): raw, deep and sad, for one song.
+- Acid Ghost: lo-fi, one person at home. Sound only: his name stays out of pitches and public
+  copy (see `plans/strategy/research-artist-paths-2026-12.md`, section 5).
+- Deftones, the soft songs only, not the heavy ones: wide, heavy-hearted guitar washes.
+
+Around it, in his words: some of the guitar songs have a witch house vibe and some do not (sound
+references there: k0d4m4, echo angel), and some of his songs "can be called dream pop". These are
+references for making the songs, not names for bios. Each song is a bit different.
 
 Depeche Mode is a major influence and the clearest model for the whole project: synths
 and songs in one body, darkness carried by hooks, a dark pop that reached the masses.

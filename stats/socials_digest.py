@@ -35,7 +35,7 @@ TARGETS = ROOT / "plans" / "targets.json"
 YT_DIR = ROOT.parent / "youtube"
 BC_DIR = ROOT / "data" / "bandcamp"
 
-IG_SESSION_DAYS = {0, 2, 4, 5}  # Mon Wed Fri Sat
+IG_SESSION_DAYS = {0, 1, 2, 3, 4, 5}  # Mon to Sat (2026-12-16: +Tue +Thu; was {0, 2, 4, 5})
 
 
 def _read(p: Path) -> str | None:
@@ -204,7 +204,7 @@ def goals_line(d: date, now: datetime | None = None) -> str:
         stale = f" (stale, read {str(as_of)[5:10]})" if fresh["stale"] else ""
         out.append(f"{short} {value} → {nxt[1]} ({'+' if gap <= 0 else '-'}{abs(gap)}){stale}")
         if plat == "soundcloud" and following:
-            out.append(f"SC ratio {value / following:.2f} (floor 1.0, target 1.4-1.6)")
+            out.append(f"SC ratio {value / following:.2f} (floor 1.0, target 1.25 by Dec 31, 1.4 by Mar 31)")
     if not out:
         return "🎯 no goal readings found"
     return f"🎯 {rung_label}: " + " · ".join(out)

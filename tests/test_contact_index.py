@@ -59,6 +59,7 @@ def test_tracker_states():
 def test_main_writes_only_the_index(tmp_path, monkeypatch):
     for name in ("SI", "BOOKING", "OUTREACH", "IG_TRACKER", "SC_TRACKER"):
         monkeypatch.setattr(ci, name, tmp_path / f"missing_{name}.json")
+    monkeypatch.setattr(ci, "PEOPLE_DIR", tmp_path / "missing_people")
     monkeypatch.setattr(ci, "OWN_LISTS_GLOBS", [str(tmp_path / "none-*.json")])
     monkeypatch.setattr(ci, "ROOT", tmp_path)
     monkeypatch.setattr(ci, "OUT", tmp_path / "contact_index.json")
@@ -74,3 +75,42 @@ def test_newest_own_lists_reads_both_folders_by_name_date(tmp_path):
     got = ci.newest_own_lists([str(a / "own-lists-*.json"), str(b / "dj07-own-lists-*.json")])
     assert got.endswith("own-lists-2026-11-10.json")
     assert ci.newest_own_lists([str(tmp_path / "none-*.json")]) is None
+
+
+# --- people file + send log as one more source (System 116) --------------------
+
+def _people():
+    persons = [{"id": "p0001", "name": "Renate Crew", "handles": {"instagram": ["renate.berlin"], "soundcloud": []}},
+               {"id": "p0002", "name": "New Host", "handles": {"instagram": [], "soundcloud": ["newhost"]}}]
+    events = [
+        {"type": "send", "id": "s0001", "person": "p0001", "date": "2026-12-11", "channel": "instagram",
+         "release": "half-the-night-ep", "kind": "pitch"},
+        {"type": "send", "id": "s0002", "person": "p0001", "date": "2026-12-14", "channel": "instagram",
+         "release": "half-the-night-ep", "kind": "thank-you"},
+        {"type": "reply", "id": "r0001", "send": "s0001", "person": "p0001", "date": "2026-12-12", "outcome": "played"},
+    ]
+    return persons, events
+
+
+def test_people_records_carry_the_send_count_and_the_last_outcome():
+    recs = ci.people_records(*_people())
+    assert recs[0] == {"name": "Renate Crew", "ig": "renate.berlin", "sc": "", "id": "p0001",
+                       "sends": 2, "last_send": "2026-12-14", "last_outcome": "played"}
+    assert recs[1] == {"name": "New Host", "ig": "", "sc": "newhost", "id": "p0002",
+                       "sends": 0, "last_send": "", "last_outcome": ""}
+
+
+def test_people_join_the_other_stores_by_handle():
+    booking = [{"name": "Renate", "ig": "renate.berlin", "sc": "", "type": "venue", "city": "Berlin", "status": "", "in_si_flag": False}]
+    rows = ci.build([], booking, [], {}, {}, set(), set(), people=ci.people_records(*_people()))
+    ren = next(r for r in rows if r["ig"] == "renate.berlin")
+    assert ren["in"] == ["booking", "people"]
+    assert ren["people"][0]["id"] == "p0001" and ren["people"][0]["sends"] == 2
+    new = next(r for r in rows if r["sc"] == "newhost")
+    assert new["in"] == ["people"]
+    assert ci.summary(rows)["people"] == 2
+
+
+def test_rows_without_the_people_file_still_have_the_people_key():
+    rows = _build(booking=[{"name": "Renate", "ig": "renate.berlin", "sc": "", "type": "venue", "city": "", "status": "", "in_si_flag": False}])
+    assert rows[0]["people"] == [] and ci.summary(rows)["people"] == 0

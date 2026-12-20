@@ -6,7 +6,7 @@ be in the newest list, and single lists are partial, so a fresh reciprocator
 can be marked "not following". The Fable gate (2026-11-15) asked for a fix;
 Amir picked "check each one live".
 
-What: on session days, before the 15:00 session, take the unfollow candidates
+What: on session days, before the session (12:00 since 2026-12-16, was 15:00), take the unfollow candidates
 the engine would pick today (plus a few spares) and search Amir's follower
 list for each name (HikerAPI /v1/user/search/followers, 1 call per name,
 Instagram never contacted as Amir).

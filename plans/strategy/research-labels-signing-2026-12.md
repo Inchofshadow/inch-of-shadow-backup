@@ -121,7 +121,7 @@ Sources: definitions agree across Symphonic's blog (2026-05-11), featandco, musi
 
 ## 5. Where it happens
 
-- **Berlin, Germany.** Universal Music Germany is based in Berlin; Sony Music Germany moved to Berlin from Munich. REPORTED (company and directory listings; no Berlin office found for Warner in this pass). Scene labels in Berlin include Detriti Records and Blackjack Illuminist Records. CLAIMED (scene directories). Musicboard Berlin funds Berlin pop musicians: scholarships and residencies (2026 deadline was 2 March), support-tour money up to 3,500 euro (2026 window closed 30 Nov), and label funding up to 5,000 euro a year for labels. OFFICIAL. What is different: German majors sit in your own city, and the scene meets in person at festivals and clubs. HYPOTHESIS for the "different"
+- **Berlin, Germany.** Universal Music Germany is based in Berlin; Sony Music Germany moved to Berlin from Munich. REPORTED (company and directory listings; no Berlin office found for Warner in this pass). Scene labels in Berlin include Detriti Records and Blackjack Illuminist Records. CLAIMED (scene directories). Musicboard Berlin funds Berlin pop musicians: scholarships and residencies (2026 deadline was 2 March; 2027 expected 1 March), support-tour money up to 3,500 euro (2026 window closed 30 Nov; 2027 again rolling until 30 Nov), and label funding up to 5,000 euro a year for labels. OFFICIAL. Rules, amounts and what to hand in: see "Musicboard Berlin in detail" below (checked 2026-12-14). What is different: German majors sit in your own city, and the scene meets in person at festivals and clubs. HYPOTHESIS for the "different"
 - **Hamburg, Germany.** Reeperbahn Festival, 15 to 18 Sep 2027; bands apply by the form on its site; the festival only answers acts it can book. OFFICIAL. Industry visitors from over 40 countries. CLAIMED. Tapete Records is based here. REPORTED
 - **Rest of Germany.** Cold Transmission and Young & Cold are German scene labels. REPORTED
 - **Groningen, Netherlands.** ESNS (Eurosonic Noorderslag), 13 to 16 Jan 2027: about 6,000 artists applied by 1 Sep 2026; the first 42 acts were nominated by European public radio stations; showcased acts enter a festival-booking exchange; labels, agents and managers attend. REPORTED. European acts only. OFFICIAL (2025 call)
@@ -130,6 +130,48 @@ Sources: definitions agree across Symphonic's blog (2026-05-11), featandco, musi
 - **Los Angeles, USA.** Scene labels Dais Records and Felte (darkwave, post-punk). CLAIMED (2026 label guide). Darkwave Records is a new collective that is label, media studio and booking in one (first compilation Oct 2025). REPORTED (Post-Punk.com). Major frontline labels and top music lawyers sit in LA and New York. HYPOTHESIS (common knowledge, not checked this pass)
 - **New York, USA.** Sacred Bones (Brooklyn): about three new artists a year, via shows and referrals. CLAIMED. Its location is from our own knowledge, not checked this pass. HYPOTHESIS
 - What is different between places: in this research no source shows a different signing method by city. The method (release, be seen, warm intro, numbers) is the same everywhere; the city decides which rooms you can walk into in person. HYPOTHESIS
+
+### Musicboard Berlin in detail (checked 2026-12-14, from musicboard-berlin.de itself)
+
+Added on a go from Amir, task from the six-month plan chat. Written by Fable 5.2; not yet read by a second model.
+All points OFFICIAL unless marked: the German programme pages for "Stipendium" and "Supporttourförderung" and the
+funding guidelines PDF valid from 1 Jan 2027 to 31 Dec 2028 were opened as text on 2026-12-14. "Pop" is Musicboard's own
+word here: every genre that is not clearly classical, New Music or jazz, including experimental and cross-genre music.
+
+**Are the 2027 dates announced?** Not on the two programme pages: on 14 Dec 2026 both still show the 2026 deadlines as
+"last deadline". The 2027 to 2028 guidelines give the pattern as "expected" dates: scholarships and residencies 1 March
+(a second date, 1 June, only for residencies); support tour funding "continually until 30th of November". If a deadline
+falls on a weekend, it moves to the next working day at 9:30. 1 March 2027 is a Monday. The exact 2027 hour and the day
+the 2027 forms open are not published yet.
+
+| | Scholarship ("Stipendium", with the optional PLUS mentoring) | Support tour funding |
+|---|---|---|
+| What it is for | A self-chosen project inside the funding year: album or video production, promotion and marketing, a songwriting phase, equipment or instruments, single promo shows; living costs count if other income falls away during the project. Pure tours are sent to the support tour programme | The extra cost of touring as the opening act for a better-known act, in Germany or abroad: crew fees, equipment hire, lodging, travel. Not artist fees |
+| Who may apply | Musicians and bands with home and work base in Berlin, officially registered with their main residence in Berlin at application and for the whole funding period (bands: most members). Must have own music and work professionally. All pop genres. Nationality does not matter; citizens of non-EU countries need a passport entry that allows self-employed work | Up-and-coming musicians and bands with home and work base in Berlin (registration proof; a rental contract is not enough). Pop. Usually not acts signed to a major label |
+| Career stage | Meant "especially" for up-and-coming Berlin acts; no hard limit named. The jury looks at artistic quality, chances of success and whether the project fits the artist's development, with special weight on the music examples | "Nachwuchs" (up-and-coming). The headliner must be better known, so the opener gains from its audience |
+| Conditions | The project must take place in the funding year. Not together with a Senate culture scholarship at the same time. One application per programme; scholarship and residency can be applied for in the same round | At least 3 dates close together outside Berlin, with one and the same headliner. The tour is fixed but not yet started. The application arrives at least three weeks before the first date. The tour ends within the calendar year. Not possible, or not at this size, without the money. Once a year, at most two years in a row |
+| Amount | Musicboard recommends asking for 5,000 to 10,000 euro, built from real costs; the jury sets the sum and may cut it | Up to 3,500 euro per tour, built from real costs |
+| What to hand in (online form only, German or English) | General details; project plan with reasons, measurable goals, partners, target groups and promotion plan; artistic profile (career text, press, list of milestones: shows, releases, collaborations, prizes); interest in PLUS; cost list; own and third-party funds; three music examples as mp3 (demos allowed; older finished songs may be added); scan of the Berlin registration certificate or ID card; for non-EU citizens passport and residence permit pages; statistics and declarations | Form; short description of the tour with reasons for the funding; written confirmation from the headliner; artistic career text; cost list; scan of the Berlin registration certificate or ID card; for non-EU citizens a passport copy with the residence and work pages |
+| Decision | Independent jury; a right to funding does not exist | About three weeks after the application arrives, by email |
+| After | Not read in this pass | Scholarship contract; a simple report within 3 months after the tour; the Musicboard logo and credit line on tour publicity |
+| 2026 date (the pattern) | 2 March 2026, 9:30 | Rolling until 30 Nov 2026, 18:00 |
+| 2027 date | Expected 1 March 2027 (Monday); not yet on the programme page | Expected rolling until 30 Nov 2027; opening day not published |
+
+Other Musicboard programmes seen on the same pages: Live funding (up to 5,000 euro, for organisers and venues), Career
+and Open Project funding (from 5,000 euro, for formats and projects of the Berlin scene), next deadline for all three
+1 April 2027; none of them is for a single artist's release and Label funding
+(15 February, 15 May and 15 August; for Berlin indie labels with at least two releases and a GVL label code). Free advice
+on applications is named on the pages: Kulturförderberatung of Kreativ Kultur Berlin and Music Pool Berlin.
+
+What it means here (HYPOTHESIS): the scholarship is the programme that fits a release plan, because promotion, video and
+production costs of a project in 2027 are named uses, demos are accepted as the three music examples, and the ask is
+5,000 to 10,000 euro. Whether three mp3s can be handed in by 1 March depends on the songs, which get no date here. The
+support tour money only applies once a better-known act has confirmed an opening slot of three or more dates outside Berlin.
+Not checked: Amir's registration status and residence papers; that is his own knowledge.
+
+Sources (opened as text 2026-12-14): musicboard-berlin.de/foerderung/ ; /foerderung/stipendium-plus/ ;
+/foerderung/stipendium-plus/stipendium/ ; /foerderung/supporttourfoerderung/ ;
+/wp-content/uploads/2026/10/Musicboard_Foerderhinweise_2027_DT_EN-1.pdf (funding guidelines, valid 2027 to 2028).
 
 ## 6. What this means for us
 

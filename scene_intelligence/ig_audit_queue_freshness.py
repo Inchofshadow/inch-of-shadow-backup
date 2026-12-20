@@ -251,6 +251,22 @@ _REL_WEAK_POS = (
 _REL_SOFT_NEG = (
     "photographer", "photography", "videographer", "visual artist",
     "graphic designer", "illustrator", "tattoo artist", "model ",
+    # Visual-art accounts (2026-12-18, Amir "fix the off-genre filter" /
+    # "Yes, apply it"): @ch4dsketch, a hand-drawn art account, passed on one
+    # loose "music" hit.
+    "hand drawn", "hand-drawn", "commissions", "prints", "art space",
+    "sketch", "drawing", "painter",
+)
+# Other music genres (2026-12-18, same go). The check had no genre minus at
+# all: @lofi.love.records ("Lo-fi, J-Pop, Bedroom Pop and J-rock") passed on
+# "label" + "records". -5 each, so one off-genre word outweighs two role
+# words. Trance / house / deep house stay plus words (Amir's call, left open).
+_REL_OFF_GENRE = (
+    "lo-fi", "lofi", "lo fi", "j-pop", "jpop", "j-rock", "jrock",
+    "k-pop", "kpop", "bedroom pop", "hardstyle", "schranz",
+    "hip hop", "hiphop", "hip-hop", "rapper", "reggaeton",
+    "tech house", "techhouse", "melodic techno", "progressive house",
+    "afro house", "afrohouse",
 )
 _REL_STRONG_NEG = (
     # Food/delivery
@@ -300,6 +316,13 @@ def _score_scene_relevance(user: dict) -> tuple[int, str, list[str]]:
         if kw in haystack:
             score -= 3
             hits.append(f"-{kw.strip()}")
+
+    for kw in _REL_OFF_GENRE:
+        if kw in haystack:
+            score -= 5
+            hits.append(f"-{kw}")
+            # "tech house" must not also earn the "house " plus
+            haystack = haystack.replace(kw, " ")
 
     for kw in _REL_STRONG_POS:
         if kw in haystack:

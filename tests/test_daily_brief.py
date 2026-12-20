@@ -7,7 +7,7 @@ import pytest
 from stats import daily_brief as db
 
 REAL_SPEND_WARNINGS = db.spend_warnings  # the env fixture stubs it; the fallback test calls the real one
-D = date(2026, 11, 5)  # a Thursday: not an IG session day
+D = date(2026, 11, 5)  # a Thursday: not an IG session day in these fixtures (the env fixture pins the old 4-day set)
 IG_DAY = date(2026, 11, 4)  # a Wednesday: IG session day
 
 
@@ -24,6 +24,9 @@ def _j(p, data):
 def env(tmp_path, monkeypatch):
     root = tmp_path
     monkeypatch.setattr(db, "ROOT", root)
+    # 2026-12-16: sessions run Mon to Sat; the fixtures are dated around Thu 11-05
+    # as an off day, so pin the old Mon/Wed/Fri/Sat set here.
+    monkeypatch.setattr(db, "IG_SESSION_DAYS", {0, 2, 4, 5})
     monkeypatch.setattr(db, "REPORTS", root / "docs" / "reports")
     monkeypatch.setattr(db, "SI", root / "si")
     monkeypatch.setattr(db, "SNAPS", root / "snaps")

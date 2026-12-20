@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Own playlists: songs</title>
+<meta name="claude:search" content="A private draft of three Spotify playlists, about sixty songs each, for one listener to hear and cut. Each row shows the album picture, the act, the song with a Spotify link, why it is on the list, and a keep or cut tick that is saved. Tabs switch between the three lists. Dark warm-black page with platinum text, like a printed record-shop list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0F0D0C;--ink:#D6D1C8;--dim:#b0aaa0;--line:#2a2522;--card:#171412;--v:#D6D1C8;--x:#7a3b32}
+:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}
+header,main{max-width:900px;margin:0 auto;padding:0 18px}
+header{padding-top:36px}
+h1{font:400 clamp(32px,7vw,48px)/1.05 Marcellus,serif;margin:0 0 12px}
+.lead{max-width:62ch;margin:0 0 10px}
+.how{max-width:62ch;margin:0 0 8px;padding-left:14px;border-left:2px solid var(--line);color:var(--dim);font-size:15px}
+.tabs,.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{margin:18px 0 6px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.tabs button,.bar button{font-size:15px;background:transparent;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 16px}
+.tabs button{font:400 18px Marcellus,serif;border-radius:8px;text-align:left}
+.tabs button[aria-pressed=true],.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#count{margin-left:auto;color:var(--dim);font-size:14px}
+#state{color:var(--dim);font-size:13px;margin:8px 0 0}
+h2{font:400 26px/1.1 Marcellus,serif;margin:22px 0 4px}
+ol{list-style:none;margin:0;padding:0 0 48px}
+li{border-bottom:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:2em 56px minmax(0,1fr) auto;gap:2px 12px;align-items:center}
+.cv{width:56px;height:56px;border-radius:4px;object-fit:cover;background:var(--card);display:block}
+.w{display:block;color:var(--dim);font-size:13px;line-height:1.35;margin-top:3px}
+.k.me{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+li[hidden]{display:none}
+.n{font:400 20px Marcellus,serif;color:var(--dim)}
+.a{font-weight:500}
+.k{font-size:12px;border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-left:6px;color:var(--dim);white-space:nowrap}
+.s a{text-decoration:none;border-bottom:1px solid var(--dim)}
+.y{color:var(--dim);font-size:14px;margin-left:6px}
+.t{display:flex;gap:6px}
+.t button{width:52px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-weight:500}
+.t button.v[aria-pressed=true]{background:var(--v);color:var(--bg);border-color:var(--v)}
+.t button.x[aria-pressed=true]{background:var(--x);border-color:var(--x)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:520px){li{grid-template-columns:1.6em 56px minmax(0,1fr)}.t{grid-column:3}}
+</style>
+</head>
+<body>
+<header>
+<h1>Own playlists: songs</h1>
+<p class="lead">Each list opens with your bands, then the acts that sit next to them on the playlists you heard. Tap a song or its picture to play it in Spotify. Listen, then keep or cut.</p>
+<p class="how"><b>V</b> = keep. <b>X</b> = cut. <b>your band</b> = from your neighbourhood list. <b>known</b> = a bigger name, about one in four. Titles are working titles.</p>
+<div class="tabs" id="tabs"></div>
+</header>
+<main>
+<div class="bar" id="bar">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="open" aria-pressed="false">Open</button>
+<button data-f="V" aria-pressed="false">Kept</button>
+<button data-f="X" aria-pressed="false">Cut</button>
+<span id="count"></span>
+</div>
+<p id="state">Loading saved ticks…</p>
+<h2 id="lt"></h2>
+<ol id="list"></ol>
+</main>
+<script>
+{
+const DATA=/*DATA*/null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LISTS=Object.keys(DATA.titles);
+let cur=LISTS[0],filter="all",db=null;const ticks={};
+const key=r=>r[0]+"--"+r[5];
+let pick=null;try{pick=localStorage.getItem("ownpl-tab");}catch(e){}
+if(LISTS.includes(pick))cur=pick;
+const tabs=document.getElementById("tabs"),list=document.getElementById("list"),state=document.getElementById("state");
+tabs.innerHTML=LISTS.map(l=>`<button data-l="${l}" aria-pressed="${l===cur}">${esc(DATA.titles[l])}</button>`).join("");
+list.innerHTML=DATA.rows.map(r=>`<li id="r-${esc(key(r))}" data-l="${r[0]}"><span class="n">${r[1]}</span><a href="https://open.spotify.com/track/${esc(r[5])}" aria-hidden="true" tabindex="-1"><img class="cv" src="covers/${esc(r[5])}.jpg" alt="" loading="lazy" width="56" height="56"></a><span><span class="a">${esc(r[2])}</span>${r[7]?'<span class="k me">your band</span>':r[6]?'<span class="k">known</span>':""}<br><span class="s"><a href="https://open.spotify.com/track/${esc(r[5])}">${esc(r[3])}</a></span><span class="y">${esc(r[4])}</span><span class="w">${esc(r[8])}</span></span><span class="t"><button class="v" data-id="${esc(key(r))}" data-k="V" aria-pressed="false" aria-label="Keep">V</button><button class="x" data-id="${esc(key(r))}" data-k="X" aria-pressed="false" aria-label="Cut">X</button></span></li>`).join("");
+function paint(id){const li=document.getElementById("r-"+id);if(!li)return;const v=(ticks[id]||{}).verdict||"";li.querySelector(".v").setAttribute("aria-pressed",v==="V");li.querySelector(".x").setAttribute("aria-pressed",v==="X");}
+function apply(){let v=0,x=0,n=0;for(const r of DATA.rows){const id=key(r),li=document.getElementById("r-"+id),t=(ticks[id]||{}).verdict||"";const on=r[0]===cur;if(on){n++;if(t==="V")v++;if(t==="X")x++;}li.hidden=!on||!(filter==="all"||(filter==="open"&&!t)||filter===t);}
+document.getElementById("count").textContent=`V ${v}  X ${x}  open ${n-v-x}`;document.getElementById("lt").textContent=DATA.titles[cur];}
+async function save(id){if(!db){state.textContent="Not saved: ticks only save when you are signed in to claude.ai.";return;}const t=ticks[id]||{};try{await db.doc("ticks/"+id).set({verdict:t.verdict||"",updated:new Date().toLocaleString("en-GB")});state.textContent="Saved.";}catch(e){state.textContent="Could not save. Try again.";}}
+list.addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const id=b.dataset.id,t=Object.assign({},ticks[id]||{});t.verdict=t.verdict===b.dataset.k?"":b.dataset.k;ticks[id]=t;paint(id);apply();save(id);});
+tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-l]");if(!b)return;cur=b.dataset.l;try{localStorage.setItem("ownpl-tab",cur);}catch(err){}tabs.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply();window.scrollTo(0,0);});
+document.getElementById("bar").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;filter=b.dataset.f;document.querySelectorAll("#bar button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply();});
+addEventListener("claude:export",e=>e.detail.setRows("#list",DATA.rows.map(r=>({List:DATA.titles[r[0]],"#":r[1],Act:r[2],Song:r[3],Year:r[4],Link:"https://open.spotify.com/track/"+r[5],Known:r[6]?"yes":"",YourBand:r[7]?"yes":"",Why:r[8],Tick:(ticks[key(r)]||{}).verdict||""}))));
+apply();
+const slow=setTimeout(()=>{state.textContent="Saved ticks are slow to load. You can still read the list.";},10000);
+(async()=>{try{db=window.claude&&await window.claude.use("db");}catch(e){db=null;}
+if(!db){clearTimeout(slow);state.textContent="Ticks cannot be saved in this view (sign in to claude.ai to save).";return;}
+db.collection("ticks").onSnapshot(snap=>{clearTimeout(slow);for(const d of snap.docs){const v=d.data();ticks[d.id]={verdict:v.verdict||""};paint(d.id);}apply();state.textContent="Ticks are saved for you.";},err=>{clearTimeout(slow);state.textContent="Could not load saved ticks.";});})();
+}
+</script>
+</body>
+</html>

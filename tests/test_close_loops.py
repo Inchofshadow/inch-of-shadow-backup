@@ -51,7 +51,8 @@ def test_target_shortfall_deducts(monkeypatch):
     events = ([_ev("ig_skip")] * 27 + [_ev("ig_follow")] * 6
               + [_ev("ig_like")] * 15 + [_ev("ig_unfollow")] * 4)
     score, ded, _ = cl.score_ig_session(events, set(), "", 0)
-    assert score == 7, (score, ded)
+    # 2026-12-18 work share: 0.6*0.6 + 0.25*0.6 + 0.15*0.5 = 58% -> 6 (old flat rule: 7)
+    assert score == 6, (score, ded)
 
 
 def test_unfollow_shortfall_is_supply_bound(monkeypatch):

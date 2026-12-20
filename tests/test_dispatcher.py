@@ -33,6 +33,10 @@ def _setup(monkeypatch, tmp_path, *, pause=None, cooldown=None,
     monkeypatch.setattr(disp, "stale_contacts_count", lambda d: stale_contacts)
     monkeypatch.setattr(disp, "bulk_job_yesterday", lambda d: None)
     monkeypatch.setattr(disp, "_local_hygiene", lambda *a, **k: None)
+    # 2026-12-16: sessions run Mon to Sat, so the old direct-API "quiet day"
+    # (Tue/Thu) no longer exists in production. These tests keep that branch
+    # covered with the old 4-day set.
+    monkeypatch.setattr(disp, "SESSION_DAYS", {"Monday", "Wednesday", "Friday", "Saturday"})
     # Isolate the REAL queue file: the T-013 cursor branch reads/writes
     # QUEUE_PATH, and on 2026-09-01 the suite (dry_run=False + stubbed
     # _run_job) advanced the production cursor to 28 from inside pytest.
@@ -97,7 +101,7 @@ def test_quiet_day_low_pool_runs_audit(monkeypatch, tmp_path):
     ran = _setup(monkeypatch, tmp_path, pool=10)
     disp.decide_and_run(TUE_10)
     assert ran == ["freshness audit"]
-    assert "vetted pool 10 < 30" in _logtext(tmp_path)
+    assert "vetted pool 10 < 48" in _logtext(tmp_path)
 
 
 def test_builder_outranks_audit_when_both_fire(monkeypatch, tmp_path):
@@ -174,20 +178,20 @@ def test_run_job_keeps_stderr_on_failure(monkeypatch, tmp_path):
 def test_provider_plan_backlog_audit_and_no_builder():
     import scene_intelligence.ig_dispatcher as d
     plan = d.provider_plan(pool=12, unvetted=749, seeds_ranked=[("a", 50, 5)], all_seeds=["a", "b"])
-    assert plan["audit"] == 115 and plan["builder"] == []   # fix B: was 100
+    assert plan["audit"] == 80 and plan["builder"] == []   # 12-16: 6 session days, 55 -> 80
 
 
 def test_provider_plan_steady_audit_and_builder_when_low():
     import scene_intelligence.ig_dispatcher as d
     ranked = [("good", 40, 8), ("meh", 40, 1)]
     plan = d.provider_plan(pool=12, unvetted=150, seeds_ranked=ranked, all_seeds=["meh", "good", "new1", "new2"])
-    assert plan["audit"] == 77   # fix B: was 60
+    assert plan["audit"] == 80   # 12-16: 6 session days, 55 -> 80
     assert plan["builder"][:3] == ["good", "new1", "meh"]  # best yield first, a fresh seed interleaved
 
 
 def test_provider_plan_nothing_when_healthy():
     import scene_intelligence.ig_dispatcher as d
-    plan = d.provider_plan(pool=45, unvetted=500, seeds_ranked=[], all_seeds=["a"])
+    plan = d.provider_plan(pool=60, unvetted=500, seeds_ranked=[], all_seeds=["a"])
     assert plan == {"audit": 0, "builder": []}
 
 
@@ -211,7 +215,7 @@ def test_provider_day_runs_on_a_session_day_despite_ig_cooldown(monkeypatch, tmp
     assert rc == 0
     # 2026-11-15: session days start with the live unfollow precheck.
     assert [j[0] for j in jobs] == ["unfollow precheck", "freshness audit"]
-    assert "--count" in jobs[1][1] and jobs[1][1][-1] == "115"   # fix B: backlog 100 -> 115
+    assert "--count" in jobs[1][1] and jobs[1][1][-1] == "80"   # 12-16: 55 -> 80
     assert any("provider" in l[0] for l in logged)
 
 
@@ -223,14 +227,14 @@ def test_provider_day_shrinks_to_balance(monkeypatch, tmp_path):
     monkeypatch.setattr(d, "QUEUE_PATH", q)
     monkeypatch.setattr(d, "vetted_pool_depth", lambda: 12)
     monkeypatch.setattr(dp, "available", lambda: True)
-    monkeypatch.setattr(d, "provider_requests_left", lambda: 90)
+    monkeypatch.setattr(d, "provider_requests_left", lambda: 90)   # 80-name cap needs 160, so 90 shrinks
     monkeypatch.setattr(d, "_local_hygiene", lambda t, dr: None)
     monkeypatch.setattr(d, "_notify", lambda *a: None)
     logged = []; jobs = []
     monkeypatch.setattr(d, "_log", lambda dec, why, outcome="": logged.append((dec, why)))
     monkeypatch.setattr(d, "_run_job", lambda cmd, label, dr: jobs.append(cmd) or "exit 0")
     from datetime import datetime
-    d.decide_and_run(datetime(2026, 9, 15, 9, 30), dry_run=False)
+    d.decide_and_run(datetime(2026, 9, 13, 9, 30), dry_run=False)   # a Sunday: no precheck job first
     assert jobs and jobs[0][-1] == "45"                      # 90 requests -> 45 candidates
     assert any("balance low" in why for _d, why in logged)  # Amir is told to top up
 

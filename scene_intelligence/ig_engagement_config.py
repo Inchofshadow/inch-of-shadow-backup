@@ -11,9 +11,16 @@ Last updated: 2026-04-23
 # Mon/Wed/Fri/Sat since the 2026-06-01 cadence update (SOP §6.1: unified
 # 11:00 Berlin fire, Saturday replaced Sunday). This line was stale at 3 days
 # until 2026-07-19 — Amir caught it.
-SESSION_DAYS = ["Monday", "Wednesday", "Friday", "Saturday"]  # Berlin local time
-SESSION_HOUR_START = 15   # 15:00 Berlin — settled 2026-08-27 (Amir; after briefly picking 20:00 the same day). Clear of SC's 11:30 sessions (3.5h start-to-start), daytime hours, no evening-life conflicts. Was 11:00 before 2026-08-27.
-SESSION_HOUR_END = 16     # target finish; the close-loops task merges after (staleness-gated)
+# 2026-12-16 (Amir "go with more session days", then "Tue + Thu"): 4 -> 6 days.
+# Old value: ["Monday", "Wednesday", "Friday", "Saturday"]. Sunday is the rest day.
+# The same days are hardcoded in ig_dispatcher, ig_heartbeat, ig_session_state,
+# ig_session_confirm, stats/socials_digest and docs/cowork-task-ig.md: change all.
+SESSION_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]  # Berlin local time
+# 2026-12-16 (Amir in the IG chat: "yes" to 12:00, after "15:00 is not comfortable"
+# in the Socials chat): 15 -> 12, end 16 -> 13. SoundCloud runs at 10:00, so the
+# start-to-start gap is now 2 h (was 5 h); the Chrome queue keeps them apart.
+SESSION_HOUR_START = 12   # old value 15: 15:00 Berlin — settled 2026-08-27 (Amir; after briefly picking 20:00 the same day). Clear of SC's 11:30 sessions (3.5h start-to-start), daytime hours, no evening-life conflicts. Was 11:00 before 2026-08-27.
+SESSION_HOUR_END = 13     # old value 16; target finish; the close-loops task merges after (staleness-gated)
 SESSION_MAX_MINUTES = 50  # Hard cap — engine stops regardless of queue state. 35 -> 50 (2026-05-11); 50 -> 60 (2026-07-02, Phase 2) reverted -> 50 (2026-07-04) with the Phase 2 rollback. CAVEAT: this only binds the engine; CC runs manually and IGNORED it on 07-04 (ran ~90 min, which triggered grid rate-limiting). The real overrun fix is CC session discipline + a queue that yields fast, not this value.
 
 # ---------------------------------------------------------------------------
@@ -376,7 +383,7 @@ REFERENCE_ARTISTS = [
 # Mon/Tue/Thu/Fri on 2026-05-27 (SOP §2.3), Sunday = unfollow sweep,
 # Wednesday = read-only health pass. IG stays Mon/Wed/Fri, so Monday and
 # Friday are legitimately SHARED days. Per both SOPs that's acceptable —
-# different platforms, different cookies/drivers — keep 3+ hours between
+# different platforms, different cookies/drivers — keep 2+ hours (Amir 2026-12-16: "u can change that"; was 3+) between
 # the two sessions on a shared day. The old "no overlap days" rule was
 # fiction the validate_config guard kept validating.
 # ---------------------------------------------------------------------------
@@ -597,11 +604,22 @@ PROVIDER = {
     "name": "hikerapi",
     "daily_call_cap": 300,          # cost guard (~$0.30/day at Standard $0.001/call). Above 300: ask Amir with a reason each time (rule 2026-11-03)
     # Fix B (2026-11-28): the 35 calls freed from si_follow_flags (85 -> 50) go
-    # to the audit, +17 names. Old values: 60 / 100. Worst day: precheck 14 +
-    # builder 72 + audit 154 + list fetch 50 = 290; backlog day (no builder):
-    # 14 + 230 + 50 = 294. The ledger refuses anything above the 300 cap.
-    "audit_per_day": 77,            # steady state (2 calls per candidate)
-    "audit_per_day_backlog": 115,   # while unchecked names > backlog_threshold
+    # to the audit, +17 names (60 / 100 -> 77 / 115). Worst day then: precheck
+    # 14 + builder 72 + audit 154 + list fetch 50 = 290; backlog day (no
+    # builder): 14 + 230 + 50 = 294.
+    # Call cap (2026-12-14, Amir "Cap the pool check", then "Yes, 55"): old
+    # values 77 / 115 (up to ~154 / ~230 calls a day); 30 the same day was too
+    # low (~11-12 calls buy one followable name; sessions need ~64 a week).
+    # 55 names = up to ~110 calls a day.
+    # 2026-12-16 (Amir "go with more session days"): 55 -> 80, because 6 session
+    # days need ~96 followable names a week (was ~64). 80 names = up to ~160
+    # calls a day. Worst day asks for: stats 1 + precheck 22 + builder 72 +
+    # audit 160 + list fetch 50 = 305. On a day the list fetch is due the
+    # dispatcher cuts the audit so the fetch fits (ig_dispatcher
+    # audit_after_lists_reserve); no-builder day: 1 + 22 + 160 + 50 = 233.
+    # The ledger refuses anything above the 300 cap.
+    "audit_per_day": 80,            # steady state (2 calls per candidate)
+    "audit_per_day_backlog": 80,    # while unchecked names > backlog_threshold
     "backlog_threshold": 300,       # unvetted pending above this = backlog mode
     "builder_unvetted_floor": 200,  # builder runs when unvetted pending < this
     "builder_seeds_per_run": 8,     # best-yielding seeds first
